@@ -1,0 +1,146 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/inter/index.css';
+
+@custom-variant dark (&:where([data-theme='dark'], [data-theme='dark'] *));
+@theme inline {
+  --font-sans: 'Inter Variable', system-ui, sans-serif;
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-raised: var(--raised);
+  --color-line: var(--line);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-on-accent: var(--on-accent);
+  --color-danger: var(--danger);
+  --color-ok: var(--ok);
+  --color-warn: var(--warn);
+}
+:root,
+[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #101318;
+  --surface: #1c222b;
+  --raised: #262e39;
+  --line: #333d4a;
+  --fg: #f4f4f5;
+  --muted: #a3adbb;
+  --accent: #f59e0b;
+  --accent-ink: #f59e0b;
+  --on-accent: #101318;
+  --danger: #f87171;
+  --ok: #4ade80;
+  --warn: #fbbf24;
+}
+[data-theme='light'] {
+  color-scheme: light;
+  --bg: #f4f4f5;
+  --surface: #ffffff;
+  --raised: #e9ebee;
+  --line: #cdd3da;
+  --fg: #101318;
+  --muted: #55606e;
+  --accent-ink: #92500a;
+  --danger: #b91c1c;
+  --ok: #15803d;
+  --warn: #92500a;
+}
+[data-palette='steel'] {
+  --accent: #60a5fa;
+  --accent-ink: #60a5fa;
+}
+[data-palette='forest'] {
+  --accent: #34d399;
+  --accent-ink: #34d399;
+}
+[data-palette='violet'] {
+  --accent: #a78bfa;
+  --accent-ink: #a78bfa;
+}
+[data-theme='light'][data-palette='steel'] {
+  --accent-ink: #1d4ed8;
+}
+[data-theme='light'][data-palette='forest'] {
+  --accent-ink: #047857;
+}
+[data-theme='light'][data-palette='violet'] {
+  --accent-ink: #6d28d9;
+}
+
+@layer base {
+  html {
+    font-size: 16px;
+    -webkit-text-size-adjust: 100%;
+  }
+  html[data-large='true'] {
+    font-size: 19px;
+  }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: var(--font-sans);
+    overscroll-behavior-y: none;
+  }
+  button,
+  [role='button'],
+  a {
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+  }
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+  /* iOS nem nagyít rá 16px-es mezőre, ezért a felhasználói nagyítást nem kell tiltani. */
+  input,
+  select,
+  textarea {
+    font-size: max(16px, 1rem);
+  }
+  :focus-visible {
+    outline: 3px solid var(--accent-ink);
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+@utility pt-safe {
+  padding-top: env(safe-area-inset-top);
+}
+@utility pb-safe {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+@utility px-safe {
+  padding-left: max(1rem, env(safe-area-inset-left));
+  padding-right: max(1rem, env(safe-area-inset-right));
+}
+@utility glass {
+  background: color-mix(in srgb, var(--surface) 82%, transparent);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+@keyframes sheet-in {
+  from {
+    transform: translateY(100%);
+  }
+}
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}

@@ -1,0 +1,273 @@
+{
+  "units": "mm",
+  "room": {
+    "width": 2500,
+    "length": 4000
+  },
+  "origin": "top-left; x right, y down",
+  "assumptions": [
+    "rack height 2000",
+    "door width 800 and y=200",
+    "rack gaps 50 right, 100 left; editable",
+    "door swing unspecified"
+  ],
+  "door": {
+    "wall": "left",
+    "y": 200,
+    "width": 800
+  },
+  "racks": [
+    {
+      "code": "B1",
+      "name": "Bal 1",
+      "x": 0,
+      "y": 1100,
+      "width": 900,
+      "depth": 400,
+      "height": 2000,
+      "rotation": 90,
+      "footprint_mm": [
+        400,
+        900
+      ],
+      "shelves": [
+        {
+          "code": "B1-P1",
+          "height": 200
+        },
+        {
+          "code": "B1-P2",
+          "height": 600
+        },
+        {
+          "code": "B1-P3",
+          "height": 1000
+        },
+        {
+          "code": "B1-P4",
+          "height": 1400
+        },
+        {
+          "code": "B1-P5",
+          "height": 1800
+        }
+      ]
+    },
+    {
+      "code": "B2",
+      "name": "Bal 2",
+      "x": 0,
+      "y": 2100,
+      "width": 900,
+      "depth": 400,
+      "height": 2000,
+      "rotation": 90,
+      "footprint_mm": [
+        400,
+        900
+      ],
+      "shelves": [
+        {
+          "code": "B2-P1",
+          "height": 200
+        },
+        {
+          "code": "B2-P2",
+          "height": 600
+        },
+        {
+          "code": "B2-P3",
+          "height": 1000
+        },
+        {
+          "code": "B2-P4",
+          "height": 1400
+        },
+        {
+          "code": "B2-P5",
+          "height": 1800
+        }
+      ]
+    },
+    {
+      "code": "B3",
+      "name": "Bal 3",
+      "x": 0,
+      "y": 3100,
+      "width": 900,
+      "depth": 400,
+      "height": 2000,
+      "rotation": 90,
+      "footprint_mm": [
+        400,
+        900
+      ],
+      "shelves": [
+        {
+          "code": "B3-P1",
+          "height": 200
+        },
+        {
+          "code": "B3-P2",
+          "height": 600
+        },
+        {
+          "code": "B3-P3",
+          "height": 1000
+        },
+        {
+          "code": "B3-P4",
+          "height": 1400
+        },
+        {
+          "code": "B3-P5",
+          "height": 1800
+        }
+      ]
+    },
+    {
+      "code": "J1",
+      "name": "Jobb 1",
+      "x": 2100,
+      "y": 150,
+      "width": 900,
+      "depth": 400,
+      "height": 2000,
+      "rotation": -90,
+      "footprint_mm": [
+        400,
+        900
+      ],
+      "shelves": [
+        {
+          "code": "J1-P1",
+          "height": 200
+        },
+        {
+          "code": "J1-P2",
+          "height": 600
+        },
+        {
+          "code": "J1-P3",
+          "height": 1000
+        },
+        {
+          "code": "J1-P4",
+          "height": 1400
+        },
+        {
+          "code": "J1-P5",
+          "height": 1800
+        }
+      ]
+    },
+    {
+      "code": "J2",
+      "name": "Jobb 2",
+      "x": 2100,
+      "y": 1100,
+      "width": 900,
+      "depth": 400,
+      "height": 2000,
+      "rotation": -90,
+      "footprint_mm": [
+        400,
+        900
+      ],
+      "shelves": [
+        {
+          "code": "J2-P1",
+          "height": 200
+        },
+        {
+          "code": "J2-P2",
+          "height": 600
+        },
+        {
+          "code": "J2-P3",
+          "height": 1000
+        },
+        {
+          "code": "J2-P4",
+          "height": 1400
+        },
+        {
+          "code": "J2-P5",
+          "height": 1800
+        }
+      ]
+    },
+    {
+      "code": "J3",
+      "name": "Jobb 3",
+      "x": 2100,
+      "y": 2050,
+      "width": 900,
+      "depth": 400,
+      "height": 2000,
+      "rotation": -90,
+      "footprint_mm": [
+        400,
+        900
+      ],
+      "shelves": [
+        {
+          "code": "J3-P1",
+          "height": 200
+        },
+        {
+          "code": "J3-P2",
+          "height": 600
+        },
+        {
+          "code": "J3-P3",
+          "height": 1000
+        },
+        {
+          "code": "J3-P4",
+          "height": 1400
+        },
+        {
+          "code": "J3-P5",
+          "height": 1800
+        }
+      ]
+    },
+    {
+      "code": "J4",
+      "name": "Jobb 4",
+      "x": 2100,
+      "y": 3000,
+      "width": 900,
+      "depth": 400,
+      "height": 2000,
+      "rotation": -90,
+      "footprint_mm": [
+        400,
+        900
+      ],
+      "shelves": [
+        {
+          "code": "J4-P1",
+          "height": 200
+        },
+        {
+          "code": "J4-P2",
+          "height": 600
+        },
+        {
+          "code": "J4-P3",
+          "height": 1000
+        },
+        {
+          "code": "J4-P4",
+          "height": 1400
+        },
+        {
+          "code": "J4-P5",
+          "height": 1800
+        }
+      ]
+    }
+  ]
+}

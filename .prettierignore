@@ -1,0 +1,16 @@
+dist
+coverage
+node_modules
+package-lock.json
+test-results
+playwright-report
+supabase/migrations
+public/models
+*.md
+*.json
+*.html
+docs/spec
+docs/evidence.json
+docs/bizonyitek
+docs/evidence.json
+TICKET_INDEX.json

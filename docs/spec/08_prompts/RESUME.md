@@ -1,0 +1,1 @@
+Olvasd be a legutóbbi teljes forrás ZIP-et és specifikációt. Ellenőrizd PROGRESS_TRACKER.json, TICKET_INDEX.json, tesztkimenetek és ADR alapján a tényleges állapotot. Ne kezdd újra; a következő függőségmentes nyitott ticketet implementáld. Nem futtatott teszt nem pass.

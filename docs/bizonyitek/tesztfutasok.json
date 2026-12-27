@@ -1,0 +1,667 @@
+{
+ "egyseg_komponens": [
+  {
+   "teszt": "TEST-QA-002 komponensek > üres űrlap nem menthető, a hiba a mezőhöz kötött és felolvasható",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-QA-002 komponensek > szerkesztés csak a változott mezőt küldi",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-QA-002 komponensek > megtekintőnél nincs módosító gomb",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-QA-002 komponensek > ütközésnél mindkét érték látszik, a saját megtartása új műveletet készít",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-QA-002 komponensek > mennyiségmező: csak egész, határok között",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-QA-002 komponensek > gépelt megerősítés és hibahatár",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-LAY geometria > az alapsablon a specifikáció szerinti: 2500×4000, 3+4 állvány, 35 polc, ajtó a B1 fölött a bal falon",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-LAY geometria > hibák: átfedés, kilógás, polc, kód",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-LAY geometria > TEST-LAY-012 útvonal: van, nincs, nincs ajtó",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-LAY geometria > másolat új azonosítókkal, szabad kód",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-UX-003/004 keresés > ékezet, kategória, hely, doboz, megjegyzés, elgépelés, rendezés, rejtett nulla",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-DASH javaslat, statisztika, ellenőrzés > kölcsönadott tárgy nem tűnik el, javaslat legfeljebb 3, virtuális helyet nem ajánl",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-DASH javaslat, statisztika, ellenőrzés > sérült adatot jelez, de nem javít",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-ADV import és export > TEST-ADV-013 képletinjektálás ellen véd, visszaolvasva az eredeti",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-ADV import és export > export helyenként és összesítve, a kiadott darab nem duplázódik",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-ADV import és export > sablon hiba nélkül olvasható; duplikáció, hibák, műveletek",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-ADV import és export > TEST-ADV-014 demó törlése nem nyúl saját adathoz",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-QR-001 hivatkozás; hibaszövegek > csak saját formátumot fogad el, domainváltás után is",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-QR-001 hivatkozás; hibaszövegek > magyar üzenetek, nyers hiba nem szivárog",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "reducer: készlet > létrehozás, delta, korrekció, mozgatás, nulla megőrzése",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "reducer: készlet > mezőütközés és azonos végeredmény",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "reducer: kiadás > levonás, módosítás, visszavétel, törlésblokkolás",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "reducer: dobozok és alaprajz > mélység, ciklus, kód, foglalt törlés, nullás sor átmentése",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "reducer: dobozok és alaprajz > alaprajz mentése: verzió, hibák, törlés, kódütközés dobozzal",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "reducer: besorolás, leltár, személyes > kategória, címke, mező",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "reducer: besorolás, leltár, személyes > leltár ütközés, felülbírálás, megszakítás",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "reducer: besorolás, leltár, személyes > batch atomi, kódgenerálás, kaszkád",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "műveletséma és függőségek > érvénytelen bemenetet nem enged át",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "műveletséma és függőségek > csak az érintett műveletek függnek egymástól",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-QR-003/004/005 címkék > minden méretben belefér a QR és a 4 modulnyi csendes zóna, a szöveg nem lóg rá",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-QR-003/004/005 címkék > az útvonal pontosan a kódmátrixot fedi le",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-QR-003/004/005 címkék > SVG valós mm méret, escape-elt szöveg",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-QR-003/004/005 címkék > PDF magyar betűkkel, A4 lapozás, túl nagy címke hiba",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-3D elrendezés > 15–25 modell, 100+ kereshető ikon, automatikus és felülírt modell",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-3D elrendezés > rendezett helyek a polcon belül, túlcsordulás +N, közös koordináták a 2D-vel",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-3D elrendezés > kamera: a teljes garázs látszik álló és fekvő képernyőn, a fókusz a nyitott oldalról néz",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "elvetett létrehozás: a ráépülők törlődnek; ha az objektum a szerveren létezik, elküldhetők maradnak",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "javított művelet után a rá épülő az új azonosítóra vár, majd lefut",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "visszavonás: elküldött művelethez ellenművelet, már lezárthoz is; irreverzibilisnél hiba",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "újrajátszáskor a közben ellehetetlenült művelet nem hat, de a sorban marad",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "időzített újrapróbálás és rendszeres frissítés; rejtett lapon nem fut",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "visszavont hozzáférésről a másik lap is értesül; BroadcastChannel nélkül is működik",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "belső kvótahiba is felismerhető",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "szerveroldali tárgytörlés a helyi készletsort is törli, a leltársort megtartja; el nem küldött művelet nyom nélkül visszavonható",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "nagy lemaradásnál lapozás helyett snapshot, a függő művelet megmarad",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-SYNC motor > snapshot → outbox → push → lapozott pull; üres körben nincs felesleges újrabázisolás",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-SYNC motor > hálózati hiba: ugyanaz az ID, jitteres visszalépés; programhiba nem nyelődik el",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-SYNC motor > offline nem hív szervert; párhuzamos kérés egyetlen futásba olvad",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-SYNC motor > nagy várakozó sor kötegekben, sorrendben megy ki",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-SYNC motor > újraszinkron megőrzi a függő műveletet",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-SYNC motor > start/stop: a művelet azonnal szinkront kér, leállítás után nem",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-SYNC motor > TEST-SYNC-009 két lap: csak a zárat tartó szinkronizál, bezárásakor a másik veszi át",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-SYNC-014/016 ütközéskezelés > blokkolás, javítás új azonosítóval, elvetés láncban, visszavonás",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-SYNC-014/016 ütközéskezelés > minden ütközéstípushoz helyes javítás",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-SYNC-014/016 ütközéskezelés > ellenművelet csak visszafordíthatóhoz",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "tárolás > TEST-QA-008 Dexie 1 → 2 frissítés: a függő művelet megmarad és biztonságosan elküldhető",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "tárolás > TEST-SYNC-001 felhasználók adatbázisa elkülönül; megtekintő nem ír; betelt tárhely érthető hiba",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "tárolás > TEST-AUTH-008 30 napos offline kapu, visszaállított óra sem hosszabbít",
+   "eredmeny": "passed"
+  }
+ ],
+ "adatbazis_szinkron": [
+  {
+   "teszt": "TEST-QA-005 10 darabból egyidejű -7 és -5: az egyik ütközik, a készlet nem negatív",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-SYNC-010 egyidejű növelések összeadódnak",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-DB-010 ugyanaz a művelet két kapcsolaton egyszerre: pontosan egyszer hat",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-QA-007 egymásba mozgatott dobozok nem alkothatnak kört",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-DB-011 a kurzor nem ugorhat át később commitoló változást",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "20 kliens 200 növelése és vegyes mozgatása után a teljes darabszám pontos",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-DB-001/002 alapséma és alapsablon > 7 állvány, 35 polc, 1 ajtó, 15 kategória, 1 virtuális hely",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-DB-001/002 alapséma és alapsablon > a tulajdonos nem törölhető és nem fokozható le közvetlenül sem",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-DB-003/007 helyhierarchia > két dobozszint megy, a harmadik és a ciklus nem",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-DB-003/007 helyhierarchia > foglalt doboz nem törölhető, a tartalom vele mozog, üres törölhető",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-DB-003/007 helyhierarchia > azonos automatikus kód: a szerver új kódot ad; kézi kód: ütközés",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-DB-004/006 készlet > delta, tiltott negatív, megőrzött nulla",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-DB-004/006 készlet > részleges és teljes mozgatás, összevonás a célhelyen",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-DB-004/006 készlet > korrekció csak a látott mennyiségre épülhet",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-DB-004/006 készlet > tömeges művelet atomi: egy hiba mindent visszavon",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-DB-004/006 készlet > érvénytelen adatot elutasít, állapot nem változik",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-DB-005 kategória, címke, mező > két szint, átsorolás törléskor, mező és címke kaszkád",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-DB-008 kölcsön és állapotok > levonás, részleges visszavétel, aktív kölcsön tiltja a törlést",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-DB-009 audit > szereplővel naplóz, törlés után csak minimális bejegyzés marad",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-DB-010 idempotencia, függőség, lejárat > azonos ID nem dupláz, eltérő tartalommal elutasít",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-DB-010 idempotencia, függőség, lejárat > ütközött művelettől függő blokkolt, a független lefut",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-SYNC-011 mezőszintű összefésülés > eltérő mező összeolvad, azonos mező ütközik, törlés nyer",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-DB-011 kurzor > lapozott pull ugyanazt adja, mint a snapshot; törlésjelzővel",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-DB-011 kurzor > TEST-DB-013 karbantartás: 90 napnál régebbi receipt után a régi művelet nem fut vakon",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-SYNC-012/LAY szerveroldali alaprajz > verzió, átfedés, szobahatár, foglalt polc, kódcsere",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-ADV-008 leltár lezárás > közben változott készletnél atomi ütközés, felülbírálással korrekció",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "szerepkörök a műveleteknél > megtekintő csak személyes adatot írhat",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "véletlen műveletsor azonos eredménye (seed 1)",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "véletlen műveletsor azonos eredménye (seed 2)",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "véletlen műveletsor azonos eredménye (seed 3)",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "véletlen műveletsor azonos eredménye (seed 4)",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "véletlen műveletsor azonos eredménye (seed 5)",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-DB-014 pgTAP készlet",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-DB-015 a dokumentumolvasás elavult statisztikánál is az elsődleges kulcsot használja",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-DB-012 / TEST-QA-006 RLS és grant audit > minden publikus táblán RLS, írási jog senkinek; anon semmihez nem fér",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-DB-012 / TEST-QA-006 RLS és grant audit > minden definer függvény rögzített search_path-szal fut, és nincs nézet",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-DB-012 / TEST-QA-006 RLS és grant audit > idegen garázstag egyetlen táblából sem lát sort, és RPC-n sem jut be",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-DB-012 / TEST-QA-006 RLS és grant audit > idegen garázs azonosítóival a saját garázson belül sem lehet hivatkozni",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-DB-012 / TEST-QA-006 RLS és grant audit > közvetlen táblaírás és token hash olvasás tiltott a tulajdonosnak is",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-DB-012 / TEST-QA-006 RLS és grant audit > JWT metaadat nem ad szerepet; visszavont session nem elég",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-AUTH-005/006/007 meghívás és tagság > csak tulajdonos hívhat meg; a token e-mailhez kötött, egyszeri, visszavonható, lejár",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-AUTH-005/006/007 meghívás és tagság > szerepemelés és tulajdonátadás csak tulajdonosnak, friss OTP-vel",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-AUTH-005/006/007 meghívás és tagság > két párhuzamos átadásból pontosan egy tulajdonos lesz",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-AUTH-008/009/010 visszavonás, fiók- és garázstörlés > eltávolított tag függő művelete elutasítva",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-AUTH-008/009/010 visszavonás, fiók- és garázstörlés > fióktörlés: export, anonimizálás, a közös tárgy marad",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-AUTH-008/009/010 visszavonás, fiók- és garázstörlés > garázstörlés csak pontos névvel, minden adat eltűnik",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-AUTH-008/009/010 visszavonás, fiók- és garázstörlés > nem engedélyezett e-mail nem hozhat létre garázst",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "SYNC-001..007 alapút > első snapshot, outbox, push, másik eszköz pull",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "SYNC-001..007 alapút > offline művelet azonnal látszik, visszakapcsoláskor pontosan egyszer szinkronizál",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "SYNC-001..007 alapút > elveszett válasz után ugyanaz az azonosító megy, nincs dupla könyvelés",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "SYNC-001..007 alapút > új példány ugyanazon az adatbázison (újraindítás) folytatja az outboxot",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "SYNC-010..014 ütközések > 10 darabból -7 és -5: nincs negatív, az egyik eszköz ütközést kap és javítja",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "SYNC-010..014 ütközések > mezőütközés: szerver megtartása és saját megtartása",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "SYNC-010..014 ütközések > törlés nyer; az elvetett létrehozásra épülő műveletek is törlődnek",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "SYNC-010..014 ütközések > alaprajz- és leltárütközés újraegyeztethető",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "SYNC-016/017 visszavonás, újraszinkron, visszavont hozzáférés > el nem küldött művelet törlődik, elküldött ellenművelettel fordul vissza, törlés nem vonható vissza",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "SYNC-016/017 visszavonás, újraszinkron, visszavont hozzáférés > elavult kurzor: snapshot, a függő outbox megmarad és lefut",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "SYNC-016/017 visszavonás, újraszinkron, visszavont hozzáférés > lejárt művelet karanténba kerül, nem fut vakon",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "SYNC-016/017 visszavonás, újraszinkron, visszavont hozzáférés > visszavont hozzáférés: a függő művelet nem hat, a helyi adat törölhető",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "SYNC-016/017 visszavonás, újraszinkron, visszavont hozzáférés > megtekintő helyben sem írhat közös adatot",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "a migrációk sorrendje egyértelmű és tiszta adatbázison lefutnak",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "additív séma- és entitásbővítés után a régi kliens műveletei és ismétlései helyesek",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "régi szerver az újabb kliens ismeretlen műveletét érthetően elutasítja, adatot nem módosít",
+   "eredmeny": "passed"
+  }
+ ],
+ "e2e": [
+  {
+   "teszt": "TEST-AUTH-001/002 hibás kód, ismeretlen cím nem árulkodik, iOS kitöltés attribútumai",
+   "projekt": "mobil",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-AUTH-010 kijelentkezés: függő művelet figyelmeztet, helyi adat törlődik; globális kijelentkezés",
+   "projekt": "mobil",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-AUTH-008 30 nap után zárol, a függő művelet megmarad és belépés után lefut",
+   "projekt": "mobil",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-AUTH-005/007 meghívó egyszeri, tulajdonátadás friss kóddal",
+   "projekt": "mobil",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-3D-004/005 egyujjas forgatás, kétujjas nagyítás és pásztázás, visszaállítás, megőrzött kamera",
+   "projekt": "mobil",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-QR-007 élő kamerakép felismerése, a kamera leáll találat után",
+   "projekt": "mobil",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-INV-009/010/011 alkategória, ikonkereső, címke, kategóriafüggő mező, törlés átsorolással",
+   "projekt": "mobil",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-LAY-003 üres garázs saját mérettel, első állvány",
+   "projekt": "mobil",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-UX-010 Garázs mód és TEST-ADV-003/004 hiány jelölése, módosítása, szűrése, előkerülése",
+   "projekt": "mobil",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-UX-004/006 kombinált szűrő mentése, keresési előzmény törlése, kártyanézet; TEST-DASH-005/007 kedvenc, elhelyezésre váró, gyorsgomb kikapcsolása",
+   "projekt": "mobil",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-UX-009 hosszú nyomás menüje és balra-jobbra húzás",
+   "projekt": "mobil",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-QA-003 teljes készletfolyamat: felvétel, módosítás, mozgatás, kölcsön, archiválás, törlés",
+   "projekt": "mobil",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-INV-006/008 doboz létrehozása, tartalommal mozgatása, foglalt törlés tiltása, üres másolat",
+   "projekt": "mobil",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-QA-004 offline: felvétel, újraindítás repülő módban, visszakapcsoláskor pontosan egyszeri szinkron",
+   "projekt": "mobil",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-SYNC-014 két felhasználó ütközése és megoldása a felületen",
+   "projekt": "mobil",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-AUTH-006/QA-006 megtekintő felülete és visszavont hozzáférés",
+   "projekt": "mobil",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-ADV-006/007/008 leltár: számolás, talált tárgy, félbehagyás, lezárás",
+   "projekt": "mobil",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-UX-009 tömeges művelet megerősítéssel, TEST-UX-012 nem mentett űrlap védelme",
+   "projekt": "mobil",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-QA-012 1000 tárgy, 30 állvány, 210+ hely",
+   "projekt": "mobil",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-QA-012 10000 tárgy, 30 állvány, 210+ hely",
+   "projekt": "mobil",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-QA-013 ismételt nézetváltás nem szivárogtat, rajzolási hívások korlátosak, tétlenül nincs rajzolás",
+   "projekt": "mobil",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-PWA-001/002/003 manifest, ikonok, viewport és mezőméret",
+   "projekt": "mobil",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-PWA-007/009, TEST-QA-009 frissítés jóváhagyással, dirty űrlap, megmaradó outbox, eltűnt hash-elt modul",
+   "projekt": "mobil",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-PWA-008/010 offline előkészítés és diagnosztika érzékeny adat nélkül",
+   "projekt": "mobil",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-PWA-011 telepítési útmutató iPhone-on, telepített módban rejtve; TEST-UX-011 kereshető súgó és újraindítható bemutató; TEST-PWA-005 paletta és nagy betű",
+   "projekt": "mobil",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-QR-001/002/005/008/009 címke PNG letöltése, beolvasása képből, törölt és idegen kód",
+   "projekt": "mobil",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-QR-005/006 PDF valós méretek: címkeoldal és A4 ív",
+   "projekt": "mobil",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-QR-010 két azonosítós mozgatás",
+   "projekt": "mobil",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-QR-011 sorozatos beolvasás pakoláshoz",
+   "projekt": "mobil",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-ADV-009..013 import hibajavítással, export képletvédelemmel és visszaolvasással",
+   "projekt": "mobil",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-PWA-012/QA-011 axe WCAG 2.2 AA minden oldalon, világos és sötét témában, vízszintes túlcsordulás nélkül",
+   "projekt": "mobil",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-BASE-004 érintési célok legalább 44 px, TEST-PWA-004 fekvő nézet",
+   "projekt": "mobil",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-3D-006/007/012/016 állvány és polc kiválasztása, nézetváltás, kontextusvesztés utáni 2D",
+   "projekt": "mobil",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-LAY-005..011 szerkesztő: húzás rácsra, átfedés tiltása, visszavonás, másolat, mentés; oldalsáv és grafikon",
+   "projekt": "asztali",
+   "eredmeny": "passed"
+  },
+  {
+   "teszt": "TEST-3D-012, TEST-PWA-004 átméretezhető panel, tárgy húzása 3D polcra, billentyűzet; TEST-QA-011 vizuális regresszió",
+   "projekt": "asztali",
+   "eredmeny": "passed"
+  }
+ ]
+}

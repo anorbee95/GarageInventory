@@ -1,0 +1,1 @@
+Ellenőrizd minden REQ–ticket–test kapcsolatot a tényleges kóddal és tesztkimenettel. Bővítsd a mátrixot minden részletes követelményre. Ne jelölj késznek hiányzó funkciót. Készíts release reportot és teljes forrás ZIP-et, manuális UAT függő státusszal.

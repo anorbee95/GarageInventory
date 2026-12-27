@@ -1,0 +1,36 @@
+name: CI
+# Csak ellenőrzés: nincs telepítés, nincs titok.
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: sudo apt-get update && sudo apt-get install -y postgresql-16 postgresql-16-pgtap ffmpeg
+      - run: npm ci
+      - run: npm run format:check
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm run test:coverage
+      - run: npm run test:db
+      - run: npm run build:test
+      - run: npm run budget
+      - run: npm run secrets
+      - run: npm audit --audit-level=high
+      - run: npx playwright install --with-deps chromium
+      # A vizuális és teljesítménymérés gépfüggő, ezért a CI nem futtatja.
+      - run: npx playwright test --grep-invert "QA-011 vizuális|QA-012|QA-013"
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: test-results
+          path: test-results

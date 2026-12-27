@@ -1,0 +1,44 @@
+{
+  "kornyezet": "Intel(R) Xeon(R) Processor @ 2.30GHz ×2, headless Chromium, SwiftShader (szoftveres WebGL), GPU nélkül",
+  "datum": "2026-12-24T21:21:35.383Z",
+  "1000 tárgy": {
+    "elso_szinkron_ms": 1091,
+    "kereses_ms": {
+      "p50": 18.7,
+      "p95": 43.7
+    },
+    "helyi_mentes_ms": {
+      "p50": 62.3,
+      "p95": 72.2
+    },
+    "meleg_offline_inditas_ms": {
+      "p50": 958,
+      "max": 982
+    },
+    "snapshot_sql_ms": 170
+  },
+  "10000 tárgy": {
+    "elso_szinkron_ms": 6307,
+    "kereses_ms": {
+      "p50": 33.8,
+      "p95": 55.2
+    },
+    "helyi_mentes_ms": {
+      "p50": 519.1,
+      "p95": 633.2
+    },
+    "meleg_offline_inditas_ms": {
+      "p50": 1460,
+      "max": 1499
+    },
+    "snapshot_sql_ms": 2457
+  },
+  "3D (300 tárgy, 30 állvány)": {
+    "rajzolasi_hivas_kepkockankent": 20,
+    "tetlen_rajzolas": 0,
+    "heap_mb": {
+      "elotte": 18,
+      "utana_12_valtas": 19
+    }
+  }
+}

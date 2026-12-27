@@ -1,0 +1,33 @@
+-- pgTAP: futtatható `supabase test db` alatt és helyben (`npm run test:db`).
+begin;
+create extension if not exists pgtap with schema extensions;
+set search_path = public, extensions;
+select plan(24);
+select has_table('public', x, x || ' létezik') from unnest(array['garages', 'garage_members', 'items', 'inventory_stock', 'allocations', 'change_log']) x;
+select col_type_is('public', 'inventory_stock', 'quantity', 'integer', 'a mennyiség egész');
+select has_index('public', 'garage_members', 'garage_members_one_owner', 'egy tulajdonos index');
+select is((select count(*)::int from pg_tables where schemaname = 'public' and not rowsecurity), 0, 'minden táblán RLS');
+select table_privs_are('public', 'items', 'anon', array[]::text[], 'anon: nincs jog');
+select table_privs_are('public', 'items', 'authenticated', array['SELECT'], 'authenticated: csak olvasás');
+select table_privs_are('public', 'change_log', 'authenticated', array[]::text[], 'change_log nem olvasható');
+select table_privs_are('private', 'operation_receipts', 'authenticated', array[]::text[], 'receipt nem olvasható');
+select function_privs_are('public', 'apply_operations', array['uuid', 'jsonb'], 'anon', array[]::text[], 'anon nem hívhat műveletet');
+select function_privs_are('public', 'apply_operations', array['uuid', 'jsonb'], 'authenticated', array['EXECUTE'], 'tag hívhat műveletet');
+select function_privs_are('public', 'allow_owner', array['text'], 'authenticated', array[]::text[], 'tulajdonos bootstrap csak szerverről');
+select function_privs_are('private', 'run_maintenance', array['interval'], 'authenticated', array[]::text[], 'karbantartás csak szerverről');
+
+insert into auth.users (id, email) values ('00000000-0000-4000-8000-000000000001', 'tap@example.test');
+insert into public.profiles (user_id, display_name) values ('00000000-0000-4000-8000-000000000001', 'Tap');
+insert into public.garages (id, name, room_width_mm, room_length_mm, room_height_mm) values ('00000000-0000-4000-8000-0000000000aa', 'G', 2500, 4000, 2500);
+insert into public.garage_members values ('00000000-0000-4000-8000-0000000000aa', '00000000-0000-4000-8000-000000000001', 'owner');
+insert into public.locations (id, garage_id, kind, code, name) values ('00000000-0000-4000-8000-0000000000b1', '00000000-0000-4000-8000-0000000000aa', 'floor', 'F1', 'F');
+insert into public.items (id, garage_id, name) values ('00000000-0000-4000-8000-0000000000c1', '00000000-0000-4000-8000-0000000000aa', 'I');
+select throws_ok($$ insert into public.inventory_stock (garage_id, item_id, location_id, quantity) values ('00000000-0000-4000-8000-0000000000aa', '00000000-0000-4000-8000-0000000000c1', '00000000-0000-4000-8000-0000000000b1', -1) $$, '23514', null, 'negatív készlet tiltott');
+select lives_ok($$ insert into public.inventory_stock (garage_id, item_id, location_id, quantity) values ('00000000-0000-4000-8000-0000000000aa', '00000000-0000-4000-8000-0000000000c1', '00000000-0000-4000-8000-0000000000b1', 0) $$, 'nulla megengedett');
+select throws_ok($$ insert into public.locations (id, garage_id, kind, code, name) values (gen_random_uuid(), '00000000-0000-4000-8000-0000000000aa', 'container', 'D1', 'D') $$, '23514', null, 'doboz szülő nélkül tiltott');
+select throws_ok($$ insert into public.locations (id, garage_id, kind, code, name) values (gen_random_uuid(), '00000000-0000-4000-8000-0000000000aa', 'floor', 'f1', 'D') $$, '23505', null, 'kód egyedi, kis- és nagybetű nem számít');
+select throws_ok($$ delete from public.garage_members; set constraints all immediate $$, 'GI422', 'owner_required', 'tulajdonos nélkül nem maradhat garázs');
+select throws_ok($$ insert into public.garages (id, name, room_width_mm, room_length_mm, room_height_mm) values (gen_random_uuid(), 'G', 10, 4000, 2500) $$, '23514', null, 'érvénytelen szobaméret tiltott');
+select throws_ok($$ select private.run_maintenance('1 day') $$, 'GI422', 'retention_too_short', '90 napnál rövidebb megőrzés tiltott');
+select * from finish();
+rollback;

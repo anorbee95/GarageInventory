@@ -1,0 +1,26 @@
+{
+  "selected": "Industrial Orange",
+  "confirmed": {
+    "background": "#101318",
+    "surface": "#1C222B",
+    "accent": "#F59E0B",
+    "text": "#F4F4F5",
+    "muted": "#8D98A8"
+  },
+  "proposedAlternatives": {
+    "Steel Blue": "#60A5FA",
+    "Forest Green": "#34D399",
+    "Graphite Violet": "#A78BFA"
+  },
+  "alternativeStatus": "javaslat, nem igazolt korábbi választék",
+  "touchMinPx": 44,
+  "inputMinPx": 16,
+  "transitionMs": [
+    150,
+    250
+  ],
+  "cameraMs": [
+    350,
+    600
+  ]
+}

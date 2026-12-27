@@ -1,0 +1,10 @@
+{
+  "specVersion": "1.0",
+  "currentPhase": 1,
+  "nextTicket": "BASE-001",
+  "completed": [],
+  "blocked": [],
+  "testResults": [],
+  "decisions": [],
+  "notes": "Még nincs implementáció vagy futtatott teszt."
+}

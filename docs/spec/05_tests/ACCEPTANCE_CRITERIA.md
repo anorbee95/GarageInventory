@@ -1,0 +1,176 @@
+# Elfogadási mátrix
+
+- TEST-BASE-001: React TS strict Vite, npm lockfile, LTS pin, lint, format, typecheck és build reprodukálható; státusz: nem futtatott.
+- TEST-BASE-002: React Router, mobil öt tab, desktop oldalsáv, közvetlen URL és hibahatár; státusz: nem futtatott.
+- TEST-BASE-003: Industrial Orange, rendszer/világos/sötét, Inter helyi, Lucide, négy paletta; státusz: nem futtatott.
+- TEST-BASE-004: 44px cél, 16px input, shadcn, sheet három magasság, toast, skeleton, fókusz; státusz: nem futtatott.
+- TEST-BASE-005: UI-független típusok, repository interfész, Zod, magyar hibák, központi szövegek; státusz: nem futtatott.
+- TEST-BASE-006: Supabase CLI Docker, env példa, seed, CI lint/typecheck/test/build, nincs deploy; státusz: nem futtatott.
+- TEST-BASE-007: Végleges shell és illusztratív garázs, demó egyértelműen jelölve; státusz: nem futtatott.
+- TEST-BASE-008: ADR, státusz JSON, követelmény–ticket–teszt kapcsolatok és licencjegyzék; státusz: nem futtatott.
+- TEST-DB-001: UUID, UTC, verzió, normalizált relációk, garázshatárok, indexek; státusz: nem futtatott.
+- TEST-DB-002: Pontosan egy tulajdonos, három szerep, személyes beállítások; státusz: nem futtatott.
+- TEST-DB-003: Állvány/polc/doboz/padló/szekrény/munkapad/virtuális hely, ciklus és három dobozszint tiltása; státusz: nem futtatott.
+- TEST-DB-004: Közös item, helyenként egyedi stock, nemnegatív egész, nulla megőrzése; státusz: nem futtatott.
+- TEST-DB-005: Két kategóriaszint, címkék, szöveges mezők, kedvencek; státusz: nem futtatott.
+- TEST-DB-006: Delta, korrekció, részleges és tömeges mozgatás atomi tranzakcióban; státusz: nem futtatott.
+- TEST-DB-007: Egyedi doboz, részfa validáció, foglalt hely törlésének tiltása; státusz: nem futtatott.
+- TEST-DB-008: Elérhető készlet levonás, részleges visszavétel, aktív kölcsön törlésblokkolás; státusz: nem futtatott.
+- TEST-DB-009: Létrehozás/készletváltozás/törlés, történeti név, minimális tombstone, nincs lomtár; státusz: nem futtatott.
+- TEST-DB-010: Műveletazonosító és eredmény tranzakcióban, ismétlés nem dupláz; státusz: nem futtatott.
+- TEST-DB-011: Konzisztens snapshot, commit-sorrendű tartós változásfolyam, legalább 90 nap; státusz: nem futtatott.
+- TEST-DB-012: Default deny, tagság/role minden API-n, explicit grants, privát belső táblák; státusz: nem futtatott.
+- TEST-DB-013: Lejárt meghívók és technikai naplók, biztonságos retention és régi művelet tiltása; státusz: nem futtatott.
+- TEST-DB-014: pgTAP és valódi párhuzamos tranzakció, RLS negatív tesztek; státusz: nem futtatott.
+- TEST-AUTH-001: Engedélyezett e-mail, 10 perc OTP, 60 mp újrakérés, nincs publikus regisztráció; státusz: nem futtatott.
+- TEST-AUTH-002: iOS one-time-code, paste, magyar hibák, session megújítás; státusz: nem futtatott.
+- TEST-AUTH-003: Magyar HTML OTP és meghívó, egyedi SMTP, titkok szerveren; státusz: nem futtatott.
+- TEST-AUTH-004: Kötelező név, monogram/szín, e-mail módosítás újrahitelesítéssel; státusz: nem futtatott.
+- TEST-AUTH-005: Tulajdonos, 7 nap, hash-elt egyszeri token e-mailhez kötve, visszavonás/újraküldés; státusz: nem futtatott.
+- TEST-AUTH-006: Tulajdonos/szerkesztő/megtekintő, eltávolítás, role változtatás; státusz: nem futtatott.
+- TEST-AUTH-007: Atomi átadás, tulajdonos nem léphet ki átadás nélkül; státusz: nem futtatott.
+- TEST-AUTH-008: 30 nap utolsó online hitelesítéstől, első login online, revocation és helyi purge; státusz: nem futtatott.
+- TEST-AUTH-009: JSON export, fióktörlés anonimizálással, közös tárgyak maradnak; státusz: nem futtatott.
+- TEST-AUTH-010: Online reauth, név begépelése, QR invalid, függő műveletek figyelmeztetése, globális logout; státusz: nem futtatott.
+- TEST-SYNC-001: Felhasználó/garázs izoláció, verziózott migráció, reaktív query; státusz: nem futtatott.
+- TEST-SYNC-002: Teljes jogosult készlet és layout, konzisztens kurzor; státusz: nem futtatott.
+- TEST-SYNC-003: Helyi módosítás és UUID művelet egy tranzakcióban; státusz: nem futtatott.
+- TEST-SYNC-004: Helyi azonnali megjelenítés, szerver alap és függő műveletek újrajátszása; státusz: nem futtatott.
+- TEST-SYNC-005: Függőségi sorrend, korlátozott batch, egyedi eredmény; státusz: nem futtatott.
+- TEST-SYNC-006: Tartós kurzor, törlési jelzők, lapozás és atomikus helyi alkalmazás; státusz: nem futtatott.
+- TEST-SYNC-007: Elveszett válasz esetén ugyanaz az ID, backoff jitter; státusz: nem futtatott.
+- TEST-SYNC-008: Indítás, online, foreground, művelet, 30 mp szükség szerint, Realtime csak jelzés; státusz: nem futtatott.
+- TEST-SYNC-009: Egy sync vezető, tab kommunikáció és biztonságos failover; státusz: nem futtatott.
+- TEST-SYNC-010: Két növelés összeadódik, negatív kivétel elutasítva; státusz: nem futtatott.
+- TEST-SYNC-011: Eltérő mezők merge, azonos mező döntés, törlés nyer; státusz: nem futtatott.
+- TEST-SYNC-012: Verzió és részfa ellenőrzés, választható hely; státusz: nem futtatott.
+- TEST-SYNC-013: Kiinduló verzió és újraegyeztetés; státusz: nem futtatott.
+- TEST-SYNC-014: Helyi/szerver érték, függő blokkolás csak érintetteknél, új ID javításkor; státusz: nem futtatott.
+- TEST-SYNC-015: Utolsó siker, függő szám/lista, manuális sync, helyi mentve állapot; státusz: nem futtatott.
+- TEST-SYNC-016: Csak biztosan el nem küldött függőségmentes művelet vagy ellenművelet; státusz: nem futtatott.
+- TEST-SYNC-017: Függő outbox megőrzése, régi kurzor snapshot, lejárt ID nem fut vakon; státusz: nem futtatott.
+- TEST-SYNC-018: Persist kérés ahol lehet, quota kezelés, hálózatvesztés és két kliens teszt; státusz: nem futtatott.
+- TEST-INV-001: Név/hely kötelező, alap 1 db, kategória/megjegyzés opcionális; státusz: nem futtatott.
+- TEST-INV-002: Helyenként készlet, ikon/szín, vásárlási dátum, állapot, címke, szöveges egyedi mező; státusz: nem futtatott.
+- TEST-INV-003: ±1/5/10, egyedi egész, negatív tiltás; státusz: nem futtatott.
+- TEST-INV-004: Tényleges mennyiség, audit, verzió; státusz: nem futtatott.
+- TEST-INV-005: Részleges és teljes, célhely összevonás; státusz: nem futtatott.
+- TEST-INV-006: Típus/szín/ikon/név/hely/megjegyzés, automatikus szerkeszthető azonosító; státusz: nem futtatott.
+- TEST-INV-007: Kereshető hierarchia, max 3, üres doboz és üres duplikáció; státusz: nem futtatott.
+- TEST-INV-008: Tartalom származtatott helye, egyetlen művelet; státusz: nem futtatott.
+- TEST-INV-009: 15 seed, két szint, kézi sorrend, törléskor átsorolás; státusz: nem futtatott.
+- TEST-INV-010: Legalább 100 kereshető ikon, előre definiált paletta, felülírás; státusz: nem futtatott.
+- TEST-INV-011: Több címke, kategóriafüggő egyszerű szövegmező; státusz: nem futtatott.
+- TEST-INV-012: Nulla és archivált alapból rejtett, visszaaktiválás; státusz: nem futtatott.
+- TEST-INV-013: Megerősítés, nincs undo/lomtár, aktív kölcsön tilt; státusz: nem futtatott.
+- TEST-INV-014: Adatlapon ki/mikor/típus, létrehozó és utolsó készletmódosító; státusz: nem futtatott.
+- TEST-INV-015: Szerkeszthető másolat, hasonló név figyelmeztetés; státusz: nem futtatott.
+- TEST-INV-016: Polcról előtöltött hely, mentés és következő, Elhelyezésre vár virtuális hely; státusz: nem futtatott.
+- TEST-LAY-001: Egész mm, közös 2D/3D koordináták, validáció; státusz: nem futtatott.
+- TEST-LAY-002: 4000×2500 mm, bal 3 jobb 4, 35 polc, ajtó B1 fölött bal falon; státusz: nem futtatott.
+- TEST-LAY-003: Szerkeszthető téglalap, onboarding választás; státusz: nem futtatott.
+- TEST-LAY-004: Kattintható állványok, ajtó, folyosó, kiválasztás; státusz: nem futtatott.
+- TEST-LAY-005: Külön 2D edit mód élő 3D előnézettel; státusz: nem futtatott.
+- TEST-LAY-006: Név, szélesség, mélység, magasság, pozíció, forgatás, polcszám; státusz: nem futtatott.
+- TEST-LAY-007: Alulról számozás, egyedi magasság, stabil ID és megjelenítési név; státusz: nem futtatott.
+- TEST-LAY-008: 5 cm kapcsolható grid, átfedés és szobán kívül tiltás; státusz: nem futtatott.
+- TEST-LAY-009: Ajtó, munkapad, szekrény, padlózónák; státusz: nem futtatott.
+- TEST-LAY-010: Üres szerkezeti másolat, foglalt hely nem törölhető; státusz: nem futtatott.
+- TEST-LAY-011: Szerkesztő draft, külön mentés, verzióütközés; státusz: nem futtatott.
+- TEST-LAY-012: Opcionális egyszerű járható út bejárattól, nincs út esetén jelzés; státusz: nem futtatott.
+- TEST-3D-001: Three/R3F/Drei, izometrikus prémium stílus, helyi assetek; státusz: nem futtatott.
+- TEST-3D-002: Valós arányú fémváz, polcok, geometria újrafelhasználás; státusz: nem futtatott.
+- TEST-3D-003: Kamera szerint eltűnő falak, választható anyag/szín; státusz: nem futtatott.
+- TEST-3D-004: Izometrikus/felülnézet/perspektíva, reset, felhasználói utolsó kamera; státusz: nem futtatott.
+- TEST-3D-005: Egyujjas forgatás, kétujjas zoom/pan, nincs oldalmozgás; státusz: nem futtatott.
+- TEST-3D-006: Kamera zoom, más állványok halványulnak, számlálók; státusz: nem futtatott.
+- TEST-3D-007: Kamera zoom, bottom sheet, polcazonosító, üres polc add; státusz: nem futtatott.
+- TEST-3D-008: Típus/szín/név/ID, rövid nyitási animáció; státusz: nem futtatott.
+- TEST-3D-009: 15–25 low-poly generikus modell, kategória automatikus és override; státusz: nem futtatott.
+- TEST-3D-010: Egy modell ×N, rendezett elhelyezés, +N túlcsordulás, S/M/L illusztratív; státusz: nem futtatott.
+- TEST-3D-011: Összes találati hely jelölése, kiválasztott hely kamera; státusz: nem futtatott.
+- TEST-3D-012: 3D/2D/lista, desktop opcionális drag/drop; státusz: nem futtatott.
+- TEST-3D-013: 350–600ms kamera, reduced motion, breadcrumb/back; státusz: nem futtatott.
+- TEST-3D-014: Elrejthető UI, nincs idle forgás; státusz: nem futtatott.
+- TEST-3D-015: Instancing, demand render, adaptív DPR, auto/low/medium/high; státusz: nem futtatott.
+- TEST-3D-016: Context loss recovery, 2D fallback, FPS, offline assetek; státusz: nem futtatott.
+- TEST-UX-001: 3D alap, kereső, tárgytípus/doboz/polc szám, gyors műveletek; státusz: nem futtatott.
+- TEST-UX-002: Garázs/Keresés/+/QR/Továbbiak, profil jobb fent, desktop sidebar; státusz: nem futtatott.
+- TEST-UX-003: Fuse, ékezetfüggetlen, név/kategória/címke/megjegyzés/mező/doboz/hely; státusz: nem futtatott.
+- TEST-UX-004: Kombinált kategória/hely/állapot/kedvenc/elérhetőség, mentett szűrők; státusz: nem futtatott.
+- TEST-UX-005: Ikon/név/qty/kategória/útvonal, adatlap és Megmutatás a garázsban; státusz: nem futtatott.
+- TEST-UX-006: Felhasználónként törölhető, korábbi és névjavaslatok; státusz: nem futtatott.
+- TEST-UX-007: Sheet/modal, utolsó hely/kategória, helypicker QR/hierarchia/térkép; státusz: nem futtatott.
+- TEST-UX-008: Lista/kártyarács, sűrűség, összecsukható állvány/polc/doboz, üres szűrő; státusz: nem futtatott.
+- TEST-UX-009: Swipe, long press, több kijelölés, törlés megerősítés; státusz: nem futtatott.
+- TEST-UX-010: Nagy gomb, QR, gyors készlet, wake lock/hang/rezgés feature detection; státusz: nem futtatott.
+- TEST-UX-011: Sablon, opcionális demo, átugorható guide, magyar kereshető súgó; státusz: nem futtatott.
+- TEST-UX-012: Dirty form guard, toast, skeleton, billentyűzet, szomszéd polc navigáció; státusz: nem futtatott.
+- TEST-QR-001: UUID deep link állvány/polc/doboz/egyéb hely, átnevezés nem változtatja; státusz: nem futtatott.
+- TEST-QR-002: Helyi, automatikus, rövid emberi ID, törölt objektum hiba; státusz: nem futtatott.
+- TEST-QR-003: Fehér/fekete, név/típus/ID/márka, 50×30 alap, 30×30/40×40/60×40/egyedi; státusz: nem futtatott.
+- TEST-QR-004: Méret, betűméret, látható mezők, előnézet; státusz: nem futtatott.
+- TEST-QR-005: PDF PNG SVG offline, fizikai méret és quiet zone; státusz: nem futtatott.
+- TEST-QR-006: Kijelölés, teljes garázs/állvány, margó, köz, példányszám; státusz: nem futtatott.
+- TEST-QR-007: Teljes képernyő, hátlapi, auto felismerés, kamera váltás, vaku/zoom ha támogatott; státusz: nem futtatott.
+- TEST-QR-008: ZXing, kézi ID, galéria helyi dekódolás, engedély súgó; státusz: nem futtatott.
+- TEST-QR-009: Kamera leáll, hely tartalma, vizuális/hang visszajelzés; státusz: nem futtatott.
+- TEST-QR-010: Forrás, tárgy/qty, cél, egész doboz, validáció; státusz: nem futtatott.
+- TEST-QR-011: Leltár és pakolás, utolsó 10 hely, aktuális hely Garázs módban; státusz: nem futtatott.
+- TEST-QR-012: Jogosultság ellenőrzés, iPhone Kamera link, QR/új/keresés PWA shortcut; státusz: nem futtatott.
+- TEST-ADV-001: Név/dátum, opcionális határidő, részleges, eredeti hely megmarad; státusz: nem futtatott.
+- TEST-ADV-002: Eredeti vagy új hely, részleges, elérhető készlet helyreáll; státusz: nem futtatott.
+- TEST-ADV-003: Új/jó/használt/javítandó/hibás; elérhető/használatban/kölcsön/hiányzik; státusz: nem futtatott.
+- TEST-ADV-004: Szűrhető, visszavétel/állapotmódosítás, nincs értesítés; státusz: nem futtatott.
+- TEST-ADV-005: Mozgatás/kategória/címke/archiválás/törlés, megerősítés; státusz: nem futtatott.
+- TEST-ADV-006: Garázs/állvány/polc/QR, snapshot verzió; státusz: nem futtatott.
+- TEST-ADV-007: Tárgyanként tényleges qty, hiány, új tárgy, progress, offline folytatás; státusz: nem futtatott.
+- TEST-ADV-008: Előnézet, konfliktus, atomi korrekció, összesítő és előzmény; státusz: nem futtatott.
+- TEST-ADV-009: Teljes/szűrt, helyenként sor, opcionális összesítő, sync jelzés; státusz: nem futtatott.
+- TEST-ADV-010: Azonos adatok, biztonságos cellatípusok; státusz: nem futtatott.
+- TEST-ADV-011: Magyar oszlopok, példák, előnézet, hely hozzárendelés; státusz: nem futtatott.
+- TEST-ADV-012: Duplikáció kihagy/növel/új, hibás sor javítás, jóváhagyás, offline outbox; státusz: nem futtatott.
+- TEST-ADV-013: CSV és XLSX veszélyes szöveg biztonságos exportja; státusz: nem futtatott.
+- TEST-ADV-014: Opcionális seed és csak demó rekordok biztonságos törlése; státusz: nem futtatott.
+- TEST-DASH-001: Tárgytípus, darab, doboz, üres/foglalt polc, kategória; státusz: nem futtatott.
+- TEST-DASH-002: Kattintható kategória megoszlás, Recharts, szűrés; státusz: nem futtatott.
+- TEST-DASH-003: Tárgytípus és foglalt polc száma; státusz: nem futtatott.
+- TEST-DASH-004: 5–10 új tárgy, készletművelet alapú gyakoriság; státusz: nem futtatott.
+- TEST-DASH-005: Személyes kedvencek, virtuális hely gyors elhelyezése; státusz: nem futtatott.
+- TEST-DASH-006: Kategória/címke/hely max 3, korábbi választások, nincs AI; státusz: nem futtatott.
+- TEST-DASH-007: Gyakori/utolsó művelet, javaslat kikapcsolható, nem automatikus elfogadás; státusz: nem futtatott.
+- TEST-DASH-008: Negatív/hibás hely/hierarchia/duplikáció jelzés, nincs automatikus javítás; státusz: nem futtatott.
+- TEST-PWA-001: Garage Pro standalone, grafit/narancs garázs logó, favicon, maskable/apple ikon; státusz: nem futtatott.
+- TEST-PWA-002: viewport-fit cover, Dynamic Island alatt kezelők, Home Indicator fölött gombok; státusz: nem futtatott.
+- TEST-PWA-003: 16px input, zoom megmarad, nav rejtés űrlapnál, 3D scroll izoláció; státusz: nem futtatott.
+- TEST-PWA-004: Álló/fekvő, tablet, desktop resize panel, sidebar collapse; státusz: nem futtatott.
+- TEST-PWA-005: Rendszer/világos/sötét, 150–250ms, reduced motion, normál/nagy betű; státusz: nem futtatott.
+- TEST-PWA-006: Verziózott precache, network-first navigáció és konzisztens offline shell; státusz: nem futtatott.
+- TEST-PWA-007: Jóváhagyás biztonságos ponton, dirty form/outbox megőrzés, egyszeri 404 recovery; státusz: nem futtatott.
+- TEST-PWA-008: Minden szükséges modul/asset előkészítése, újraindítás repülő módban; státusz: nem futtatott.
+- TEST-PWA-009: Nem törölhet unsynced adatot, manuális update, build ID, changelog; státusz: nem futtatott.
+- TEST-PWA-010: Kapcsolat/tárhely/WebGL/sync, érzékeny adat nélkül; státusz: nem futtatott.
+- TEST-PWA-011: Safari és desktop, standalone esetén rejtett; státusz: nem futtatott.
+- TEST-PWA-012: WCAG 2.2 AA cél, VoiceOver alternatíva, fókusz, szöveges állapot; státusz: nem futtatott.
+- TEST-QA-001: Vitest, kritikus domain/sync 90% branch cél, tényleges mérés; státusz: nem futtatott.
+- TEST-QA-002: RTL, űrlapok, hibák, jogosultság és a11y; státusz: nem futtatott.
+- TEST-QA-003: Playwright, két context, teljes inventory folyamat; státusz: nem futtatott.
+- TEST-QA-004: Valódi IndexedDB, hálózatvesztés, újraindítás, outbox; státusz: nem futtatott.
+- TEST-QA-005: Valódi PostgreSQL párhuzamos delta, negatív tiltás, idempotencia; státusz: nem futtatott.
+- TEST-QA-006: Három szerep, idegen garázs, direkt API, token, RPC grant; státusz: nem futtatott.
+- TEST-QA-007: Ciklus, max mélység, foglalt törlés, párhuzamos mozgatás; státusz: nem futtatott.
+- TEST-QA-008: Szerver és Dexie upgrade, régi kliens, függő művelet; státusz: nem futtatott.
+- TEST-QA-009: Régi cache, hashed asset 404, dirty form, update; státusz: nem futtatott.
+- TEST-QA-010: Decode, törölt ID, PDF méret, CSV/XLSX injektálás; státusz: nem futtatott.
+- TEST-QA-011: Világos/sötét, mobil/desktop, orientáció, axe, 3D tolerancia; státusz: nem futtatott.
+- TEST-QA-012: 1000 normál/10000 nagy, 30 állvány/200 hely, keresés/mentés/indulás mérés; státusz: nem futtatott.
+- TEST-QA-013: 60 FPS cél, 30 fallback, ismételt nézetváltás, bundle budget; státusz: nem futtatott.
+- TEST-QA-014: iPhone 16 Plus, két valódi fiók, kamera, nyomtatás, fizikai leltár; nem futtatott függő; státusz: nem futtatott.
+- TEST-REL-001: Magyar felhasználói és fejlesztői kézikönyv, ADR és ER; státusz: nem futtatott.
+- TEST-REL-002: Supabase/Resend/GitHub/Vercel manuális, tiszta DB, env; státusz: nem futtatott.
+- TEST-REL-003: CSP, RLS, RPC, titkok, licencek és dependency audit; státusz: nem futtatott.
+- TEST-REL-004: Minden követelmény tickethez és tényleges teszteredményhez kötve; státusz: nem futtatott.
+- TEST-REL-005: Kész funkciók, parancsok, eredmények, blokkolók, UAT függő; státusz: nem futtatott.
+- TEST-REL-006: Frontend és kompatibilis DB, szolgáltatói backup feltételek dokumentálása; státusz: nem futtatott.
+- TEST-REL-007: Forrás, lockfile, migráció, teszt, docs; nincs titok/node_modules; státusz: nem futtatott.
+- TEST-REL-008: Auth/RLS/QR/PWA/offline/sync smoke, későbbi ticket és regresszió; státusz: nem futtatott.

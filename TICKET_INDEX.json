@@ -1,0 +1,3279 @@
+[
+ {
+  "id": "BASE-001",
+  "phase": 1,
+  "title": "Projekt scaffold",
+  "requirement_id": "REQ-BASE-001",
+  "requirement": "React TS strict Vite, npm lockfile, LTS pin, lint, format, typecheck és build reprodukálható",
+  "dependencies": [],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-BASE-001",
+  "test_status": "pass",
+  "evidence": [
+   "ellenőrzés: npm run check (format, lint, strict typecheck, test, build)"
+  ]
+ },
+ {
+  "id": "BASE-002",
+  "phase": 1,
+  "title": "Routing és shell",
+  "requirement_id": "REQ-BASE-002",
+  "requirement": "React Router, mobil öt tab, desktop oldalsáv, közvetlen URL és hibahatár",
+  "dependencies": [
+   "BASE-001"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-BASE-002",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-PWA-012/QA-011 axe WCAG 2.2 AA minden oldalon, világos és sötét témában, vízszintes túlcsordulás nélkül",
+   "egység/komponens: TEST-QA-002 komponensek > gépelt megerősítés és hibahatár",
+   "E2E: TEST-LAY-005..011 szerkesztő: húzás rácsra, átfedés tiltása, visszavonás, másolat, mentés; oldalsáv és grafikon"
+  ]
+ },
+ {
+  "id": "BASE-003",
+  "phase": 1,
+  "title": "Design tokenek",
+  "requirement_id": "REQ-BASE-003",
+  "requirement": "Industrial Orange, rendszer/világos/sötét, Inter helyi, Lucide, négy paletta",
+  "dependencies": [
+   "BASE-002"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-BASE-003",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-PWA-011 telepítési útmutató iPhone-on, telepített módban rejtve; TEST-UX-011 kereshető súgó és újraindítható bemutató; TEST-PWA-005 paletta és nagy betű",
+   "E2E: TEST-PWA-012/QA-011 axe WCAG 2.2 AA minden oldalon, világos és sötét témában, vízszintes túlcsordulás nélkül"
+  ]
+ },
+ {
+  "id": "BASE-004",
+  "phase": 1,
+  "title": "Komponensek",
+  "requirement_id": "REQ-BASE-004",
+  "requirement": "44px cél, 16px input, shadcn, sheet három magasság, toast, skeleton, fókusz",
+  "dependencies": [
+   "BASE-003"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-BASE-004",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-BASE-004 érintési célok legalább 44 px, TEST-PWA-004 fekvő nézet",
+   "E2E: TEST-PWA-001/002/003 manifest, ikonok, viewport és mezőméret",
+   "egység/komponens: TEST-QA-002 komponensek > üres űrlap nem menthető, a hiba a mezőhöz kötött és felolvasható"
+  ]
+ },
+ {
+  "id": "BASE-005",
+  "phase": 1,
+  "title": "Domain réteg",
+  "requirement_id": "REQ-BASE-005",
+  "requirement": "UI-független típusok, repository interfész, Zod, magyar hibák, központi szövegek",
+  "dependencies": [
+   "BASE-004"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-BASE-005",
+  "test_status": "pass",
+  "evidence": [
+   "egység/komponens: műveletséma és függőségek > érvénytelen bemenetet nem enged át",
+   "egység/komponens: TEST-QR-001 hivatkozás; hibaszövegek > magyar üzenetek, nyers hiba nem szivárog"
+  ]
+ },
+ {
+  "id": "BASE-006",
+  "phase": 1,
+  "title": "Fejlesztői környezet",
+  "requirement_id": "REQ-BASE-006",
+  "requirement": "Supabase CLI Docker, env példa, seed, CI lint/typecheck/test/build, nincs deploy",
+  "dependencies": [
+   "BASE-005"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Partial",
+  "test_id": "TEST-BASE-006",
+  "test_status": "partial",
+  "evidence": [
+   "ellenőrzés: Helyi háttér + CI fájl kész"
+  ],
+  "note": "A Supabase CLI Docker stack ebben a környezetben nem futtatható (nincs Docker daemon). Helyette valódi PostgreSQL 16 + saját Auth/REST átjáró futott. Teendő: npx supabase start && npx supabase test db."
+ },
+ {
+  "id": "BASE-007",
+  "phase": 1,
+  "title": "Korai prototípus",
+  "requirement_id": "REQ-BASE-007",
+  "requirement": "Végleges shell és illusztratív garázs, demó egyértelműen jelölve",
+  "dependencies": [
+   "BASE-006"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-BASE-007",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-UX-009 tömeges művelet megerősítéssel, TEST-UX-012 nem mentett űrlap védelme",
+   "E2E: TEST-3D-006/007/012/016 állvány és polc kiválasztása, nézetváltás, kontextusvesztés utáni 2D"
+  ]
+ },
+ {
+  "id": "BASE-008",
+  "phase": 1,
+  "title": "Projektirányítás",
+  "requirement_id": "REQ-BASE-008",
+  "requirement": "ADR, státusz JSON, követelmény–ticket–teszt kapcsolatok és licencjegyzék",
+  "dependencies": [
+   "BASE-007"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-BASE-008",
+  "test_status": "pass",
+  "evidence": [
+   "ellenőrzés: docs/adr, npm run trace, npm run licenses"
+  ]
+ },
+ {
+  "id": "DB-001",
+  "phase": 2,
+  "title": "Séma és migráció",
+  "requirement_id": "REQ-DB-001",
+  "requirement": "UUID, UTC, verzió, normalizált relációk, garázshatárok, indexek",
+  "dependencies": [
+   "BASE-008"
+  ],
+  "priority": "Kritikus",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-DB-001",
+  "test_status": "pass",
+  "evidence": [
+   "adatbázis/szinkron: TEST-DB-014 pgTAP készlet",
+   "adatbázis/szinkron: TEST-DB-001/002 alapséma és alapsablon > 7 állvány, 35 polc, 1 ajtó, 15 kategória, 1 virtuális hely"
+  ]
+ },
+ {
+  "id": "DB-002",
+  "phase": 2,
+  "title": "Tagság és profil",
+  "requirement_id": "REQ-DB-002",
+  "requirement": "Pontosan egy tulajdonos, három szerep, személyes beállítások",
+  "dependencies": [
+   "DB-001"
+  ],
+  "priority": "Kritikus",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-DB-002",
+  "test_status": "pass",
+  "evidence": [
+   "adatbázis/szinkron: TEST-DB-001/002 alapséma és alapsablon > a tulajdonos nem törölhető és nem fokozható le közvetlenül sem",
+   "adatbázis/szinkron: TEST-AUTH-005/006/007 meghívás és tagság > két párhuzamos átadásból pontosan egy tulajdonos lesz"
+  ]
+ },
+ {
+  "id": "DB-003",
+  "phase": 2,
+  "title": "Helyhierarchia",
+  "requirement_id": "REQ-DB-003",
+  "requirement": "Állvány/polc/doboz/padló/szekrény/munkapad/virtuális hely, ciklus és három dobozszint tiltása",
+  "dependencies": [
+   "DB-002"
+  ],
+  "priority": "Kritikus",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-DB-003",
+  "test_status": "pass",
+  "evidence": [
+   "adatbázis/szinkron: TEST-DB-003/007 helyhierarchia > két dobozszint megy, a harmadik és a ciklus nem",
+   "adatbázis/szinkron: TEST-QA-007 egymásba mozgatott dobozok nem alkothatnak kört"
+  ]
+ },
+ {
+  "id": "DB-004",
+  "phase": 2,
+  "title": "Tárgy és készlet",
+  "requirement_id": "REQ-DB-004",
+  "requirement": "Közös item, helyenként egyedi stock, nemnegatív egész, nulla megőrzése",
+  "dependencies": [
+   "DB-003"
+  ],
+  "priority": "Kritikus",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-DB-004",
+  "test_status": "pass",
+  "evidence": [
+   "adatbázis/szinkron: TEST-DB-004/006 készlet > delta, tiltott negatív, megőrzött nulla"
+  ]
+ },
+ {
+  "id": "DB-005",
+  "phase": 2,
+  "title": "Kategória és egyedi mező",
+  "requirement_id": "REQ-DB-005",
+  "requirement": "Két kategóriaszint, címkék, szöveges mezők, kedvencek",
+  "dependencies": [
+   "DB-004"
+  ],
+  "priority": "Kritikus",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-DB-005",
+  "test_status": "pass",
+  "evidence": [
+   "adatbázis/szinkron: TEST-DB-005 kategória, címke, mező > két szint, átsorolás törléskor, mező és címke kaszkád"
+  ]
+ },
+ {
+  "id": "DB-006",
+  "phase": 2,
+  "title": "Készlet RPC",
+  "requirement_id": "REQ-DB-006",
+  "requirement": "Delta, korrekció, részleges és tömeges mozgatás atomi tranzakcióban",
+  "dependencies": [
+   "DB-005"
+  ],
+  "priority": "Kritikus",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-DB-006",
+  "test_status": "pass",
+  "evidence": [
+   "adatbázis/szinkron: TEST-DB-004/006 készlet > részleges és teljes mozgatás, összevonás a célhelyen",
+   "adatbázis/szinkron: TEST-DB-004/006 készlet > tömeges művelet atomi: egy hiba mindent visszavon",
+   "adatbázis/szinkron: TEST-DB-004/006 készlet > korrekció csak a látott mennyiségre épülhet"
+  ]
+ },
+ {
+  "id": "DB-007",
+  "phase": 2,
+  "title": "Doboz RPC",
+  "requirement_id": "REQ-DB-007",
+  "requirement": "Egyedi doboz, részfa validáció, foglalt hely törlésének tiltása",
+  "dependencies": [
+   "DB-006"
+  ],
+  "priority": "Kritikus",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-DB-007",
+  "test_status": "pass",
+  "evidence": [
+   "adatbázis/szinkron: TEST-DB-003/007 helyhierarchia > foglalt doboz nem törölhető, a tartalom vele mozog, üres törölhető"
+  ]
+ },
+ {
+  "id": "DB-008",
+  "phase": 2,
+  "title": "Kölcsön RPC",
+  "requirement_id": "REQ-DB-008",
+  "requirement": "Elérhető készlet levonás, részleges visszavétel, aktív kölcsön törlésblokkolás",
+  "dependencies": [
+   "DB-007"
+  ],
+  "priority": "Kritikus",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-DB-008",
+  "test_status": "pass",
+  "evidence": [
+   "adatbázis/szinkron: TEST-DB-008 kölcsön és állapotok > levonás, részleges visszavétel, aktív kölcsön tiltja a törlést"
+  ]
+ },
+ {
+  "id": "DB-009",
+  "phase": 2,
+  "title": "Audit és törlés",
+  "requirement_id": "REQ-DB-009",
+  "requirement": "Létrehozás/készletváltozás/törlés, történeti név, minimális tombstone, nincs lomtár",
+  "dependencies": [
+   "DB-008"
+  ],
+  "priority": "Kritikus",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-DB-009",
+  "test_status": "pass",
+  "evidence": [
+   "adatbázis/szinkron: TEST-DB-009 audit > szereplővel naplóz, törlés után csak minimális bejegyzés marad"
+  ]
+ },
+ {
+  "id": "DB-010",
+  "phase": 2,
+  "title": "Idempotencia",
+  "requirement_id": "REQ-DB-010",
+  "requirement": "Műveletazonosító és eredmény tranzakcióban, ismétlés nem dupláz",
+  "dependencies": [
+   "DB-009"
+  ],
+  "priority": "Kritikus",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-DB-010",
+  "test_status": "pass",
+  "evidence": [
+   "adatbázis/szinkron: TEST-DB-010 idempotencia, függőség, lejárat > azonos ID nem dupláz, eltérő tartalommal elutasít",
+   "adatbázis/szinkron: TEST-DB-010 ugyanaz a művelet két kapcsolaton egyszerre: pontosan egyszer hat"
+  ]
+ },
+ {
+  "id": "DB-011",
+  "phase": 2,
+  "title": "Változási kurzor",
+  "requirement_id": "REQ-DB-011",
+  "requirement": "Konzisztens snapshot, commit-sorrendű tartós változásfolyam, legalább 90 nap",
+  "dependencies": [
+   "DB-010"
+  ],
+  "priority": "Kritikus",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-DB-011",
+  "test_status": "pass",
+  "evidence": [
+   "adatbázis/szinkron: TEST-DB-011 kurzor > lapozott pull ugyanazt adja, mint a snapshot; törlésjelzővel",
+   "adatbázis/szinkron: TEST-DB-011 a kurzor nem ugorhat át később commitoló változást"
+  ]
+ },
+ {
+  "id": "DB-012",
+  "phase": 2,
+  "title": "RLS és grant",
+  "requirement_id": "REQ-DB-012",
+  "requirement": "Default deny, tagság/role minden API-n, explicit grants, privát belső táblák",
+  "dependencies": [
+   "DB-011"
+  ],
+  "priority": "Kritikus",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-DB-012",
+  "test_status": "pass",
+  "evidence": [
+   "adatbázis/szinkron: TEST-DB-012 / TEST-QA-006 RLS és grant audit > minden publikus táblán RLS, írási jog senkinek; anon semmihez nem fér",
+   "adatbázis/szinkron: TEST-DB-012 / TEST-QA-006 RLS és grant audit > minden definer függvény rögzített search_path-szal fut, és nincs nézet",
+   "adatbázis/szinkron: TEST-DB-012 / TEST-QA-006 RLS és grant audit > idegen garázstag egyetlen táblából sem lát sort, és RPC-n sem jut be"
+  ]
+ },
+ {
+  "id": "DB-013",
+  "phase": 2,
+  "title": "Karbantartás",
+  "requirement_id": "REQ-DB-013",
+  "requirement": "Lejárt meghívók és technikai naplók, biztonságos retention és régi művelet tiltása",
+  "dependencies": [
+   "DB-012"
+  ],
+  "priority": "Kritikus",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-DB-013",
+  "test_status": "pass",
+  "evidence": [
+   "adatbázis/szinkron: TEST-DB-011 kurzor > TEST-DB-013 karbantartás: 90 napnál régebbi receipt után a régi művelet nem fut vakon"
+  ],
+  "note": "A pg_cron ütemezés csak Supabase alatt aktiválódik; élesítéskor ellenőrizendő."
+ },
+ {
+  "id": "DB-014",
+  "phase": 2,
+  "title": "Adatbázistesztek",
+  "requirement_id": "REQ-DB-014",
+  "requirement": "pgTAP és valódi párhuzamos tranzakció, RLS negatív tesztek",
+  "dependencies": [
+   "DB-013"
+  ],
+  "priority": "Kritikus",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-DB-014",
+  "test_status": "pass",
+  "evidence": [
+   "adatbázis/szinkron: TEST-DB-014 pgTAP készlet",
+   "adatbázis/szinkron: TEST-DB-015 a dokumentumolvasás elavult statisztikánál is az elsődleges kulcsot használja",
+   "adatbázis/szinkron: 20 kliens 200 növelése és vegyes mozgatása után a teljes darabszám pontos"
+  ]
+ },
+ {
+  "id": "AUTH-001",
+  "phase": 3,
+  "title": "OTP és bootstrap",
+  "requirement_id": "REQ-AUTH-001",
+  "requirement": "Engedélyezett e-mail, 10 perc OTP, 60 mp újrakérés, nincs publikus regisztráció",
+  "dependencies": [
+   "DB-014"
+  ],
+  "priority": "Kritikus",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-AUTH-001",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-AUTH-001/002 hibás kód, ismeretlen cím nem árulkodik, iOS kitöltés attribútumai",
+   "adatbázis/szinkron: TEST-AUTH-008/009/010 visszavonás, fiók- és garázstörlés > nem engedélyezett e-mail nem hozhat létre garázst"
+  ],
+  "note": "Az OTP élettartamát és a 60 mp-es korlátot élesben a Supabase Auth beállítása adja (config.toml)."
+ },
+ {
+  "id": "AUTH-002",
+  "phase": 3,
+  "title": "Belépő UI",
+  "requirement_id": "REQ-AUTH-002",
+  "requirement": "iOS one-time-code, paste, magyar hibák, session megújítás",
+  "dependencies": [
+   "AUTH-001"
+  ],
+  "priority": "Kritikus",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-AUTH-002",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-AUTH-001/002 hibás kód, ismeretlen cím nem árulkodik, iOS kitöltés attribútumai",
+   "E2E: TEST-AUTH-008 30 nap után zárol, a függő művelet megmarad és belépés után lefut"
+  ]
+ },
+ {
+  "id": "AUTH-003",
+  "phase": 3,
+  "title": "Resend",
+  "requirement_id": "REQ-AUTH-003",
+  "requirement": "Magyar HTML OTP és meghívó, egyedi SMTP, titkok szerveren",
+  "dependencies": [
+   "AUTH-002"
+  ],
+  "priority": "Kritikus",
+  "complexity": "M",
+  "status": "Partial",
+  "test_id": "TEST-AUTH-003",
+  "test_status": "partial",
+  "evidence": [
+   "E2E: TEST-AUTH-005/007 meghívó egyszeri, tulajdonátadás friss kóddal"
+  ],
+  "note": "A sablonok és az Edge Function kész, a függvény Deno típusellenőrzése sikeres. Valódi SMTP/Resend kézbesítés nem futott: nincs hozzáférés, UAT."
+ },
+ {
+  "id": "AUTH-004",
+  "phase": 3,
+  "title": "Profil",
+  "requirement_id": "REQ-AUTH-004",
+  "requirement": "Kötelező név, monogram/szín, e-mail módosítás újrahitelesítéssel",
+  "dependencies": [
+   "AUTH-003"
+  ],
+  "priority": "Kritikus",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-AUTH-004",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-AUTH-010 kijelentkezés: függő művelet figyelmeztet, helyi adat törlődik; globális kijelentkezés",
+   "E2E: TEST-QA-003 teljes készletfolyamat: felvétel, módosítás, mozgatás, kölcsön, archiválás, törlés"
+  ],
+  "note": "Az e-mail-módosítás valódi kézbesítéssel UAT-ban ellenőrizendő."
+ },
+ {
+  "id": "AUTH-005",
+  "phase": 3,
+  "title": "Meghívás",
+  "requirement_id": "REQ-AUTH-005",
+  "requirement": "Tulajdonos, 7 nap, hash-elt egyszeri token e-mailhez kötve, visszavonás/újraküldés",
+  "dependencies": [
+   "AUTH-004"
+  ],
+  "priority": "Kritikus",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-AUTH-005",
+  "test_status": "pass",
+  "evidence": [
+   "adatbázis/szinkron: TEST-AUTH-005/006/007 meghívás és tagság > csak tulajdonos hívhat meg; a token e-mailhez kötött, egyszeri, visszavonható, lejár",
+   "E2E: TEST-AUTH-005/007 meghívó egyszeri, tulajdonátadás friss kóddal"
+  ]
+ },
+ {
+  "id": "AUTH-006",
+  "phase": 3,
+  "title": "Tagkezelés",
+  "requirement_id": "REQ-AUTH-006",
+  "requirement": "Tulajdonos/szerkesztő/megtekintő, eltávolítás, role változtatás",
+  "dependencies": [
+   "AUTH-005"
+  ],
+  "priority": "Kritikus",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-AUTH-006",
+  "test_status": "pass",
+  "evidence": [
+   "adatbázis/szinkron: szerepkörök a műveleteknél > megtekintő csak személyes adatot írhat",
+   "E2E: TEST-AUTH-006/QA-006 megtekintő felülete és visszavont hozzáférés",
+   "adatbázis/szinkron: TEST-AUTH-005/006/007 meghívás és tagság > szerepemelés és tulajdonátadás csak tulajdonosnak, friss OTP-vel"
+  ]
+ },
+ {
+  "id": "AUTH-007",
+  "phase": 3,
+  "title": "Tulajdonjog",
+  "requirement_id": "REQ-AUTH-007",
+  "requirement": "Atomi átadás, tulajdonos nem léphet ki átadás nélkül",
+  "dependencies": [
+   "AUTH-006"
+  ],
+  "priority": "Kritikus",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-AUTH-007",
+  "test_status": "pass",
+  "evidence": [
+   "adatbázis/szinkron: TEST-AUTH-005/006/007 meghívás és tagság > két párhuzamos átadásból pontosan egy tulajdonos lesz",
+   "E2E: TEST-AUTH-005/007 meghívó egyszeri, tulajdonátadás friss kóddal"
+  ]
+ },
+ {
+  "id": "AUTH-008",
+  "phase": 3,
+  "title": "Session és offline kapu",
+  "requirement_id": "REQ-AUTH-008",
+  "requirement": "30 nap utolsó online hitelesítéstől, első login online, revocation és helyi purge",
+  "dependencies": [
+   "AUTH-007"
+  ],
+  "priority": "Kritikus",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-AUTH-008",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-AUTH-008 30 nap után zárol, a függő művelet megmarad és belépés után lefut",
+   "egység/komponens: tárolás > TEST-AUTH-008 30 napos offline kapu, visszaállított óra sem hosszabbít",
+   "adatbázis/szinkron: SYNC-016/017 visszavonás, újraszinkron, visszavont hozzáférés > visszavont hozzáférés: a függő művelet nem hat, a helyi adat törölhető"
+  ]
+ },
+ {
+  "id": "AUTH-009",
+  "phase": 3,
+  "title": "Fiókadatok",
+  "requirement_id": "REQ-AUTH-009",
+  "requirement": "JSON export, fióktörlés anonimizálással, közös tárgyak maradnak",
+  "dependencies": [
+   "AUTH-008"
+  ],
+  "priority": "Kritikus",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-AUTH-009",
+  "test_status": "pass",
+  "evidence": [
+   "adatbázis/szinkron: TEST-AUTH-008/009/010 visszavonás, fiók- és garázstörlés > fióktörlés: export, anonimizálás, a közös tárgy marad"
+  ]
+ },
+ {
+  "id": "AUTH-010",
+  "phase": 3,
+  "title": "Garázstörlés és logout",
+  "requirement_id": "REQ-AUTH-010",
+  "requirement": "Online reauth, név begépelése, QR invalid, függő műveletek figyelmeztetése, globális logout",
+  "dependencies": [
+   "AUTH-009"
+  ],
+  "priority": "Kritikus",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-AUTH-010",
+  "test_status": "pass",
+  "evidence": [
+   "adatbázis/szinkron: TEST-AUTH-008/009/010 visszavonás, fiók- és garázstörlés > garázstörlés csak pontos névvel, minden adat eltűnik",
+   "E2E: TEST-AUTH-010 kijelentkezés: függő művelet figyelmeztet, helyi adat törlődik; globális kijelentkezés",
+   "egység/komponens: TEST-QA-002 komponensek > gépelt megerősítés és hibahatár"
+  ]
+ },
+ {
+  "id": "SYNC-001",
+  "phase": 4,
+  "title": "Dexie séma",
+  "requirement_id": "REQ-SYNC-001",
+  "requirement": "Felhasználó/garázs izoláció, verziózott migráció, reaktív query",
+  "dependencies": [
+   "AUTH-010"
+  ],
+  "priority": "Kritikus",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-SYNC-001",
+  "test_status": "pass",
+  "evidence": [
+   "egység/komponens: tárolás > TEST-SYNC-001 felhasználók adatbázisa elkülönül; megtekintő nem ír; betelt tárhely érthető hiba",
+   "egység/komponens: tárolás > TEST-QA-008 Dexie 1 → 2 frissítés: a függő művelet megmarad és biztonságosan elküldhető"
+  ]
+ },
+ {
+  "id": "SYNC-002",
+  "phase": 4,
+  "title": "Első snapshot",
+  "requirement_id": "REQ-SYNC-002",
+  "requirement": "Teljes jogosult készlet és layout, konzisztens kurzor",
+  "dependencies": [
+   "SYNC-001"
+  ],
+  "priority": "Kritikus",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-SYNC-002",
+  "test_status": "pass",
+  "evidence": [
+   "adatbázis/szinkron: SYNC-001..007 alapút > első snapshot, outbox, push, másik eszköz pull"
+  ]
+ },
+ {
+  "id": "SYNC-003",
+  "phase": 4,
+  "title": "Outbox",
+  "requirement_id": "REQ-SYNC-003",
+  "requirement": "Helyi módosítás és UUID művelet egy tranzakcióban",
+  "dependencies": [
+   "SYNC-002"
+  ],
+  "priority": "Kritikus",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-SYNC-003",
+  "test_status": "pass",
+  "evidence": [
+   "egység/komponens: tárolás > TEST-SYNC-001 felhasználók adatbázisa elkülönül; megtekintő nem ír; betelt tárhely érthető hiba",
+   "adatbázis/szinkron: SYNC-001..007 alapút > offline művelet azonnal látszik, visszakapcsoláskor pontosan egyszer szinkronizál"
+  ]
+ },
+ {
+  "id": "SYNC-004",
+  "phase": 4,
+  "title": "Optimista állapot",
+  "requirement_id": "REQ-SYNC-004",
+  "requirement": "Helyi azonnali megjelenítés, szerver alap és függő műveletek újrajátszása",
+  "dependencies": [
+   "SYNC-003"
+  ],
+  "priority": "Kritikus",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-SYNC-004",
+  "test_status": "pass",
+  "evidence": [
+   "adatbázis/szinkron: SYNC-001..007 alapút > offline művelet azonnal látszik, visszakapcsoláskor pontosan egyszer szinkronizál",
+   "adatbázis/szinkron: véletlen műveletsor azonos eredménye (seed 1)",
+   "adatbázis/szinkron: véletlen műveletsor azonos eredménye (seed 2)",
+   "adatbázis/szinkron: véletlen műveletsor azonos eredménye (seed 3)",
+   "adatbázis/szinkron: véletlen műveletsor azonos eredménye (seed 4)",
+   "adatbázis/szinkron: véletlen műveletsor azonos eredménye (seed 5)"
+  ]
+ },
+ {
+  "id": "SYNC-005",
+  "phase": 4,
+  "title": "Push",
+  "requirement_id": "REQ-SYNC-005",
+  "requirement": "Függőségi sorrend, korlátozott batch, egyedi eredmény",
+  "dependencies": [
+   "SYNC-004"
+  ],
+  "priority": "Kritikus",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-SYNC-005",
+  "test_status": "pass",
+  "evidence": [
+   "egység/komponens: TEST-SYNC motor > nagy várakozó sor kötegekben, sorrendben megy ki",
+   "adatbázis/szinkron: TEST-DB-010 idempotencia, függőség, lejárat > ütközött művelettől függő blokkolt, a független lefut"
+  ]
+ },
+ {
+  "id": "SYNC-006",
+  "phase": 4,
+  "title": "Pull",
+  "requirement_id": "REQ-SYNC-006",
+  "requirement": "Tartós kurzor, törlési jelzők, lapozás és atomikus helyi alkalmazás",
+  "dependencies": [
+   "SYNC-005"
+  ],
+  "priority": "Kritikus",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-SYNC-006",
+  "test_status": "pass",
+  "evidence": [
+   "egység/komponens: TEST-SYNC motor > snapshot → outbox → push → lapozott pull; üres körben nincs felesleges újrabázisolás",
+   "egység/komponens: szerveroldali tárgytörlés a helyi készletsort is törli, a leltársort megtartja; el nem küldött művelet nyom nélkül visszavonható"
+  ]
+ },
+ {
+  "id": "SYNC-007",
+  "phase": 4,
+  "title": "Idempotens retry",
+  "requirement_id": "REQ-SYNC-007",
+  "requirement": "Elveszett válasz esetén ugyanaz az ID, backoff jitter",
+  "dependencies": [
+   "SYNC-006"
+  ],
+  "priority": "Kritikus",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-SYNC-007",
+  "test_status": "pass",
+  "evidence": [
+   "adatbázis/szinkron: SYNC-001..007 alapút > elveszett válasz után ugyanaz az azonosító megy, nincs dupla könyvelés",
+   "egység/komponens: TEST-SYNC motor > hálózati hiba: ugyanaz az ID, jitteres visszalépés; programhiba nem nyelődik el"
+  ]
+ },
+ {
+  "id": "SYNC-008",
+  "phase": 4,
+  "title": "Trigger",
+  "requirement_id": "REQ-SYNC-008",
+  "requirement": "Indítás, online, foreground, művelet, 30 mp szükség szerint, Realtime csak jelzés",
+  "dependencies": [
+   "SYNC-007"
+  ],
+  "priority": "Kritikus",
+  "complexity": "L",
+  "status": "Partial",
+  "test_id": "TEST-SYNC-008",
+  "test_status": "partial",
+  "evidence": [
+   "egység/komponens: TEST-SYNC motor > start/stop: a művelet azonnal szinkront kér, leállítás után nem",
+   "egység/komponens: időzített újrapróbálás és rendszeres frissítés; rejtett lapon nem fut"
+  ],
+  "note": "Indítás, online, előtér, művelet és 30 mp-es trigger tesztelve. A Supabase Realtime jelzés csak valódi projekten ellenőrizhető; nélküle a lekérdezés működik."
+ },
+ {
+  "id": "SYNC-009",
+  "phase": 4,
+  "title": "Többlapos koordináció",
+  "requirement_id": "REQ-SYNC-009",
+  "requirement": "Egy sync vezető, tab kommunikáció és biztonságos failover",
+  "dependencies": [
+   "SYNC-008"
+  ],
+  "priority": "Kritikus",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-SYNC-009",
+  "test_status": "pass",
+  "evidence": [
+   "egység/komponens: TEST-SYNC motor > TEST-SYNC-009 két lap: csak a zárat tartó szinkronizál, bezárásakor a másik veszi át",
+   "egység/komponens: visszavont hozzáférésről a másik lap is értesül; BroadcastChannel nélkül is működik"
+  ]
+ },
+ {
+  "id": "SYNC-010",
+  "phase": 4,
+  "title": "Delta konfliktus",
+  "requirement_id": "REQ-SYNC-010",
+  "requirement": "Két növelés összeadódik, negatív kivétel elutasítva",
+  "dependencies": [
+   "SYNC-009"
+  ],
+  "priority": "Kritikus",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-SYNC-010",
+  "test_status": "pass",
+  "evidence": [
+   "adatbázis/szinkron: TEST-SYNC-010 egyidejű növelések összeadódnak",
+   "adatbázis/szinkron: TEST-QA-005 10 darabból egyidejű -7 és -5: az egyik ütközik, a készlet nem negatív",
+   "adatbázis/szinkron: SYNC-010..014 ütközések > 10 darabból -7 és -5: nincs negatív, az egyik eszköz ütközést kap és javítja"
+  ]
+ },
+ {
+  "id": "SYNC-011",
+  "phase": 4,
+  "title": "Mezőkonfliktus",
+  "requirement_id": "REQ-SYNC-011",
+  "requirement": "Eltérő mezők merge, azonos mező döntés, törlés nyer",
+  "dependencies": [
+   "SYNC-010"
+  ],
+  "priority": "Kritikus",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-SYNC-011",
+  "test_status": "pass",
+  "evidence": [
+   "adatbázis/szinkron: TEST-SYNC-011 mezőszintű összefésülés > eltérő mező összeolvad, azonos mező ütközik, törlés nyer",
+   "adatbázis/szinkron: SYNC-010..014 ütközések > mezőütközés: szerver megtartása és saját megtartása"
+  ]
+ },
+ {
+  "id": "SYNC-012",
+  "phase": 4,
+  "title": "Layout és doboz konfliktus",
+  "requirement_id": "REQ-SYNC-012",
+  "requirement": "Verzió és részfa ellenőrzés, választható hely",
+  "dependencies": [
+   "SYNC-011"
+  ],
+  "priority": "Kritikus",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-SYNC-012",
+  "test_status": "pass",
+  "evidence": [
+   "adatbázis/szinkron: SYNC-010..014 ütközések > alaprajz- és leltárütközés újraegyeztethető",
+   "adatbázis/szinkron: TEST-SYNC-012/LAY szerveroldali alaprajz > verzió, átfedés, szobahatár, foglalt polc, kódcsere"
+  ]
+ },
+ {
+  "id": "SYNC-013",
+  "phase": 4,
+  "title": "Leltár konfliktus",
+  "requirement_id": "REQ-SYNC-013",
+  "requirement": "Kiinduló verzió és újraegyeztetés",
+  "dependencies": [
+   "SYNC-012"
+  ],
+  "priority": "Kritikus",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-SYNC-013",
+  "test_status": "pass",
+  "evidence": [
+   "adatbázis/szinkron: SYNC-010..014 ütközések > alaprajz- és leltárütközés újraegyeztethető",
+   "adatbázis/szinkron: TEST-ADV-008 leltár lezárás > közben változott készletnél atomi ütközés, felülbírálással korrekció"
+  ]
+ },
+ {
+  "id": "SYNC-014",
+  "phase": 4,
+  "title": "Konfliktusközpont",
+  "requirement_id": "REQ-SYNC-014",
+  "requirement": "Helyi/szerver érték, függő blokkolás csak érintetteknél, új ID javításkor",
+  "dependencies": [
+   "SYNC-013"
+  ],
+  "priority": "Kritikus",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-SYNC-014",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-SYNC-014 két felhasználó ütközése és megoldása a felületen",
+   "egység/komponens: TEST-QA-002 komponensek > ütközésnél mindkét érték látszik, a saját megtartása új műveletet készít",
+   "egység/komponens: TEST-SYNC-014/016 ütközéskezelés > minden ütközéstípushoz helyes javítás"
+  ]
+ },
+ {
+  "id": "SYNC-015",
+  "phase": 4,
+  "title": "Sync panel",
+  "requirement_id": "REQ-SYNC-015",
+  "requirement": "Utolsó siker, függő szám/lista, manuális sync, helyi mentve állapot",
+  "dependencies": [
+   "SYNC-014"
+  ],
+  "priority": "Kritikus",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-SYNC-015",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-QA-004 offline: felvétel, újraindítás repülő módban, visszakapcsoláskor pontosan egyszeri szinkron",
+   "E2E: TEST-SYNC-014 két felhasználó ütközése és megoldása a felületen"
+  ]
+ },
+ {
+  "id": "SYNC-016",
+  "phase": 4,
+  "title": "Visszavonás",
+  "requirement_id": "REQ-SYNC-016",
+  "requirement": "Csak biztosan el nem küldött függőségmentes művelet vagy ellenművelet",
+  "dependencies": [
+   "SYNC-015"
+  ],
+  "priority": "Kritikus",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-SYNC-016",
+  "test_status": "pass",
+  "evidence": [
+   "adatbázis/szinkron: SYNC-016/017 visszavonás, újraszinkron, visszavont hozzáférés > el nem küldött művelet törlődik, elküldött ellenművelettel fordul vissza, törlés nem vonható vissza",
+   "egység/komponens: TEST-SYNC-014/016 ütközéskezelés > ellenművelet csak visszafordíthatóhoz"
+  ]
+ },
+ {
+  "id": "SYNC-017",
+  "phase": 4,
+  "title": "Újraszinkron",
+  "requirement_id": "REQ-SYNC-017",
+  "requirement": "Függő outbox megőrzése, régi kurzor snapshot, lejárt ID nem fut vakon",
+  "dependencies": [
+   "SYNC-016"
+  ],
+  "priority": "Kritikus",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-SYNC-017",
+  "test_status": "pass",
+  "evidence": [
+   "adatbázis/szinkron: SYNC-016/017 visszavonás, újraszinkron, visszavont hozzáférés > elavult kurzor: snapshot, a függő outbox megmarad és lefut",
+   "adatbázis/szinkron: SYNC-016/017 visszavonás, újraszinkron, visszavont hozzáférés > lejárt művelet karanténba kerül, nem fut vakon"
+  ]
+ },
+ {
+  "id": "SYNC-018",
+  "phase": 4,
+  "title": "Tárhely és teszt",
+  "requirement_id": "REQ-SYNC-018",
+  "requirement": "Persist kérés ahol lehet, quota kezelés, hálózatvesztés és két kliens teszt",
+  "dependencies": [
+   "SYNC-017"
+  ],
+  "priority": "Kritikus",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-SYNC-018",
+  "test_status": "pass",
+  "evidence": [
+   "egység/komponens: belső kvótahiba is felismerhető",
+   "egység/komponens: tárolás > TEST-SYNC-001 felhasználók adatbázisa elkülönül; megtekintő nem ír; betelt tárhely érthető hiba",
+   "adatbázis/szinkron: SYNC-001..007 alapút > új példány ugyanazon az adatbázison (újraindítás) folytatja az outboxot"
+  ]
+ },
+ {
+  "id": "INV-001",
+  "phase": 5,
+  "title": "Tárgy felvétel",
+  "requirement_id": "REQ-INV-001",
+  "requirement": "Név/hely kötelező, alap 1 db, kategória/megjegyzés opcionális",
+  "dependencies": [
+   "SYNC-018"
+  ],
+  "priority": "Magas",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-INV-001",
+  "test_status": "pass",
+  "evidence": [
+   "egység/komponens: TEST-QA-002 komponensek > üres űrlap nem menthető, a hiba a mezőhöz kötött és felolvasható",
+   "E2E: TEST-QA-003 teljes készletfolyamat: felvétel, módosítás, mozgatás, kölcsön, archiválás, törlés"
+  ]
+ },
+ {
+  "id": "INV-002",
+  "phase": 5,
+  "title": "Tárgyadatlap",
+  "requirement_id": "REQ-INV-002",
+  "requirement": "Helyenként készlet, ikon/szín, vásárlási dátum, állapot, címke, szöveges egyedi mező",
+  "dependencies": [
+   "INV-001"
+  ],
+  "priority": "Magas",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-INV-002",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-QA-003 teljes készletfolyamat: felvétel, módosítás, mozgatás, kölcsön, archiválás, törlés",
+   "egység/komponens: TEST-QA-002 komponensek > szerkesztés csak a változott mezőt küldi"
+  ]
+ },
+ {
+  "id": "INV-003",
+  "phase": 5,
+  "title": "Készlet gyorsgomb",
+  "requirement_id": "REQ-INV-003",
+  "requirement": "±1/5/10, egyedi egész, negatív tiltás",
+  "dependencies": [
+   "INV-002"
+  ],
+  "priority": "Magas",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-INV-003",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-QA-003 teljes készletfolyamat: felvétel, módosítás, mozgatás, kölcsön, archiválás, törlés",
+   "egység/komponens: TEST-QA-002 komponensek > mennyiségmező: csak egész, határok között"
+  ]
+ },
+ {
+  "id": "INV-004",
+  "phase": 5,
+  "title": "Készletkorrekció",
+  "requirement_id": "REQ-INV-004",
+  "requirement": "Tényleges mennyiség, audit, verzió",
+  "dependencies": [
+   "INV-003"
+  ],
+  "priority": "Magas",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-INV-004",
+  "test_status": "pass",
+  "evidence": [
+   "egység/komponens: reducer: készlet > létrehozás, delta, korrekció, mozgatás, nulla megőrzése",
+   "adatbázis/szinkron: TEST-DB-004/006 készlet > korrekció csak a látott mennyiségre épülhet"
+  ]
+ },
+ {
+  "id": "INV-005",
+  "phase": 5,
+  "title": "Mozgatás",
+  "requirement_id": "REQ-INV-005",
+  "requirement": "Részleges és teljes, célhely összevonás",
+  "dependencies": [
+   "INV-004"
+  ],
+  "priority": "Magas",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-INV-005",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-QA-003 teljes készletfolyamat: felvétel, módosítás, mozgatás, kölcsön, archiválás, törlés",
+   "adatbázis/szinkron: TEST-DB-004/006 készlet > részleges és teljes mozgatás, összevonás a célhelyen"
+  ]
+ },
+ {
+  "id": "INV-006",
+  "phase": 5,
+  "title": "Doboz létrehozás",
+  "requirement_id": "REQ-INV-006",
+  "requirement": "Típus/szín/ikon/név/hely/megjegyzés, automatikus szerkeszthető azonosító",
+  "dependencies": [
+   "INV-005"
+  ],
+  "priority": "Magas",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-INV-006",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-INV-006/008 doboz létrehozása, tartalommal mozgatása, foglalt törlés tiltása, üres másolat",
+   "adatbázis/szinkron: TEST-DB-003/007 helyhierarchia > azonos automatikus kód: a szerver új kódot ad; kézi kód: ütközés"
+  ]
+ },
+ {
+  "id": "INV-007",
+  "phase": 5,
+  "title": "Doboz tartalom",
+  "requirement_id": "REQ-INV-007",
+  "requirement": "Kereshető hierarchia, max 3, üres doboz és üres duplikáció",
+  "dependencies": [
+   "INV-006"
+  ],
+  "priority": "Magas",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-INV-007",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-INV-006/008 doboz létrehozása, tartalommal mozgatása, foglalt törlés tiltása, üres másolat",
+   "adatbázis/szinkron: TEST-DB-003/007 helyhierarchia > két dobozszint megy, a harmadik és a ciklus nem"
+  ]
+ },
+ {
+  "id": "INV-008",
+  "phase": 5,
+  "title": "Doboz mozgatás",
+  "requirement_id": "REQ-INV-008",
+  "requirement": "Tartalom származtatott helye, egyetlen művelet",
+  "dependencies": [
+   "INV-007"
+  ],
+  "priority": "Magas",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-INV-008",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-INV-006/008 doboz létrehozása, tartalommal mozgatása, foglalt törlés tiltása, üres másolat"
+  ]
+ },
+ {
+  "id": "INV-009",
+  "phase": 5,
+  "title": "Kategóriák",
+  "requirement_id": "REQ-INV-009",
+  "requirement": "15 seed, két szint, kézi sorrend, törléskor átsorolás",
+  "dependencies": [
+   "INV-008"
+  ],
+  "priority": "Magas",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-INV-009",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-INV-009/010/011 alkategória, ikonkereső, címke, kategóriafüggő mező, törlés átsorolással",
+   "adatbázis/szinkron: TEST-DB-005 kategória, címke, mező > két szint, átsorolás törléskor, mező és címke kaszkád",
+   "adatbázis/szinkron: TEST-DB-001/002 alapséma és alapsablon > 7 állvány, 35 polc, 1 ajtó, 15 kategória, 1 virtuális hely"
+  ]
+ },
+ {
+  "id": "INV-010",
+  "phase": 5,
+  "title": "Ikonok és színek",
+  "requirement_id": "REQ-INV-010",
+  "requirement": "Legalább 100 kereshető ikon, előre definiált paletta, felülírás",
+  "dependencies": [
+   "INV-009"
+  ],
+  "priority": "Magas",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-INV-010",
+  "test_status": "pass",
+  "evidence": [
+   "egység/komponens: TEST-3D elrendezés > 15–25 modell, 100+ kereshető ikon, automatikus és felülírt modell",
+   "E2E: TEST-INV-009/010/011 alkategória, ikonkereső, címke, kategóriafüggő mező, törlés átsorolással"
+  ]
+ },
+ {
+  "id": "INV-011",
+  "phase": 5,
+  "title": "Címkék és mezők",
+  "requirement_id": "REQ-INV-011",
+  "requirement": "Több címke, kategóriafüggő egyszerű szövegmező",
+  "dependencies": [
+   "INV-010"
+  ],
+  "priority": "Magas",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-INV-011",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-INV-009/010/011 alkategória, ikonkereső, címke, kategóriafüggő mező, törlés átsorolással"
+  ]
+ },
+ {
+  "id": "INV-012",
+  "phase": 5,
+  "title": "Archiválás",
+  "requirement_id": "REQ-INV-012",
+  "requirement": "Nulla és archivált alapból rejtett, visszaaktiválás",
+  "dependencies": [
+   "INV-011"
+  ],
+  "priority": "Magas",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-INV-012",
+  "test_status": "pass",
+  "evidence": [
+   "egység/komponens: TEST-UX-003/004 keresés > ékezet, kategória, hely, doboz, megjegyzés, elgépelés, rendezés, rejtett nulla",
+   "E2E: TEST-UX-009 tömeges művelet megerősítéssel, TEST-UX-012 nem mentett űrlap védelme"
+  ]
+ },
+ {
+  "id": "INV-013",
+  "phase": 5,
+  "title": "Végleges törlés",
+  "requirement_id": "REQ-INV-013",
+  "requirement": "Megerősítés, nincs undo/lomtár, aktív kölcsön tilt",
+  "dependencies": [
+   "INV-012"
+  ],
+  "priority": "Magas",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-INV-013",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-QA-003 teljes készletfolyamat: felvétel, módosítás, mozgatás, kölcsön, archiválás, törlés",
+   "adatbázis/szinkron: TEST-DB-009 audit > szereplővel naplóz, törlés után csak minimális bejegyzés marad"
+  ]
+ },
+ {
+  "id": "INV-014",
+  "phase": 5,
+  "title": "Előzmények",
+  "requirement_id": "REQ-INV-014",
+  "requirement": "Adatlapon ki/mikor/típus, létrehozó és utolsó készletmódosító",
+  "dependencies": [
+   "INV-013"
+  ],
+  "priority": "Magas",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-INV-014",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-QA-003 teljes készletfolyamat: felvétel, módosítás, mozgatás, kölcsön, archiválás, törlés",
+   "adatbázis/szinkron: TEST-DB-009 audit > szereplővel naplóz, törlés után csak minimális bejegyzés marad"
+  ]
+ },
+ {
+  "id": "INV-015",
+  "phase": 5,
+  "title": "Duplikáció",
+  "requirement_id": "REQ-INV-015",
+  "requirement": "Szerkeszthető másolat, hasonló név figyelmeztetés",
+  "dependencies": [
+   "INV-014"
+  ],
+  "priority": "Magas",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-INV-015",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-INV-006/008 doboz létrehozása, tartalommal mozgatása, foglalt törlés tiltása, üres másolat",
+   "egység/komponens: TEST-QA-002 komponensek > üres űrlap nem menthető, a hiba a mezőhöz kötött és felolvasható"
+  ]
+ },
+ {
+  "id": "INV-016",
+  "phase": 5,
+  "title": "Gyors felvétel",
+  "requirement_id": "REQ-INV-016",
+  "requirement": "Polcról előtöltött hely, mentés és következő, Elhelyezésre vár virtuális hely",
+  "dependencies": [
+   "INV-015"
+  ],
+  "priority": "Magas",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-INV-016",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-ADV-006/007/008 leltár: számolás, talált tárgy, félbehagyás, lezárás",
+   "E2E: TEST-QR-011 sorozatos beolvasás pakoláshoz"
+  ]
+ },
+ {
+  "id": "LAY-001",
+  "phase": 6,
+  "title": "Geometria",
+  "requirement_id": "REQ-LAY-001",
+  "requirement": "Egész mm, közös 2D/3D koordináták, validáció",
+  "dependencies": [
+   "INV-016"
+  ],
+  "priority": "Magas",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-LAY-001",
+  "test_status": "pass",
+  "evidence": [
+   "egység/komponens: TEST-LAY geometria > az alapsablon a specifikáció szerinti: 2500×4000, 3+4 állvány, 35 polc, ajtó a B1 fölött a bal falon",
+   "egység/komponens: TEST-3D elrendezés > rendezett helyek a polcon belül, túlcsordulás +N, közös koordináták a 2D-vel"
+  ]
+ },
+ {
+  "id": "LAY-002",
+  "phase": 6,
+  "title": "Alapsablon",
+  "requirement_id": "REQ-LAY-002",
+  "requirement": "4000×2500 mm, bal 3 jobb 4, 35 polc, ajtó B1 fölött bal falon",
+  "dependencies": [
+   "LAY-001"
+  ],
+  "priority": "Magas",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-LAY-002",
+  "test_status": "pass",
+  "evidence": [
+   "egység/komponens: TEST-LAY geometria > az alapsablon a specifikáció szerinti: 2500×4000, 3+4 állvány, 35 polc, ajtó a B1 fölött a bal falon"
+  ]
+ },
+ {
+  "id": "LAY-003",
+  "phase": 6,
+  "title": "Üres sablon",
+  "requirement_id": "REQ-LAY-003",
+  "requirement": "Szerkeszthető téglalap, onboarding választás",
+  "dependencies": [
+   "LAY-002"
+  ],
+  "priority": "Magas",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-LAY-003",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-LAY-003 üres garázs saját mérettel, első állvány"
+  ]
+ },
+ {
+  "id": "LAY-004",
+  "phase": 6,
+  "title": "SVG alaprajz",
+  "requirement_id": "REQ-LAY-004",
+  "requirement": "Kattintható állványok, ajtó, folyosó, kiválasztás",
+  "dependencies": [
+   "LAY-003"
+  ],
+  "priority": "Magas",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-LAY-004",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-3D-006/007/012/016 állvány és polc kiválasztása, nézetváltás, kontextusvesztés utáni 2D"
+  ]
+ },
+ {
+  "id": "LAY-005",
+  "phase": 6,
+  "title": "Szerkesztő",
+  "requirement_id": "REQ-LAY-005",
+  "requirement": "Külön 2D edit mód élő 3D előnézettel",
+  "dependencies": [
+   "LAY-004"
+  ],
+  "priority": "Magas",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-LAY-005",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-LAY-005..011 szerkesztő: húzás rácsra, átfedés tiltása, visszavonás, másolat, mentés; oldalsáv és grafikon"
+  ]
+ },
+ {
+  "id": "LAY-006",
+  "phase": 6,
+  "title": "Állvány paraméterek",
+  "requirement_id": "REQ-LAY-006",
+  "requirement": "Név, szélesség, mélység, magasság, pozíció, forgatás, polcszám",
+  "dependencies": [
+   "LAY-005"
+  ],
+  "priority": "Magas",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-LAY-006",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-LAY-005..011 szerkesztő: húzás rácsra, átfedés tiltása, visszavonás, másolat, mentés; oldalsáv és grafikon"
+  ]
+ },
+ {
+  "id": "LAY-007",
+  "phase": 6,
+  "title": "Polc paraméterek",
+  "requirement_id": "REQ-LAY-007",
+  "requirement": "Alulról számozás, egyedi magasság, stabil ID és megjelenítési név",
+  "dependencies": [
+   "LAY-006"
+  ],
+  "priority": "Magas",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-LAY-007",
+  "test_status": "pass",
+  "evidence": [
+   "egység/komponens: TEST-LAY geometria > hibák: átfedés, kilógás, polc, kód",
+   "adatbázis/szinkron: TEST-SYNC-012/LAY szerveroldali alaprajz > verzió, átfedés, szobahatár, foglalt polc, kódcsere"
+  ]
+ },
+ {
+  "id": "LAY-008",
+  "phase": 6,
+  "title": "Snap és ütközés",
+  "requirement_id": "REQ-LAY-008",
+  "requirement": "5 cm kapcsolható grid, átfedés és szobán kívül tiltás",
+  "dependencies": [
+   "LAY-007"
+  ],
+  "priority": "Magas",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-LAY-008",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-LAY-005..011 szerkesztő: húzás rácsra, átfedés tiltása, visszavonás, másolat, mentés; oldalsáv és grafikon",
+   "egység/komponens: TEST-LAY geometria > hibák: átfedés, kilógás, polc, kód"
+  ]
+ },
+ {
+  "id": "LAY-009",
+  "phase": 6,
+  "title": "Egyéb objektumok",
+  "requirement_id": "REQ-LAY-009",
+  "requirement": "Ajtó, munkapad, szekrény, padlózónák",
+  "dependencies": [
+   "LAY-008"
+  ],
+  "priority": "Magas",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-LAY-009",
+  "test_status": "pass",
+  "evidence": [
+   "egység/komponens: reducer: dobozok és alaprajz > alaprajz mentése: verzió, hibák, törlés, kódütközés dobozzal",
+   "E2E: TEST-LAY-003 üres garázs saját mérettel, első állvány"
+  ]
+ },
+ {
+  "id": "LAY-010",
+  "phase": 6,
+  "title": "Duplikáció és törlés",
+  "requirement_id": "REQ-LAY-010",
+  "requirement": "Üres szerkezeti másolat, foglalt hely nem törölhető",
+  "dependencies": [
+   "LAY-009"
+  ],
+  "priority": "Magas",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-LAY-010",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-LAY-005..011 szerkesztő: húzás rácsra, átfedés tiltása, visszavonás, másolat, mentés; oldalsáv és grafikon",
+   "egység/komponens: TEST-LAY geometria > másolat új azonosítókkal, szabad kód"
+  ]
+ },
+ {
+  "id": "LAY-011",
+  "phase": 6,
+  "title": "Undo redo",
+  "requirement_id": "REQ-LAY-011",
+  "requirement": "Szerkesztő draft, külön mentés, verzióütközés",
+  "dependencies": [
+   "LAY-010"
+  ],
+  "priority": "Magas",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-LAY-011",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-LAY-005..011 szerkesztő: húzás rácsra, átfedés tiltása, visszavonás, másolat, mentés; oldalsáv és grafikon",
+   "adatbázis/szinkron: TEST-SYNC-012/LAY szerveroldali alaprajz > verzió, átfedés, szobahatár, foglalt polc, kódcsere"
+  ]
+ },
+ {
+  "id": "LAY-012",
+  "phase": 6,
+  "title": "Útvonal",
+  "requirement_id": "REQ-LAY-012",
+  "requirement": "Opcionális egyszerű járható út bejárattól, nincs út esetén jelzés",
+  "dependencies": [
+   "LAY-011"
+  ],
+  "priority": "Magas",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-LAY-012",
+  "test_status": "pass",
+  "evidence": [
+   "egység/komponens: TEST-LAY geometria > TEST-LAY-012 útvonal: van, nincs, nincs ajtó",
+   "E2E: TEST-3D-006/007/012/016 állvány és polc kiválasztása, nézetváltás, kontextusvesztés utáni 2D"
+  ]
+ },
+ {
+  "id": "3D-001",
+  "phase": 7,
+  "title": "Scene alap",
+  "requirement_id": "REQ-3D-001",
+  "requirement": "Three/R3F/Drei, izometrikus prémium stílus, helyi assetek",
+  "dependencies": [
+   "LAY-012"
+  ],
+  "priority": "Magas",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-3D-001",
+  "test_status": "pass",
+  "evidence": [
+   "egység/komponens: TEST-3D elrendezés > 15–25 modell, 100+ kereshető ikon, automatikus és felülírt modell",
+   "E2E: TEST-QA-004 offline: felvétel, újraindítás repülő módban, visszakapcsoláskor pontosan egyszeri szinkron"
+  ]
+ },
+ {
+  "id": "3D-002",
+  "phase": 7,
+  "title": "Parametrikus Salgó",
+  "requirement_id": "REQ-3D-002",
+  "requirement": "Valós arányú fémváz, polcok, geometria újrafelhasználás",
+  "dependencies": [
+   "3D-001"
+  ],
+  "priority": "Magas",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-3D-002",
+  "test_status": "pass",
+  "evidence": [
+   "egység/komponens: TEST-3D elrendezés > rendezett helyek a polcon belül, túlcsordulás +N, közös koordináták a 2D-vel",
+   "E2E: TEST-QA-013 ismételt nézetváltás nem szivárogtat, rajzolási hívások korlátosak, tétlenül nincs rajzolás"
+  ]
+ },
+ {
+  "id": "3D-003",
+  "phase": 7,
+  "title": "Fal és padló",
+  "requirement_id": "REQ-3D-003",
+  "requirement": "Kamera szerint eltűnő falak, választható anyag/szín",
+  "dependencies": [
+   "3D-002"
+  ],
+  "priority": "Magas",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-3D-003",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-3D-012, TEST-PWA-004 átméretezhető panel, tárgy húzása 3D polcra, billentyűzet; TEST-QA-011 vizuális regresszió"
+  ]
+ },
+ {
+  "id": "3D-004",
+  "phase": 7,
+  "title": "Kamera módok",
+  "requirement_id": "REQ-3D-004",
+  "requirement": "Izometrikus/felülnézet/perspektíva, reset, felhasználói utolsó kamera",
+  "dependencies": [
+   "3D-003"
+  ],
+  "priority": "Magas",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-3D-004",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-3D-004/005 egyujjas forgatás, kétujjas nagyítás és pásztázás, visszaállítás, megőrzött kamera",
+   "egység/komponens: TEST-3D elrendezés > kamera: a teljes garázs látszik álló és fekvő képernyőn, a fókusz a nyitott oldalról néz"
+  ]
+ },
+ {
+  "id": "3D-005",
+  "phase": 7,
+  "title": "Érintés",
+  "requirement_id": "REQ-3D-005",
+  "requirement": "Egyujjas forgatás, kétujjas zoom/pan, nincs oldalmozgás",
+  "dependencies": [
+   "3D-004"
+  ],
+  "priority": "Magas",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-3D-005",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-3D-004/005 egyujjas forgatás, kétujjas nagyítás és pásztázás, visszaállítás, megőrzött kamera"
+  ],
+  "note": "Emulált érintéssel; valódi iPhone-on UAT."
+ },
+ {
+  "id": "3D-006",
+  "phase": 7,
+  "title": "Állvány fókusz",
+  "requirement_id": "REQ-3D-006",
+  "requirement": "Kamera zoom, más állványok halványulnak, számlálók",
+  "dependencies": [
+   "3D-005"
+  ],
+  "priority": "Magas",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-3D-006",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-3D-006/007/012/016 állvány és polc kiválasztása, nézetváltás, kontextusvesztés utáni 2D",
+   "egység/komponens: TEST-3D elrendezés > kamera: a teljes garázs látszik álló és fekvő képernyőn, a fókusz a nyitott oldalról néz"
+  ]
+ },
+ {
+  "id": "3D-007",
+  "phase": 7,
+  "title": "Polc fókusz",
+  "requirement_id": "REQ-3D-007",
+  "requirement": "Kamera zoom, bottom sheet, polcazonosító, üres polc add",
+  "dependencies": [
+   "3D-006"
+  ],
+  "priority": "Magas",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-3D-007",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-3D-006/007/012/016 állvány és polc kiválasztása, nézetváltás, kontextusvesztés utáni 2D"
+  ]
+ },
+ {
+  "id": "3D-008",
+  "phase": 7,
+  "title": "Doboz vizualizáció",
+  "requirement_id": "REQ-3D-008",
+  "requirement": "Típus/szín/név/ID, rövid nyitási animáció",
+  "dependencies": [
+   "3D-007"
+  ],
+  "priority": "Magas",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-3D-008",
+  "test_status": "pass",
+  "evidence": [
+   "egység/komponens: TEST-3D elrendezés > rendezett helyek a polcon belül, túlcsordulás +N, közös koordináták a 2D-vel",
+   "E2E: TEST-QR-007 élő kamerakép felismerése, a kamera leáll találat után"
+  ]
+ },
+ {
+  "id": "3D-009",
+  "phase": 7,
+  "title": "Tárgymodellek",
+  "requirement_id": "REQ-3D-009",
+  "requirement": "15–25 low-poly generikus modell, kategória automatikus és override",
+  "dependencies": [
+   "3D-008"
+  ],
+  "priority": "Magas",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-3D-009",
+  "test_status": "pass",
+  "evidence": [
+   "egység/komponens: TEST-3D elrendezés > 15–25 modell, 100+ kereshető ikon, automatikus és felülírt modell"
+  ]
+ },
+ {
+  "id": "3D-010",
+  "phase": 7,
+  "title": "Mennyiség megjelenítés",
+  "requirement_id": "REQ-3D-010",
+  "requirement": "Egy modell ×N, rendezett elhelyezés, +N túlcsordulás, S/M/L illusztratív",
+  "dependencies": [
+   "3D-009"
+  ],
+  "priority": "Magas",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-3D-010",
+  "test_status": "pass",
+  "evidence": [
+   "egység/komponens: TEST-3D elrendezés > rendezett helyek a polcon belül, túlcsordulás +N, közös koordináták a 2D-vel"
+  ]
+ },
+ {
+  "id": "3D-011",
+  "phase": 7,
+  "title": "Keresési highlight",
+  "requirement_id": "REQ-3D-011",
+  "requirement": "Összes találati hely jelölése, kiválasztott hely kamera",
+  "dependencies": [
+   "3D-010"
+  ],
+  "priority": "Magas",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-3D-011",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-3D-006/007/012/016 állvány és polc kiválasztása, nézetváltás, kontextusvesztés utáni 2D"
+  ]
+ },
+ {
+  "id": "3D-012",
+  "phase": 7,
+  "title": "Mozgatás célpicker",
+  "requirement_id": "REQ-3D-012",
+  "requirement": "3D/2D/lista, desktop opcionális drag/drop",
+  "dependencies": [
+   "3D-011"
+  ],
+  "priority": "Magas",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-3D-012",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-3D-012, TEST-PWA-004 átméretezhető panel, tárgy húzása 3D polcra, billentyűzet; TEST-QA-011 vizuális regresszió"
+  ]
+ },
+ {
+  "id": "3D-013",
+  "phase": 7,
+  "title": "Animáció",
+  "requirement_id": "REQ-3D-013",
+  "requirement": "350–600ms kamera, reduced motion, breadcrumb/back",
+  "dependencies": [
+   "3D-012"
+  ],
+  "priority": "Magas",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-3D-013",
+  "test_status": "pass",
+  "evidence": [
+   "egység/komponens: TEST-3D elrendezés > kamera: a teljes garázs látszik álló és fekvő képernyőn, a fókusz a nyitott oldalról néz",
+   "E2E: TEST-3D-006/007/012/016 állvány és polc kiválasztása, nézetváltás, kontextusvesztés utáni 2D"
+  ]
+ },
+ {
+  "id": "3D-014",
+  "phase": 7,
+  "title": "Teljes képernyő",
+  "requirement_id": "REQ-3D-014",
+  "requirement": "Elrejthető UI, nincs idle forgás",
+  "dependencies": [
+   "3D-013"
+  ],
+  "priority": "Magas",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-3D-014",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-QA-013 ismételt nézetváltás nem szivárogtat, rajzolási hívások korlátosak, tétlenül nincs rajzolás"
+  ]
+ },
+ {
+  "id": "3D-015",
+  "phase": 7,
+  "title": "GPU optimalizáció",
+  "requirement_id": "REQ-3D-015",
+  "requirement": "Instancing, demand render, adaptív DPR, auto/low/medium/high",
+  "dependencies": [
+   "3D-014"
+  ],
+  "priority": "Magas",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-3D-015",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-QA-013 ismételt nézetváltás nem szivárogtat, rajzolási hívások korlátosak, tétlenül nincs rajzolás"
+  ]
+ },
+ {
+  "id": "3D-016",
+  "phase": 7,
+  "title": "Fallback és diagnosztika",
+  "requirement_id": "REQ-3D-016",
+  "requirement": "Context loss recovery, 2D fallback, FPS, offline assetek",
+  "dependencies": [
+   "3D-015"
+  ],
+  "priority": "Magas",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-3D-016",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-3D-006/007/012/016 állvány és polc kiválasztása, nézetváltás, kontextusvesztés utáni 2D",
+   "E2E: TEST-QA-004 offline: felvétel, újraindítás repülő módban, visszakapcsoláskor pontosan egyszeri szinkron"
+  ]
+ },
+ {
+  "id": "UX-001",
+  "phase": 8,
+  "title": "Kezdőlap",
+  "requirement_id": "REQ-UX-001",
+  "requirement": "3D alap, kereső, tárgytípus/doboz/polc szám, gyors műveletek",
+  "dependencies": [
+   "3D-016"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-UX-001",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-3D-006/007/012/016 állvány és polc kiválasztása, nézetváltás, kontextusvesztés utáni 2D",
+   "E2E: TEST-INV-006/008 doboz létrehozása, tartalommal mozgatása, foglalt törlés tiltása, üres másolat"
+  ]
+ },
+ {
+  "id": "UX-002",
+  "phase": 8,
+  "title": "Navigáció",
+  "requirement_id": "REQ-UX-002",
+  "requirement": "Garázs/Keresés/+/QR/Továbbiak, profil jobb fent, desktop sidebar",
+  "dependencies": [
+   "UX-001"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-UX-002",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-PWA-012/QA-011 axe WCAG 2.2 AA minden oldalon, világos és sötét témában, vízszintes túlcsordulás nélkül",
+   "E2E: TEST-LAY-005..011 szerkesztő: húzás rácsra, átfedés tiltása, visszavonás, másolat, mentés; oldalsáv és grafikon"
+  ]
+ },
+ {
+  "id": "UX-003",
+  "phase": 8,
+  "title": "Keresőindex",
+  "requirement_id": "REQ-UX-003",
+  "requirement": "Fuse, ékezetfüggetlen, név/kategória/címke/megjegyzés/mező/doboz/hely",
+  "dependencies": [
+   "UX-002"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-UX-003",
+  "test_status": "pass",
+  "evidence": [
+   "egység/komponens: TEST-UX-003/004 keresés > ékezet, kategória, hely, doboz, megjegyzés, elgépelés, rendezés, rejtett nulla"
+  ]
+ },
+ {
+  "id": "UX-004",
+  "phase": 8,
+  "title": "Szűrés és rendezés",
+  "requirement_id": "REQ-UX-004",
+  "requirement": "Kombinált kategória/hely/állapot/kedvenc/elérhetőség, mentett szűrők",
+  "dependencies": [
+   "UX-003"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-UX-004",
+  "test_status": "pass",
+  "evidence": [
+   "egység/komponens: TEST-UX-003/004 keresés > ékezet, kategória, hely, doboz, megjegyzés, elgépelés, rendezés, rejtett nulla"
+  ]
+ },
+ {
+  "id": "UX-005",
+  "phase": 8,
+  "title": "Találatok",
+  "requirement_id": "REQ-UX-005",
+  "requirement": "Ikon/név/qty/kategória/útvonal, adatlap és Megmutatás a garázsban",
+  "dependencies": [
+   "UX-004"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-UX-005",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-3D-006/007/012/016 állvány és polc kiválasztása, nézetváltás, kontextusvesztés utáni 2D",
+   "E2E: TEST-QA-003 teljes készletfolyamat: felvétel, módosítás, mozgatás, kölcsön, archiválás, törlés"
+  ]
+ },
+ {
+  "id": "UX-006",
+  "phase": 8,
+  "title": "Keresési előzmény",
+  "requirement_id": "REQ-UX-006",
+  "requirement": "Felhasználónként törölhető, korábbi és névjavaslatok",
+  "dependencies": [
+   "UX-005"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-UX-006",
+  "test_status": "pass",
+  "evidence": [
+   "egység/komponens: TEST-UX-003/004 keresés > ékezet, kategória, hely, doboz, megjegyzés, elgépelés, rendezés, rejtett nulla",
+   "E2E: TEST-UX-004/006 kombinált szűrő mentése, keresési előzmény törlése, kártyanézet; TEST-DASH-005/007 kedvenc, elhelyezésre váró, gyorsgomb kikapcsolása"
+  ]
+ },
+ {
+  "id": "UX-007",
+  "phase": 8,
+  "title": "Gyors hozzáadás",
+  "requirement_id": "REQ-UX-007",
+  "requirement": "Sheet/modal, utolsó hely/kategória, helypicker QR/hierarchia/térkép",
+  "dependencies": [
+   "UX-006"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-UX-007",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-QA-003 teljes készletfolyamat: felvétel, módosítás, mozgatás, kölcsön, archiválás, törlés",
+   "E2E: TEST-INV-009/010/011 alkategória, ikonkereső, címke, kategóriafüggő mező, törlés átsorolással"
+  ]
+ },
+ {
+  "id": "UX-008",
+  "phase": 8,
+  "title": "Listák",
+  "requirement_id": "REQ-UX-008",
+  "requirement": "Lista/kártyarács, sűrűség, összecsukható állvány/polc/doboz, üres szűrő",
+  "dependencies": [
+   "UX-007"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-UX-008",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-PWA-012/QA-011 axe WCAG 2.2 AA minden oldalon, világos és sötét témában, vízszintes túlcsordulás nélkül",
+   "E2E: TEST-UX-004/006 kombinált szűrő mentése, keresési előzmény törlése, kártyanézet; TEST-DASH-005/007 kedvenc, elhelyezésre váró, gyorsgomb kikapcsolása"
+  ]
+ },
+ {
+  "id": "UX-009",
+  "phase": 8,
+  "title": "Kontextusműveletek",
+  "requirement_id": "REQ-UX-009",
+  "requirement": "Swipe, long press, több kijelölés, törlés megerősítés",
+  "dependencies": [
+   "UX-008"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-UX-009",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-UX-009 tömeges művelet megerősítéssel, TEST-UX-012 nem mentett űrlap védelme",
+   "E2E: TEST-UX-009 hosszú nyomás menüje és balra-jobbra húzás"
+  ]
+ },
+ {
+  "id": "UX-010",
+  "phase": 8,
+  "title": "Garázs mód",
+  "requirement_id": "REQ-UX-010",
+  "requirement": "Nagy gomb, QR, gyors készlet, wake lock/hang/rezgés feature detection",
+  "dependencies": [
+   "UX-009"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-UX-010",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-UX-010 Garázs mód és TEST-ADV-003/004 hiány jelölése, módosítása, szűrése, előkerülése"
+  ],
+  "note": "A wake lock, hang és rezgés képességfüggő; valódi eszközön UAT."
+ },
+ {
+  "id": "UX-011",
+  "phase": 8,
+  "title": "Onboarding és súgó",
+  "requirement_id": "REQ-UX-011",
+  "requirement": "Sablon, opcionális demo, átugorható guide, magyar kereshető súgó",
+  "dependencies": [
+   "UX-010"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-UX-011",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-PWA-011 telepítési útmutató iPhone-on, telepített módban rejtve; TEST-UX-011 kereshető súgó és újraindítható bemutató; TEST-PWA-005 paletta és nagy betű",
+   "E2E: TEST-UX-009 tömeges művelet megerősítéssel, TEST-UX-012 nem mentett űrlap védelme"
+  ]
+ },
+ {
+  "id": "UX-012",
+  "phase": 8,
+  "title": "Űrlap és feedback",
+  "requirement_id": "REQ-UX-012",
+  "requirement": "Dirty form guard, toast, skeleton, billentyűzet, szomszéd polc navigáció",
+  "dependencies": [
+   "UX-011"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-UX-012",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-UX-009 tömeges művelet megerősítéssel, TEST-UX-012 nem mentett űrlap védelme",
+   "egység/komponens: TEST-QA-002 komponensek > üres űrlap nem menthető, a hiba a mezőhöz kötött és felolvasható"
+  ]
+ },
+ {
+  "id": "QR-001",
+  "phase": 9,
+  "title": "Stabil link",
+  "requirement_id": "REQ-QR-001",
+  "requirement": "UUID deep link állvány/polc/doboz/egyéb hely, átnevezés nem változtatja",
+  "dependencies": [
+   "UX-012"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-QR-001",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-QR-001/002/005/008/009 címke PNG letöltése, beolvasása képből, törölt és idegen kód",
+   "egység/komponens: TEST-QR-001 hivatkozás; hibaszövegek > csak saját formátumot fogad el, domainváltás után is"
+  ]
+ },
+ {
+  "id": "QR-002",
+  "phase": 9,
+  "title": "QR generálás",
+  "requirement_id": "REQ-QR-002",
+  "requirement": "Helyi, automatikus, rövid emberi ID, törölt objektum hiba",
+  "dependencies": [
+   "QR-001"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-QR-002",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-QR-001/002/005/008/009 címke PNG letöltése, beolvasása képből, törölt és idegen kód"
+  ]
+ },
+ {
+  "id": "QR-003",
+  "phase": 9,
+  "title": "Címkedesign",
+  "requirement_id": "REQ-QR-003",
+  "requirement": "Fehér/fekete, név/típus/ID/márka, 50×30 alap, 30×30/40×40/60×40/egyedi",
+  "dependencies": [
+   "QR-002"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-QR-003",
+  "test_status": "pass",
+  "evidence": [
+   "egység/komponens: TEST-QR-003/004/005 címkék > minden méretben belefér a QR és a 4 modulnyi csendes zóna, a szöveg nem lóg rá"
+  ]
+ },
+ {
+  "id": "QR-004",
+  "phase": 9,
+  "title": "Címkeszerkesztő",
+  "requirement_id": "REQ-QR-004",
+  "requirement": "Méret, betűméret, látható mezők, előnézet",
+  "dependencies": [
+   "QR-003"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-QR-004",
+  "test_status": "pass",
+  "evidence": [
+   "egység/komponens: TEST-QR-003/004/005 címkék > minden méretben belefér a QR és a 4 modulnyi csendes zóna, a szöveg nem lóg rá",
+   "egység/komponens: TEST-QR-003/004/005 címkék > SVG valós mm méret, escape-elt szöveg"
+  ]
+ },
+ {
+  "id": "QR-005",
+  "phase": 9,
+  "title": "Export",
+  "requirement_id": "REQ-QR-005",
+  "requirement": "PDF PNG SVG offline, fizikai méret és quiet zone",
+  "dependencies": [
+   "QR-004"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-QR-005",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-QR-005/006 PDF valós méretek: címkeoldal és A4 ív",
+   "egység/komponens: TEST-QR-003/004/005 címkék > az útvonal pontosan a kódmátrixot fedi le",
+   "E2E: TEST-QR-001/002/005/008/009 címke PNG letöltése, beolvasása képből, törölt és idegen kód"
+  ],
+  "note": "Papírra nyomtatott méret és olvashatóság UAT."
+ },
+ {
+  "id": "QR-006",
+  "phase": 9,
+  "title": "A4 batch",
+  "requirement_id": "REQ-QR-006",
+  "requirement": "Kijelölés, teljes garázs/állvány, margó, köz, példányszám",
+  "dependencies": [
+   "QR-005"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-QR-006",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-QR-005/006 PDF valós méretek: címkeoldal és A4 ív",
+   "egység/komponens: TEST-QR-003/004/005 címkék > PDF magyar betűkkel, A4 lapozás, túl nagy címke hiba"
+  ]
+ },
+ {
+  "id": "QR-007",
+  "phase": 9,
+  "title": "Kamera",
+  "requirement_id": "REQ-QR-007",
+  "requirement": "Teljes képernyő, hátlapi, auto felismerés, kamera váltás, vaku/zoom ha támogatott",
+  "dependencies": [
+   "QR-006"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-QR-007",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-QR-007 élő kamerakép felismerése, a kamera leáll találat után"
+  ],
+  "note": "Videófájlból táplált kamera; vaku és zoom csak valódi eszközön."
+ },
+ {
+  "id": "QR-008",
+  "phase": 9,
+  "title": "Fallback",
+  "requirement_id": "REQ-QR-008",
+  "requirement": "ZXing, kézi ID, galéria helyi dekódolás, engedély súgó",
+  "dependencies": [
+   "QR-007"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-QR-008",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-QR-001/002/005/008/009 címke PNG letöltése, beolvasása képből, törölt és idegen kód"
+  ]
+ },
+ {
+  "id": "QR-009",
+  "phase": 9,
+  "title": "Scan műveleti panel",
+  "requirement_id": "REQ-QR-009",
+  "requirement": "Kamera leáll, hely tartalma, vizuális/hang visszajelzés",
+  "dependencies": [
+   "QR-008"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-QR-009",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-QR-007 élő kamerakép felismerése, a kamera leáll találat után",
+   "E2E: TEST-QR-001/002/005/008/009 címke PNG letöltése, beolvasása képből, törölt és idegen kód"
+  ]
+ },
+ {
+  "id": "QR-010",
+  "phase": 9,
+  "title": "Két QR mozgatás",
+  "requirement_id": "REQ-QR-010",
+  "requirement": "Forrás, tárgy/qty, cél, egész doboz, validáció",
+  "dependencies": [
+   "QR-009"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-QR-010",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-QR-010 két azonosítós mozgatás"
+  ]
+ },
+ {
+  "id": "QR-011",
+  "phase": 9,
+  "title": "Sorozatos scan",
+  "requirement_id": "REQ-QR-011",
+  "requirement": "Leltár és pakolás, utolsó 10 hely, aktuális hely Garázs módban",
+  "dependencies": [
+   "QR-010"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-QR-011",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-QR-011 sorozatos beolvasás pakoláshoz"
+  ]
+ },
+ {
+  "id": "QR-012",
+  "phase": 9,
+  "title": "Deep link és shortcut",
+  "requirement_id": "REQ-QR-012",
+  "requirement": "Jogosultság ellenőrzés, iPhone Kamera link, QR/új/keresés PWA shortcut",
+  "dependencies": [
+   "QR-011"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-QR-012",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-QR-001/002/005/008/009 címke PNG letöltése, beolvasása képből, törölt és idegen kód",
+   "E2E: TEST-PWA-001/002/003 manifest, ikonok, viewport és mezőméret"
+  ]
+ },
+ {
+  "id": "ADV-001",
+  "phase": 10,
+  "title": "Kölcsönadás",
+  "requirement_id": "REQ-ADV-001",
+  "requirement": "Név/dátum, opcionális határidő, részleges, eredeti hely megmarad",
+  "dependencies": [
+   "QR-012"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-ADV-001",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-QA-003 teljes készletfolyamat: felvétel, módosítás, mozgatás, kölcsön, archiválás, törlés",
+   "egység/komponens: reducer: kiadás > levonás, módosítás, visszavétel, törlésblokkolás"
+  ]
+ },
+ {
+  "id": "ADV-002",
+  "phase": 10,
+  "title": "Visszavétel",
+  "requirement_id": "REQ-ADV-002",
+  "requirement": "Eredeti vagy új hely, részleges, elérhető készlet helyreáll",
+  "dependencies": [
+   "ADV-001"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-ADV-002",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-QA-003 teljes készletfolyamat: felvétel, módosítás, mozgatás, kölcsön, archiválás, törlés",
+   "adatbázis/szinkron: TEST-DB-008 kölcsön és állapotok > levonás, részleges visszavétel, aktív kölcsön tiltja a törlést"
+  ]
+ },
+ {
+  "id": "ADV-003",
+  "phase": 10,
+  "title": "Állapotok",
+  "requirement_id": "REQ-ADV-003",
+  "requirement": "Új/jó/használt/javítandó/hibás; elérhető/használatban/kölcsön/hiányzik",
+  "dependencies": [
+   "ADV-002"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-ADV-003",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-UX-010 Garázs mód és TEST-ADV-003/004 hiány jelölése, módosítása, szűrése, előkerülése"
+  ]
+ },
+ {
+  "id": "ADV-004",
+  "phase": 10,
+  "title": "Kölcsön és hiány lista",
+  "requirement_id": "REQ-ADV-004",
+  "requirement": "Szűrhető, visszavétel/állapotmódosítás, nincs értesítés",
+  "dependencies": [
+   "ADV-003"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-ADV-004",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-UX-010 Garázs mód és TEST-ADV-003/004 hiány jelölése, módosítása, szűrése, előkerülése"
+  ]
+ },
+ {
+  "id": "ADV-005",
+  "phase": 10,
+  "title": "Tömeges művelet",
+  "requirement_id": "REQ-ADV-005",
+  "requirement": "Mozgatás/kategória/címke/archiválás/törlés, megerősítés",
+  "dependencies": [
+   "ADV-004"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-ADV-005",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-UX-009 tömeges művelet megerősítéssel, TEST-UX-012 nem mentett űrlap védelme",
+   "adatbázis/szinkron: TEST-DB-004/006 készlet > tömeges művelet atomi: egy hiba mindent visszavon"
+  ]
+ },
+ {
+  "id": "ADV-006",
+  "phase": 10,
+  "title": "Leltár indítás",
+  "requirement_id": "REQ-ADV-006",
+  "requirement": "Garázs/állvány/polc/QR, snapshot verzió",
+  "dependencies": [
+   "ADV-005"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-ADV-006",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-ADV-006/007/008 leltár: számolás, talált tárgy, félbehagyás, lezárás"
+  ]
+ },
+ {
+  "id": "ADV-007",
+  "phase": 10,
+  "title": "Leltár munkafolyamat",
+  "requirement_id": "REQ-ADV-007",
+  "requirement": "Tárgyanként tényleges qty, hiány, új tárgy, progress, offline folytatás",
+  "dependencies": [
+   "ADV-006"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-ADV-007",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-ADV-006/007/008 leltár: számolás, talált tárgy, félbehagyás, lezárás"
+  ]
+ },
+ {
+  "id": "ADV-008",
+  "phase": 10,
+  "title": "Leltár lezárás",
+  "requirement_id": "REQ-ADV-008",
+  "requirement": "Előnézet, konfliktus, atomi korrekció, összesítő és előzmény",
+  "dependencies": [
+   "ADV-007"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-ADV-008",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-ADV-006/007/008 leltár: számolás, talált tárgy, félbehagyás, lezárás",
+   "adatbázis/szinkron: TEST-ADV-008 leltár lezárás > közben változott készletnél atomi ütközés, felülbírálással korrekció"
+  ]
+ },
+ {
+  "id": "ADV-009",
+  "phase": 10,
+  "title": "CSV export",
+  "requirement_id": "REQ-ADV-009",
+  "requirement": "Teljes/szűrt, helyenként sor, opcionális összesítő, sync jelzés",
+  "dependencies": [
+   "ADV-008"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-ADV-009",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-ADV-009..013 import hibajavítással, export képletvédelemmel és visszaolvasással",
+   "egység/komponens: TEST-ADV import és export > export helyenként és összesítve, a kiadott darab nem duplázódik"
+  ]
+ },
+ {
+  "id": "ADV-010",
+  "phase": 10,
+  "title": "XLSX export",
+  "requirement_id": "REQ-ADV-010",
+  "requirement": "Azonos adatok, biztonságos cellatípusok",
+  "dependencies": [
+   "ADV-009"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-ADV-010",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-ADV-009..013 import hibajavítással, export képletvédelemmel és visszaolvasással"
+  ]
+ },
+ {
+  "id": "ADV-011",
+  "phase": 10,
+  "title": "CSV sablon és mapping",
+  "requirement_id": "REQ-ADV-011",
+  "requirement": "Magyar oszlopok, példák, előnézet, hely hozzárendelés",
+  "dependencies": [
+   "ADV-010"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-ADV-011",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-ADV-009..013 import hibajavítással, export képletvédelemmel és visszaolvasással",
+   "egység/komponens: TEST-ADV import és export > sablon hiba nélkül olvasható; duplikáció, hibák, műveletek"
+  ]
+ },
+ {
+  "id": "ADV-012",
+  "phase": 10,
+  "title": "Import validáció",
+  "requirement_id": "REQ-ADV-012",
+  "requirement": "Duplikáció kihagy/növel/új, hibás sor javítás, jóváhagyás, offline outbox",
+  "dependencies": [
+   "ADV-011"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-ADV-012",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-ADV-009..013 import hibajavítással, export képletvédelemmel és visszaolvasással",
+   "egység/komponens: TEST-ADV import és export > sablon hiba nélkül olvasható; duplikáció, hibák, műveletek"
+  ]
+ },
+ {
+  "id": "ADV-013",
+  "phase": 10,
+  "title": "Képletinjektálás",
+  "requirement_id": "REQ-ADV-013",
+  "requirement": "CSV és XLSX veszélyes szöveg biztonságos exportja",
+  "dependencies": [
+   "ADV-012"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-ADV-013",
+  "test_status": "pass",
+  "evidence": [
+   "egység/komponens: TEST-ADV import és export > TEST-ADV-013 képletinjektálás ellen véd, visszaolvasva az eredeti",
+   "E2E: TEST-ADV-009..013 import hibajavítással, export képletvédelemmel és visszaolvasással"
+  ]
+ },
+ {
+  "id": "ADV-014",
+  "phase": 10,
+  "title": "Demo készlet",
+  "requirement_id": "REQ-ADV-014",
+  "requirement": "Opcionális seed és csak demó rekordok biztonságos törlése",
+  "dependencies": [
+   "ADV-013"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-ADV-014",
+  "test_status": "pass",
+  "evidence": [
+   "egység/komponens: TEST-ADV import és export > TEST-ADV-014 demó törlése nem nyúl saját adathoz",
+   "E2E: TEST-UX-009 tömeges művelet megerősítéssel, TEST-UX-012 nem mentett űrlap védelme"
+  ]
+ },
+ {
+  "id": "DASH-001",
+  "phase": 11,
+  "title": "Dashboard",
+  "requirement_id": "REQ-DASH-001",
+  "requirement": "Tárgytípus, darab, doboz, üres/foglalt polc, kategória",
+  "dependencies": [
+   "ADV-014"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-DASH-001",
+  "test_status": "pass",
+  "evidence": [
+   "egység/komponens: TEST-DASH javaslat, statisztika, ellenőrzés > kölcsönadott tárgy nem tűnik el, javaslat legfeljebb 3, virtuális helyet nem ajánl"
+  ]
+ },
+ {
+  "id": "DASH-002",
+  "phase": 11,
+  "title": "Diagram",
+  "requirement_id": "REQ-DASH-002",
+  "requirement": "Kattintható kategória megoszlás, Recharts, szűrés",
+  "dependencies": [
+   "DASH-001"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-DASH-002",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-LAY-005..011 szerkesztő: húzás rácsra, átfedés tiltása, visszavonás, másolat, mentés; oldalsáv és grafikon"
+  ]
+ },
+ {
+  "id": "DASH-003",
+  "phase": 11,
+  "title": "Állvány áttekintés",
+  "requirement_id": "REQ-DASH-003",
+  "requirement": "Tárgytípus és foglalt polc száma",
+  "dependencies": [
+   "DASH-002"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-DASH-003",
+  "test_status": "pass",
+  "evidence": [
+   "egység/komponens: TEST-DASH javaslat, statisztika, ellenőrzés > kölcsönadott tárgy nem tűnik el, javaslat legfeljebb 3, virtuális helyet nem ajánl"
+  ]
+ },
+ {
+  "id": "DASH-004",
+  "phase": 11,
+  "title": "Legutóbbi és gyakori",
+  "requirement_id": "REQ-DASH-004",
+  "requirement": "5–10 új tárgy, készletművelet alapú gyakoriság",
+  "dependencies": [
+   "DASH-003"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-DASH-004",
+  "test_status": "pass",
+  "evidence": [
+   "egység/komponens: TEST-DASH javaslat, statisztika, ellenőrzés > kölcsönadott tárgy nem tűnik el, javaslat legfeljebb 3, virtuális helyet nem ajánl"
+  ]
+ },
+ {
+  "id": "DASH-005",
+  "phase": 11,
+  "title": "Kedvencek és elhelyezésre vár",
+  "requirement_id": "REQ-DASH-005",
+  "requirement": "Személyes kedvencek, virtuális hely gyors elhelyezése",
+  "dependencies": [
+   "DASH-004"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-DASH-005",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-UX-004/006 kombinált szűrő mentése, keresési előzmény törlése, kártyanézet; TEST-DASH-005/007 kedvenc, elhelyezésre váró, gyorsgomb kikapcsolása"
+  ]
+ },
+ {
+  "id": "DASH-006",
+  "phase": 11,
+  "title": "Szabályalapú javaslat",
+  "requirement_id": "REQ-DASH-006",
+  "requirement": "Kategória/címke/hely max 3, korábbi választások, nincs AI",
+  "dependencies": [
+   "DASH-005"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-DASH-006",
+  "test_status": "pass",
+  "evidence": [
+   "egység/komponens: TEST-DASH javaslat, statisztika, ellenőrzés > kölcsönadott tárgy nem tűnik el, javaslat legfeljebb 3, virtuális helyet nem ajánl"
+  ]
+ },
+ {
+  "id": "DASH-007",
+  "phase": 11,
+  "title": "Személyre szabás",
+  "requirement_id": "REQ-DASH-007",
+  "requirement": "Gyakori/utolsó művelet, javaslat kikapcsolható, nem automatikus elfogadás",
+  "dependencies": [
+   "DASH-006"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-DASH-007",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-UX-004/006 kombinált szűrő mentése, keresési előzmény törlése, kártyanézet; TEST-DASH-005/007 kedvenc, elhelyezésre váró, gyorsgomb kikapcsolása",
+   "egység/komponens: TEST-DASH javaslat, statisztika, ellenőrzés > kölcsönadott tárgy nem tűnik el, javaslat legfeljebb 3, virtuális helyet nem ajánl"
+  ]
+ },
+ {
+  "id": "DASH-008",
+  "phase": 11,
+  "title": "Adatellenőrzés",
+  "requirement_id": "REQ-DASH-008",
+  "requirement": "Negatív/hibás hely/hierarchia/duplikáció jelzés, nincs automatikus javítás",
+  "dependencies": [
+   "DASH-007"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-DASH-008",
+  "test_status": "pass",
+  "evidence": [
+   "egység/komponens: TEST-DASH javaslat, statisztika, ellenőrzés > sérült adatot jelez, de nem javít"
+  ]
+ },
+ {
+  "id": "PWA-001",
+  "phase": 12,
+  "title": "Manifest és ikon",
+  "requirement_id": "REQ-PWA-001",
+  "requirement": "Garage Pro standalone, grafit/narancs garázs logó, favicon, maskable/apple ikon",
+  "dependencies": [
+   "DASH-008"
+  ],
+  "priority": "Magas",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-PWA-001",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-PWA-001/002/003 manifest, ikonok, viewport és mezőméret"
+  ]
+ },
+ {
+  "id": "PWA-002",
+  "phase": 12,
+  "title": "Safe area",
+  "requirement_id": "REQ-PWA-002",
+  "requirement": "viewport-fit cover, Dynamic Island alatt kezelők, Home Indicator fölött gombok",
+  "dependencies": [
+   "PWA-001"
+  ],
+  "priority": "Magas",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-PWA-002",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-PWA-001/002/003 manifest, ikonok, viewport és mezőméret"
+  ],
+  "note": "A Dynamic Island és a Home Indicator tényleges takarása UAT."
+ },
+ {
+  "id": "PWA-003",
+  "phase": 12,
+  "title": "Billentyűzet és scroll",
+  "requirement_id": "REQ-PWA-003",
+  "requirement": "16px input, zoom megmarad, nav rejtés űrlapnál, 3D scroll izoláció",
+  "dependencies": [
+   "PWA-002"
+  ],
+  "priority": "Magas",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-PWA-003",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-PWA-001/002/003 manifest, ikonok, viewport és mezőméret",
+   "E2E: TEST-3D-004/005 egyujjas forgatás, kétujjas nagyítás és pásztázás, visszaállítás, megőrzött kamera"
+  ]
+ },
+ {
+  "id": "PWA-004",
+  "phase": 12,
+  "title": "Adaptív UI",
+  "requirement_id": "REQ-PWA-004",
+  "requirement": "Álló/fekvő, tablet, desktop resize panel, sidebar collapse",
+  "dependencies": [
+   "PWA-003"
+  ],
+  "priority": "Magas",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-PWA-004",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-BASE-004 érintési célok legalább 44 px, TEST-PWA-004 fekvő nézet",
+   "E2E: TEST-3D-012, TEST-PWA-004 átméretezhető panel, tárgy húzása 3D polcra, billentyűzet; TEST-QA-011 vizuális regresszió"
+  ]
+ },
+ {
+  "id": "PWA-005",
+  "phase": 12,
+  "title": "Témák és animáció",
+  "requirement_id": "REQ-PWA-005",
+  "requirement": "Rendszer/világos/sötét, 150–250ms, reduced motion, normál/nagy betű",
+  "dependencies": [
+   "PWA-004"
+  ],
+  "priority": "Magas",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-PWA-005",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-PWA-011 telepítési útmutató iPhone-on, telepített módban rejtve; TEST-UX-011 kereshető súgó és újraindítható bemutató; TEST-PWA-005 paletta és nagy betű",
+   "E2E: TEST-PWA-012/QA-011 axe WCAG 2.2 AA minden oldalon, világos és sötét témában, vízszintes túlcsordulás nélkül"
+  ]
+ },
+ {
+  "id": "PWA-006",
+  "phase": 12,
+  "title": "Workbox",
+  "requirement_id": "REQ-PWA-006",
+  "requirement": "Verziózott precache, network-first navigáció és konzisztens offline shell",
+  "dependencies": [
+   "PWA-005"
+  ],
+  "priority": "Magas",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-PWA-006",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-PWA-007/009, TEST-QA-009 frissítés jóváhagyással, dirty űrlap, megmaradó outbox, eltűnt hash-elt modul",
+   "E2E: TEST-QA-004 offline: felvétel, újraindítás repülő módban, visszakapcsoláskor pontosan egyszeri szinkron"
+  ]
+ },
+ {
+  "id": "PWA-007",
+  "phase": 12,
+  "title": "Frissítés",
+  "requirement_id": "REQ-PWA-007",
+  "requirement": "Jóváhagyás biztonságos ponton, dirty form/outbox megőrzés, egyszeri 404 recovery",
+  "dependencies": [
+   "PWA-006"
+  ],
+  "priority": "Magas",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-PWA-007",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-PWA-007/009, TEST-QA-009 frissítés jóváhagyással, dirty űrlap, megmaradó outbox, eltűnt hash-elt modul"
+  ]
+ },
+ {
+  "id": "PWA-008",
+  "phase": 12,
+  "title": "Offline indítás",
+  "requirement_id": "REQ-PWA-008",
+  "requirement": "Minden szükséges modul/asset előkészítése, újraindítás repülő módban",
+  "dependencies": [
+   "PWA-007"
+  ],
+  "priority": "Magas",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-PWA-008",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-PWA-008/010 offline előkészítés és diagnosztika érzékeny adat nélkül",
+   "E2E: TEST-QA-004 offline: felvétel, újraindítás repülő módban, visszakapcsoláskor pontosan egyszeri szinkron"
+  ]
+ },
+ {
+  "id": "PWA-009",
+  "phase": 12,
+  "title": "Cache kezelés",
+  "requirement_id": "REQ-PWA-009",
+  "requirement": "Nem törölhet unsynced adatot, manuális update, build ID, changelog",
+  "dependencies": [
+   "PWA-008"
+  ],
+  "priority": "Magas",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-PWA-009",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-PWA-007/009, TEST-QA-009 frissítés jóváhagyással, dirty űrlap, megmaradó outbox, eltűnt hash-elt modul"
+  ]
+ },
+ {
+  "id": "PWA-010",
+  "phase": 12,
+  "title": "Diagnosztika",
+  "requirement_id": "REQ-PWA-010",
+  "requirement": "Kapcsolat/tárhely/WebGL/sync, érzékeny adat nélkül",
+  "dependencies": [
+   "PWA-009"
+  ],
+  "priority": "Magas",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-PWA-010",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-PWA-008/010 offline előkészítés és diagnosztika érzékeny adat nélkül"
+  ]
+ },
+ {
+  "id": "PWA-011",
+  "phase": 12,
+  "title": "Telepítési útmutató",
+  "requirement_id": "REQ-PWA-011",
+  "requirement": "Safari és desktop, standalone esetén rejtett",
+  "dependencies": [
+   "PWA-010"
+  ],
+  "priority": "Magas",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-PWA-011",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-PWA-011 telepítési útmutató iPhone-on, telepített módban rejtve; TEST-UX-011 kereshető súgó és újraindítható bemutató; TEST-PWA-005 paletta és nagy betű"
+  ]
+ },
+ {
+  "id": "PWA-012",
+  "phase": 12,
+  "title": "Akadálymentesítés",
+  "requirement_id": "REQ-PWA-012",
+  "requirement": "WCAG 2.2 AA cél, VoiceOver alternatíva, fókusz, szöveges állapot",
+  "dependencies": [
+   "PWA-011"
+  ],
+  "priority": "Magas",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-PWA-012",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-PWA-012/QA-011 axe WCAG 2.2 AA minden oldalon, világos és sötét témában, vízszintes túlcsordulás nélkül",
+   "egység/komponens: TEST-QA-002 komponensek > üres űrlap nem menthető, a hiba a mezőhöz kötött és felolvasható"
+  ],
+  "note": "VoiceOver valódi eszközön UAT."
+ },
+ {
+  "id": "QA-001",
+  "phase": 13,
+  "title": "Unit és coverage",
+  "requirement_id": "REQ-QA-001",
+  "requirement": "Vitest, kritikus domain/sync 90% branch cél, tényleges mérés",
+  "dependencies": [
+   "PWA-012"
+  ],
+  "priority": "Kritikus",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-QA-001",
+  "test_status": "pass",
+  "evidence": [
+   "ellenőrzés: npm run test:coverage (kapu: 90% ág a domain és a szinkron kódon)"
+  ]
+ },
+ {
+  "id": "QA-002",
+  "phase": 13,
+  "title": "Komponens",
+  "requirement_id": "REQ-QA-002",
+  "requirement": "RTL, űrlapok, hibák, jogosultság és a11y",
+  "dependencies": [
+   "QA-001"
+  ],
+  "priority": "Kritikus",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-QA-002",
+  "test_status": "pass",
+  "evidence": [
+   "egység/komponens: TEST-QA-002 komponensek > üres űrlap nem menthető, a hiba a mezőhöz kötött és felolvasható",
+   "egység/komponens: TEST-QA-002 komponensek > megtekintőnél nincs módosító gomb",
+   "egység/komponens: TEST-QA-002 komponensek > ütközésnél mindkét érték látszik, a saját megtartása új műveletet készít"
+  ]
+ },
+ {
+  "id": "QA-003",
+  "phase": 13,
+  "title": "E2E",
+  "requirement_id": "REQ-QA-003",
+  "requirement": "Playwright, két context, teljes inventory folyamat",
+  "dependencies": [
+   "QA-002"
+  ],
+  "priority": "Kritikus",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-QA-003",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-QA-003 teljes készletfolyamat: felvétel, módosítás, mozgatás, kölcsön, archiválás, törlés",
+   "E2E: TEST-SYNC-014 két felhasználó ütközése és megoldása a felületen"
+  ]
+ },
+ {
+  "id": "QA-004",
+  "phase": 13,
+  "title": "Offline",
+  "requirement_id": "REQ-QA-004",
+  "requirement": "Valódi IndexedDB, hálózatvesztés, újraindítás, outbox",
+  "dependencies": [
+   "QA-003"
+  ],
+  "priority": "Kritikus",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-QA-004",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-QA-004 offline: felvétel, újraindítás repülő módban, visszakapcsoláskor pontosan egyszeri szinkron"
+  ]
+ },
+ {
+  "id": "QA-005",
+  "phase": 13,
+  "title": "Konkurencia",
+  "requirement_id": "REQ-QA-005",
+  "requirement": "Valódi PostgreSQL párhuzamos delta, negatív tiltás, idempotencia",
+  "dependencies": [
+   "QA-004"
+  ],
+  "priority": "Kritikus",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-QA-005",
+  "test_status": "pass",
+  "evidence": [
+   "adatbázis/szinkron: TEST-QA-005 10 darabból egyidejű -7 és -5: az egyik ütközik, a készlet nem negatív",
+   "adatbázis/szinkron: TEST-DB-010 ugyanaz a művelet két kapcsolaton egyszerre: pontosan egyszer hat",
+   "adatbázis/szinkron: 20 kliens 200 növelése és vegyes mozgatása után a teljes darabszám pontos"
+  ]
+ },
+ {
+  "id": "QA-006",
+  "phase": 13,
+  "title": "RLS audit",
+  "requirement_id": "REQ-QA-006",
+  "requirement": "Három szerep, idegen garázs, direkt API, token, RPC grant",
+  "dependencies": [
+   "QA-005"
+  ],
+  "priority": "Kritikus",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-QA-006",
+  "test_status": "pass",
+  "evidence": [
+   "adatbázis/szinkron: TEST-DB-012 / TEST-QA-006 RLS és grant audit > minden publikus táblán RLS, írási jog senkinek; anon semmihez nem fér",
+   "adatbázis/szinkron: TEST-DB-012 / TEST-QA-006 RLS és grant audit > idegen garázs azonosítóival a saját garázson belül sem lehet hivatkozni",
+   "adatbázis/szinkron: TEST-DB-012 / TEST-QA-006 RLS és grant audit > közvetlen táblaírás és token hash olvasás tiltott a tulajdonosnak is",
+   "adatbázis/szinkron: TEST-DB-012 / TEST-QA-006 RLS és grant audit > JWT metaadat nem ad szerepet; visszavont session nem elég"
+  ]
+ },
+ {
+  "id": "QA-007",
+  "phase": 13,
+  "title": "Hierarchia",
+  "requirement_id": "REQ-QA-007",
+  "requirement": "Ciklus, max mélység, foglalt törlés, párhuzamos mozgatás",
+  "dependencies": [
+   "QA-006"
+  ],
+  "priority": "Kritikus",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-QA-007",
+  "test_status": "pass",
+  "evidence": [
+   "adatbázis/szinkron: TEST-QA-007 egymásba mozgatott dobozok nem alkothatnak kört",
+   "adatbázis/szinkron: TEST-DB-003/007 helyhierarchia > két dobozszint megy, a harmadik és a ciklus nem"
+  ]
+ },
+ {
+  "id": "QA-008",
+  "phase": 13,
+  "title": "Migráció",
+  "requirement_id": "REQ-QA-008",
+  "requirement": "Szerver és Dexie upgrade, régi kliens, függő művelet",
+  "dependencies": [
+   "QA-007"
+  ],
+  "priority": "Kritikus",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-QA-008",
+  "test_status": "pass",
+  "evidence": [
+   "egység/komponens: tárolás > TEST-QA-008 Dexie 1 → 2 frissítés: a függő művelet megmarad és biztonságosan elküldhető",
+   "adatbázis/szinkron: additív séma- és entitásbővítés után a régi kliens műveletei és ismétlései helyesek",
+   "adatbázis/szinkron: régi szerver az újabb kliens ismeretlen műveletét érthetően elutasítja, adatot nem módosít"
+  ]
+ },
+ {
+  "id": "QA-009",
+  "phase": 13,
+  "title": "PWA regresszió",
+  "requirement_id": "REQ-QA-009",
+  "requirement": "Régi cache, hashed asset 404, dirty form, update",
+  "dependencies": [
+   "QA-008"
+  ],
+  "priority": "Kritikus",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-QA-009",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-PWA-007/009, TEST-QA-009 frissítés jóváhagyással, dirty űrlap, megmaradó outbox, eltűnt hash-elt modul"
+  ]
+ },
+ {
+  "id": "QA-010",
+  "phase": 13,
+  "title": "QR és export",
+  "requirement_id": "REQ-QA-010",
+  "requirement": "Decode, törölt ID, PDF méret, CSV/XLSX injektálás",
+  "dependencies": [
+   "QA-009"
+  ],
+  "priority": "Kritikus",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-QA-010",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-QR-001/002/005/008/009 címke PNG letöltése, beolvasása képből, törölt és idegen kód",
+   "E2E: TEST-QR-005/006 PDF valós méretek: címkeoldal és A4 ív",
+   "E2E: TEST-ADV-009..013 import hibajavítással, export képletvédelemmel és visszaolvasással"
+  ]
+ },
+ {
+  "id": "QA-011",
+  "phase": 13,
+  "title": "Vizuális és a11y",
+  "requirement_id": "REQ-QA-011",
+  "requirement": "Világos/sötét, mobil/desktop, orientáció, axe, 3D tolerancia",
+  "dependencies": [
+   "QA-010"
+  ],
+  "priority": "Kritikus",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-QA-011",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-PWA-012/QA-011 axe WCAG 2.2 AA minden oldalon, világos és sötét témában, vízszintes túlcsordulás nélkül",
+   "E2E: TEST-3D-012, TEST-PWA-004 átméretezhető panel, tárgy húzása 3D polcra, billentyűzet; TEST-QA-011 vizuális regresszió",
+   "E2E: TEST-BASE-004 érintési célok legalább 44 px, TEST-PWA-004 fekvő nézet"
+  ]
+ },
+ {
+  "id": "QA-012",
+  "phase": 13,
+  "title": "Terhelés",
+  "requirement_id": "REQ-QA-012",
+  "requirement": "1000 normál/10000 nagy, 30 állvány/200 hely, keresés/mentés/indulás mérés",
+  "dependencies": [
+   "QA-011"
+  ],
+  "priority": "Kritikus",
+  "complexity": "L",
+  "status": "Done",
+  "test_id": "TEST-QA-012",
+  "test_status": "pass",
+  "evidence": [
+   "E2E: TEST-QA-012 1000 tárgy, 30 állvány, 210+ hely",
+   "E2E: TEST-QA-012 10000 tárgy, 30 állvány, 210+ hely"
+  ]
+ },
+ {
+  "id": "QA-013",
+  "phase": 13,
+  "title": "GPU és memória",
+  "requirement_id": "REQ-QA-013",
+  "requirement": "60 FPS cél, 30 fallback, ismételt nézetváltás, bundle budget",
+  "dependencies": [
+   "QA-012"
+  ],
+  "priority": "Kritikus",
+  "complexity": "L",
+  "status": "Partial",
+  "test_id": "TEST-QA-013",
+  "test_status": "partial",
+  "evidence": [
+   "E2E: TEST-QA-013 ismételt nézetváltás nem szivárogtat, rajzolási hívások korlátosak, tétlenül nincs rajzolás",
+   "ellenőrzés: npm run budget"
+  ],
+  "note": "Rajzolási hívások, tétlen rajzolás, memória és csomagméret mérve. A 60 FPS cél GPU nélkül nem mérhető, valódi iPhone-on UAT."
+ },
+ {
+  "id": "QA-014",
+  "phase": 13,
+  "title": "Manuális UAT",
+  "requirement_id": "REQ-QA-014",
+  "requirement": "iPhone 16 Plus, két valódi fiók, kamera, nyomtatás, fizikai leltár; nem futtatott függő",
+  "dependencies": [
+   "QA-013"
+  ],
+  "priority": "Kritikus",
+  "complexity": "L",
+  "status": "Blocked",
+  "test_id": "TEST-QA-014",
+  "test_status": "blocked",
+  "evidence": [],
+  "note": "Fizikai iPhone, két valódi fiók, nyomtatás: a tulajdonos végzi, docs/UAT.md."
+ },
+ {
+  "id": "REL-001",
+  "phase": 14,
+  "title": "Dokumentáció",
+  "requirement_id": "REQ-REL-001",
+  "requirement": "Magyar felhasználói és fejlesztői kézikönyv, ADR és ER",
+  "dependencies": [
+   "QA-014"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-REL-001",
+  "test_status": "pass",
+  "evidence": [
+   "ellenőrzés: docs/FELHASZNALOI_KEZIKONYV.md, docs/FEJLESZTOI_KEZIKONYV.md, docs/ER.md, docs/adr"
+  ]
+ },
+ {
+  "id": "REL-002",
+  "phase": 14,
+  "title": "Telepítési útmutató",
+  "requirement_id": "REQ-REL-002",
+  "requirement": "Supabase/Resend/GitHub/Vercel manuális, tiszta DB, env",
+  "dependencies": [
+   "REL-001"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-REL-002",
+  "test_status": "pass",
+  "evidence": [
+   "ellenőrzés: docs/TELEPITES.md"
+  ]
+ },
+ {
+  "id": "REL-003",
+  "phase": 14,
+  "title": "Biztonsági review",
+  "requirement_id": "REQ-REL-003",
+  "requirement": "CSP, RLS, RPC, titkok, licencek és dependency audit",
+  "dependencies": [
+   "REL-002"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-REL-003",
+  "test_status": "pass",
+  "evidence": [
+   "adatbázis/szinkron: TEST-DB-012 / TEST-QA-006 RLS és grant audit > minden publikus táblán RLS, írási jog senkinek; anon semmihez nem fér",
+   "adatbázis/szinkron: TEST-DB-012 / TEST-QA-006 RLS és grant audit > minden definer függvény rögzített search_path-szal fut, és nincs nézet",
+   "ellenőrzés: npm run secrets, npm audit, npm run licenses, docs/BIZTONSAG.md"
+  ]
+ },
+ {
+  "id": "REL-004",
+  "phase": 14,
+  "title": "Követelmény audit",
+  "requirement_id": "REQ-REL-004",
+  "requirement": "Minden követelmény tickethez és tényleges teszteredményhez kötve",
+  "dependencies": [
+   "REL-003"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-REL-004",
+  "test_status": "pass",
+  "evidence": [
+   "ellenőrzés: npm run trace"
+  ]
+ },
+ {
+  "id": "REL-005",
+  "phase": 14,
+  "title": "Release report",
+  "requirement_id": "REQ-REL-005",
+  "requirement": "Kész funkciók, parancsok, eredmények, blokkolók, UAT függő",
+  "dependencies": [
+   "REL-004"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-REL-005",
+  "test_status": "pass",
+  "evidence": [
+   "ellenőrzés: docs/RELEASE_REPORT.md"
+  ]
+ },
+ {
+  "id": "REL-006",
+  "phase": 14,
+  "title": "Rollback",
+  "requirement_id": "REQ-REL-006",
+  "requirement": "Frontend és kompatibilis DB, szolgáltatói backup feltételek dokumentálása",
+  "dependencies": [
+   "REL-005"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-REL-006",
+  "test_status": "pass",
+  "evidence": [
+   "adatbázis/szinkron: additív séma- és entitásbővítés után a régi kliens műveletei és ismétlései helyesek",
+   "ellenőrzés: docs/TELEPITES.md, Visszaállás fejezet"
+  ]
+ },
+ {
+  "id": "REL-007",
+  "phase": 14,
+  "title": "ZIP átadás",
+  "requirement_id": "REQ-REL-007",
+  "requirement": "Forrás, lockfile, migráció, teszt, docs; nincs titok/node_modules",
+  "dependencies": [
+   "REL-006"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Done",
+  "test_id": "TEST-REL-007",
+  "test_status": "pass",
+  "evidence": [
+   "ellenőrzés: ZIP kibontva, npm ci, build és tesztek tiszta mappában"
+  ]
+ },
+ {
+  "id": "REL-008",
+  "phase": 14,
+  "title": "Indulási checklist",
+  "requirement_id": "REQ-REL-008",
+  "requirement": "Auth/RLS/QR/PWA/offline/sync smoke, későbbi ticket és regresszió",
+  "dependencies": [
+   "REL-007"
+  ],
+  "priority": "Normál",
+  "complexity": "M",
+  "status": "Blocked",
+  "test_id": "TEST-REL-008",
+  "test_status": "blocked",
+  "evidence": [
+   "ellenőrzés: docs/INDULASI_CHECKLIST.md"
+  ],
+  "note": "A lista kész, az éles smoke teszt a tulajdonos telepítése után futtatható."
+ }
+]

@@ -1,0 +1,2 @@
+# Definition of Done
+Minden ticket: követelmény és függőség ellenőrzése; valódi kód; pozitív/negatív teszt; releváns futtatás; lint/typecheck/build; dokumentáció; státusz. Fáziskapu: kritikus teszt sikeres, integráció ellenőrzött, regresszió nincs, állapot és ZIP mentve. Nem futtatott teszt nem pass. Blokkoló esetén csak független munka folytatható. Minden eltérés ADR és érintett követelmény/ticket/teszt frissítés; termékváltozás jóváhagyással.

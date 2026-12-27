@@ -1,0 +1,176 @@
+# Ticket index
+
+- BASE-001 | Projekt scaffold | Normál | M | Todo
+- BASE-002 | Routing és shell | Normál | M | Todo
+- BASE-003 | Design tokenek | Normál | M | Todo
+- BASE-004 | Komponensek | Normál | M | Todo
+- BASE-005 | Domain réteg | Normál | M | Todo
+- BASE-006 | Fejlesztői környezet | Normál | M | Todo
+- BASE-007 | Korai prototípus | Normál | M | Todo
+- BASE-008 | Projektirányítás | Normál | M | Todo
+- DB-001 | Séma és migráció | Kritikus | L | Todo
+- DB-002 | Tagság és profil | Kritikus | L | Todo
+- DB-003 | Helyhierarchia | Kritikus | L | Todo
+- DB-004 | Tárgy és készlet | Kritikus | L | Todo
+- DB-005 | Kategória és egyedi mező | Kritikus | L | Todo
+- DB-006 | Készlet RPC | Kritikus | L | Todo
+- DB-007 | Doboz RPC | Kritikus | L | Todo
+- DB-008 | Kölcsön RPC | Kritikus | L | Todo
+- DB-009 | Audit és törlés | Kritikus | L | Todo
+- DB-010 | Idempotencia | Kritikus | L | Todo
+- DB-011 | Változási kurzor | Kritikus | L | Todo
+- DB-012 | RLS és grant | Kritikus | L | Todo
+- DB-013 | Karbantartás | Kritikus | L | Todo
+- DB-014 | Adatbázistesztek | Kritikus | L | Todo
+- AUTH-001 | OTP és bootstrap | Kritikus | M | Todo
+- AUTH-002 | Belépő UI | Kritikus | M | Todo
+- AUTH-003 | Resend | Kritikus | M | Todo
+- AUTH-004 | Profil | Kritikus | M | Todo
+- AUTH-005 | Meghívás | Kritikus | M | Todo
+- AUTH-006 | Tagkezelés | Kritikus | M | Todo
+- AUTH-007 | Tulajdonjog | Kritikus | M | Todo
+- AUTH-008 | Session és offline kapu | Kritikus | M | Todo
+- AUTH-009 | Fiókadatok | Kritikus | M | Todo
+- AUTH-010 | Garázstörlés és logout | Kritikus | M | Todo
+- SYNC-001 | Dexie séma | Kritikus | L | Todo
+- SYNC-002 | Első snapshot | Kritikus | L | Todo
+- SYNC-003 | Outbox | Kritikus | L | Todo
+- SYNC-004 | Optimista állapot | Kritikus | L | Todo
+- SYNC-005 | Push | Kritikus | L | Todo
+- SYNC-006 | Pull | Kritikus | L | Todo
+- SYNC-007 | Idempotens retry | Kritikus | L | Todo
+- SYNC-008 | Trigger | Kritikus | L | Todo
+- SYNC-009 | Többlapos koordináció | Kritikus | L | Todo
+- SYNC-010 | Delta konfliktus | Kritikus | L | Todo
+- SYNC-011 | Mezőkonfliktus | Kritikus | L | Todo
+- SYNC-012 | Layout és doboz konfliktus | Kritikus | L | Todo
+- SYNC-013 | Leltár konfliktus | Kritikus | L | Todo
+- SYNC-014 | Konfliktusközpont | Kritikus | L | Todo
+- SYNC-015 | Sync panel | Kritikus | L | Todo
+- SYNC-016 | Visszavonás | Kritikus | L | Todo
+- SYNC-017 | Újraszinkron | Kritikus | L | Todo
+- SYNC-018 | Tárhely és teszt | Kritikus | L | Todo
+- INV-001 | Tárgy felvétel | Magas | M | Todo
+- INV-002 | Tárgyadatlap | Magas | M | Todo
+- INV-003 | Készlet gyorsgomb | Magas | M | Todo
+- INV-004 | Készletkorrekció | Magas | M | Todo
+- INV-005 | Mozgatás | Magas | M | Todo
+- INV-006 | Doboz létrehozás | Magas | M | Todo
+- INV-007 | Doboz tartalom | Magas | M | Todo
+- INV-008 | Doboz mozgatás | Magas | M | Todo
+- INV-009 | Kategóriák | Magas | M | Todo
+- INV-010 | Ikonok és színek | Magas | M | Todo
+- INV-011 | Címkék és mezők | Magas | M | Todo
+- INV-012 | Archiválás | Magas | M | Todo
+- INV-013 | Végleges törlés | Magas | M | Todo
+- INV-014 | Előzmények | Magas | M | Todo
+- INV-015 | Duplikáció | Magas | M | Todo
+- INV-016 | Gyors felvétel | Magas | M | Todo
+- LAY-001 | Geometria | Magas | M | Todo
+- LAY-002 | Alapsablon | Magas | M | Todo
+- LAY-003 | Üres sablon | Magas | M | Todo
+- LAY-004 | SVG alaprajz | Magas | M | Todo
+- LAY-005 | Szerkesztő | Magas | M | Todo
+- LAY-006 | Állvány paraméterek | Magas | M | Todo
+- LAY-007 | Polc paraméterek | Magas | M | Todo
+- LAY-008 | Snap és ütközés | Magas | M | Todo
+- LAY-009 | Egyéb objektumok | Magas | M | Todo
+- LAY-010 | Duplikáció és törlés | Magas | M | Todo
+- LAY-011 | Undo redo | Magas | M | Todo
+- LAY-012 | Útvonal | Magas | M | Todo
+- 3D-001 | Scene alap | Magas | L | Todo
+- 3D-002 | Parametrikus Salgó | Magas | L | Todo
+- 3D-003 | Fal és padló | Magas | L | Todo
+- 3D-004 | Kamera módok | Magas | L | Todo
+- 3D-005 | Érintés | Magas | L | Todo
+- 3D-006 | Állvány fókusz | Magas | L | Todo
+- 3D-007 | Polc fókusz | Magas | L | Todo
+- 3D-008 | Doboz vizualizáció | Magas | L | Todo
+- 3D-009 | Tárgymodellek | Magas | L | Todo
+- 3D-010 | Mennyiség megjelenítés | Magas | L | Todo
+- 3D-011 | Keresési highlight | Magas | L | Todo
+- 3D-012 | Mozgatás célpicker | Magas | L | Todo
+- 3D-013 | Animáció | Magas | L | Todo
+- 3D-014 | Teljes képernyő | Magas | L | Todo
+- 3D-015 | GPU optimalizáció | Magas | L | Todo
+- 3D-016 | Fallback és diagnosztika | Magas | L | Todo
+- UX-001 | Kezdőlap | Normál | M | Todo
+- UX-002 | Navigáció | Normál | M | Todo
+- UX-003 | Keresőindex | Normál | M | Todo
+- UX-004 | Szűrés és rendezés | Normál | M | Todo
+- UX-005 | Találatok | Normál | M | Todo
+- UX-006 | Keresési előzmény | Normál | M | Todo
+- UX-007 | Gyors hozzáadás | Normál | M | Todo
+- UX-008 | Listák | Normál | M | Todo
+- UX-009 | Kontextusműveletek | Normál | M | Todo
+- UX-010 | Garázs mód | Normál | M | Todo
+- UX-011 | Onboarding és súgó | Normál | M | Todo
+- UX-012 | Űrlap és feedback | Normál | M | Todo
+- QR-001 | Stabil link | Normál | M | Todo
+- QR-002 | QR generálás | Normál | M | Todo
+- QR-003 | Címkedesign | Normál | M | Todo
+- QR-004 | Címkeszerkesztő | Normál | M | Todo
+- QR-005 | Export | Normál | M | Todo
+- QR-006 | A4 batch | Normál | M | Todo
+- QR-007 | Kamera | Normál | M | Todo
+- QR-008 | Fallback | Normál | M | Todo
+- QR-009 | Scan műveleti panel | Normál | M | Todo
+- QR-010 | Két QR mozgatás | Normál | M | Todo
+- QR-011 | Sorozatos scan | Normál | M | Todo
+- QR-012 | Deep link és shortcut | Normál | M | Todo
+- ADV-001 | Kölcsönadás | Normál | M | Todo
+- ADV-002 | Visszavétel | Normál | M | Todo
+- ADV-003 | Állapotok | Normál | M | Todo
+- ADV-004 | Kölcsön és hiány lista | Normál | M | Todo
+- ADV-005 | Tömeges művelet | Normál | M | Todo
+- ADV-006 | Leltár indítás | Normál | M | Todo
+- ADV-007 | Leltár munkafolyamat | Normál | M | Todo
+- ADV-008 | Leltár lezárás | Normál | M | Todo
+- ADV-009 | CSV export | Normál | M | Todo
+- ADV-010 | XLSX export | Normál | M | Todo
+- ADV-011 | CSV sablon és mapping | Normál | M | Todo
+- ADV-012 | Import validáció | Normál | M | Todo
+- ADV-013 | Képletinjektálás | Normál | M | Todo
+- ADV-014 | Demo készlet | Normál | M | Todo
+- DASH-001 | Dashboard | Normál | M | Todo
+- DASH-002 | Diagram | Normál | M | Todo
+- DASH-003 | Állvány áttekintés | Normál | M | Todo
+- DASH-004 | Legutóbbi és gyakori | Normál | M | Todo
+- DASH-005 | Kedvencek és elhelyezésre vár | Normál | M | Todo
+- DASH-006 | Szabályalapú javaslat | Normál | M | Todo
+- DASH-007 | Személyre szabás | Normál | M | Todo
+- DASH-008 | Adatellenőrzés | Normál | M | Todo
+- PWA-001 | Manifest és ikon | Magas | M | Todo
+- PWA-002 | Safe area | Magas | M | Todo
+- PWA-003 | Billentyűzet és scroll | Magas | M | Todo
+- PWA-004 | Adaptív UI | Magas | M | Todo
+- PWA-005 | Témák és animáció | Magas | M | Todo
+- PWA-006 | Workbox | Magas | M | Todo
+- PWA-007 | Frissítés | Magas | M | Todo
+- PWA-008 | Offline indítás | Magas | M | Todo
+- PWA-009 | Cache kezelés | Magas | M | Todo
+- PWA-010 | Diagnosztika | Magas | M | Todo
+- PWA-011 | Telepítési útmutató | Magas | M | Todo
+- PWA-012 | Akadálymentesítés | Magas | M | Todo
+- QA-001 | Unit és coverage | Kritikus | L | Todo
+- QA-002 | Komponens | Kritikus | L | Todo
+- QA-003 | E2E | Kritikus | L | Todo
+- QA-004 | Offline | Kritikus | L | Todo
+- QA-005 | Konkurencia | Kritikus | L | Todo
+- QA-006 | RLS audit | Kritikus | L | Todo
+- QA-007 | Hierarchia | Kritikus | L | Todo
+- QA-008 | Migráció | Kritikus | L | Todo
+- QA-009 | PWA regresszió | Kritikus | L | Todo
+- QA-010 | QR és export | Kritikus | L | Todo
+- QA-011 | Vizuális és a11y | Kritikus | L | Todo
+- QA-012 | Terhelés | Kritikus | L | Todo
+- QA-013 | GPU és memória | Kritikus | L | Todo
+- QA-014 | Manuális UAT | Kritikus | L | Todo
+- REL-001 | Dokumentáció | Normál | M | Todo
+- REL-002 | Telepítési útmutató | Normál | M | Todo
+- REL-003 | Biztonsági review | Normál | M | Todo
+- REL-004 | Követelmény audit | Normál | M | Todo
+- REL-005 | Release report | Normál | M | Todo
+- REL-006 | Rollback | Normál | M | Todo
+- REL-007 | ZIP átadás | Normál | M | Todo
+- REL-008 | Indulási checklist | Normál | M | Todo

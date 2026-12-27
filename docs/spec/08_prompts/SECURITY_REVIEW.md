@@ -1,0 +1,1 @@
+Vizsgáld a teljes kódot a SECURITY_TESTS és SECURITY_SPEC alapján, RLS, grants, RPC, session, meghívás, CSP, offline purge, titkok, függőségek. Futtasd a negatív teszteket, javítsd és dokumentáld a bizonyítékot.

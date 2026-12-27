@@ -1,0 +1,175 @@
+﻿requirement_id,requirement,ticket,test_id,test_status
+REQ-BASE-001,"React TS strict Vite, npm lockfile, LTS pin, lint, format, typecheck és build reprodukálható",BASE-001,TEST-BASE-001,Not run
+REQ-BASE-002,"React Router, mobil öt tab, desktop oldalsáv, közvetlen URL és hibahatár",BASE-002,TEST-BASE-002,Not run
+REQ-BASE-003,"Industrial Orange, rendszer/világos/sötét, Inter helyi, Lucide, négy paletta",BASE-003,TEST-BASE-003,Not run
+REQ-BASE-004,"44px cél, 16px input, shadcn, sheet három magasság, toast, skeleton, fókusz",BASE-004,TEST-BASE-004,Not run
+REQ-BASE-005,"UI-független típusok, repository interfész, Zod, magyar hibák, központi szövegek",BASE-005,TEST-BASE-005,Not run
+REQ-BASE-006,"Supabase CLI Docker, env példa, seed, CI lint/typecheck/test/build, nincs deploy",BASE-006,TEST-BASE-006,Not run
+REQ-BASE-007,"Végleges shell és illusztratív garázs, demó egyértelműen jelölve",BASE-007,TEST-BASE-007,Not run
+REQ-BASE-008,"ADR, státusz JSON, követelmény–ticket–teszt kapcsolatok és licencjegyzék",BASE-008,TEST-BASE-008,Not run
+REQ-DB-001,"UUID, UTC, verzió, normalizált relációk, garázshatárok, indexek",DB-001,TEST-DB-001,Not run
+REQ-DB-002,"Pontosan egy tulajdonos, három szerep, személyes beállítások",DB-002,TEST-DB-002,Not run
+REQ-DB-003,"Állvány/polc/doboz/padló/szekrény/munkapad/virtuális hely, ciklus és három dobozszint tiltása",DB-003,TEST-DB-003,Not run
+REQ-DB-004,"Közös item, helyenként egyedi stock, nemnegatív egész, nulla megőrzése",DB-004,TEST-DB-004,Not run
+REQ-DB-005,"Két kategóriaszint, címkék, szöveges mezők, kedvencek",DB-005,TEST-DB-005,Not run
+REQ-DB-006,"Delta, korrekció, részleges és tömeges mozgatás atomi tranzakcióban",DB-006,TEST-DB-006,Not run
+REQ-DB-007,"Egyedi doboz, részfa validáció, foglalt hely törlésének tiltása",DB-007,TEST-DB-007,Not run
+REQ-DB-008,"Elérhető készlet levonás, részleges visszavétel, aktív kölcsön törlésblokkolás",DB-008,TEST-DB-008,Not run
+REQ-DB-009,"Létrehozás/készletváltozás/törlés, történeti név, minimális tombstone, nincs lomtár",DB-009,TEST-DB-009,Not run
+REQ-DB-010,"Műveletazonosító és eredmény tranzakcióban, ismétlés nem dupláz",DB-010,TEST-DB-010,Not run
+REQ-DB-011,"Konzisztens snapshot, commit-sorrendű tartós változásfolyam, legalább 90 nap",DB-011,TEST-DB-011,Not run
+REQ-DB-012,"Default deny, tagság/role minden API-n, explicit grants, privát belső táblák",DB-012,TEST-DB-012,Not run
+REQ-DB-013,"Lejárt meghívók és technikai naplók, biztonságos retention és régi művelet tiltása",DB-013,TEST-DB-013,Not run
+REQ-DB-014,"pgTAP és valódi párhuzamos tranzakció, RLS negatív tesztek",DB-014,TEST-DB-014,Not run
+REQ-AUTH-001,"Engedélyezett e-mail, 10 perc OTP, 60 mp újrakérés, nincs publikus regisztráció",AUTH-001,TEST-AUTH-001,Not run
+REQ-AUTH-002,"iOS one-time-code, paste, magyar hibák, session megújítás",AUTH-002,TEST-AUTH-002,Not run
+REQ-AUTH-003,"Magyar HTML OTP és meghívó, egyedi SMTP, titkok szerveren",AUTH-003,TEST-AUTH-003,Not run
+REQ-AUTH-004,"Kötelező név, monogram/szín, e-mail módosítás újrahitelesítéssel",AUTH-004,TEST-AUTH-004,Not run
+REQ-AUTH-005,"Tulajdonos, 7 nap, hash-elt egyszeri token e-mailhez kötve, visszavonás/újraküldés",AUTH-005,TEST-AUTH-005,Not run
+REQ-AUTH-006,"Tulajdonos/szerkesztő/megtekintő, eltávolítás, role változtatás",AUTH-006,TEST-AUTH-006,Not run
+REQ-AUTH-007,"Atomi átadás, tulajdonos nem léphet ki átadás nélkül",AUTH-007,TEST-AUTH-007,Not run
+REQ-AUTH-008,"30 nap utolsó online hitelesítéstől, első login online, revocation és helyi purge",AUTH-008,TEST-AUTH-008,Not run
+REQ-AUTH-009,"JSON export, fióktörlés anonimizálással, közös tárgyak maradnak",AUTH-009,TEST-AUTH-009,Not run
+REQ-AUTH-010,"Online reauth, név begépelése, QR invalid, függő műveletek figyelmeztetése, globális logout",AUTH-010,TEST-AUTH-010,Not run
+REQ-SYNC-001,"Felhasználó/garázs izoláció, verziózott migráció, reaktív query",SYNC-001,TEST-SYNC-001,Not run
+REQ-SYNC-002,"Teljes jogosult készlet és layout, konzisztens kurzor",SYNC-002,TEST-SYNC-002,Not run
+REQ-SYNC-003,Helyi módosítás és UUID művelet egy tranzakcióban,SYNC-003,TEST-SYNC-003,Not run
+REQ-SYNC-004,"Helyi azonnali megjelenítés, szerver alap és függő műveletek újrajátszása",SYNC-004,TEST-SYNC-004,Not run
+REQ-SYNC-005,"Függőségi sorrend, korlátozott batch, egyedi eredmény",SYNC-005,TEST-SYNC-005,Not run
+REQ-SYNC-006,"Tartós kurzor, törlési jelzők, lapozás és atomikus helyi alkalmazás",SYNC-006,TEST-SYNC-006,Not run
+REQ-SYNC-007,"Elveszett válasz esetén ugyanaz az ID, backoff jitter",SYNC-007,TEST-SYNC-007,Not run
+REQ-SYNC-008,"Indítás, online, foreground, művelet, 30 mp szükség szerint, Realtime csak jelzés",SYNC-008,TEST-SYNC-008,Not run
+REQ-SYNC-009,"Egy sync vezető, tab kommunikáció és biztonságos failover",SYNC-009,TEST-SYNC-009,Not run
+REQ-SYNC-010,"Két növelés összeadódik, negatív kivétel elutasítva",SYNC-010,TEST-SYNC-010,Not run
+REQ-SYNC-011,"Eltérő mezők merge, azonos mező döntés, törlés nyer",SYNC-011,TEST-SYNC-011,Not run
+REQ-SYNC-012,"Verzió és részfa ellenőrzés, választható hely",SYNC-012,TEST-SYNC-012,Not run
+REQ-SYNC-013,Kiinduló verzió és újraegyeztetés,SYNC-013,TEST-SYNC-013,Not run
+REQ-SYNC-014,"Helyi/szerver érték, függő blokkolás csak érintetteknél, új ID javításkor",SYNC-014,TEST-SYNC-014,Not run
+REQ-SYNC-015,"Utolsó siker, függő szám/lista, manuális sync, helyi mentve állapot",SYNC-015,TEST-SYNC-015,Not run
+REQ-SYNC-016,Csak biztosan el nem küldött függőségmentes művelet vagy ellenművelet,SYNC-016,TEST-SYNC-016,Not run
+REQ-SYNC-017,"Függő outbox megőrzése, régi kurzor snapshot, lejárt ID nem fut vakon",SYNC-017,TEST-SYNC-017,Not run
+REQ-SYNC-018,"Persist kérés ahol lehet, quota kezelés, hálózatvesztés és két kliens teszt",SYNC-018,TEST-SYNC-018,Not run
+REQ-INV-001,"Név/hely kötelező, alap 1 db, kategória/megjegyzés opcionális",INV-001,TEST-INV-001,Not run
+REQ-INV-002,"Helyenként készlet, ikon/szín, vásárlási dátum, állapot, címke, szöveges egyedi mező",INV-002,TEST-INV-002,Not run
+REQ-INV-003,"±1/5/10, egyedi egész, negatív tiltás",INV-003,TEST-INV-003,Not run
+REQ-INV-004,"Tényleges mennyiség, audit, verzió",INV-004,TEST-INV-004,Not run
+REQ-INV-005,"Részleges és teljes, célhely összevonás",INV-005,TEST-INV-005,Not run
+REQ-INV-006,"Típus/szín/ikon/név/hely/megjegyzés, automatikus szerkeszthető azonosító",INV-006,TEST-INV-006,Not run
+REQ-INV-007,"Kereshető hierarchia, max 3, üres doboz és üres duplikáció",INV-007,TEST-INV-007,Not run
+REQ-INV-008,"Tartalom származtatott helye, egyetlen művelet",INV-008,TEST-INV-008,Not run
+REQ-INV-009,"15 seed, két szint, kézi sorrend, törléskor átsorolás",INV-009,TEST-INV-009,Not run
+REQ-INV-010,"Legalább 100 kereshető ikon, előre definiált paletta, felülírás",INV-010,TEST-INV-010,Not run
+REQ-INV-011,"Több címke, kategóriafüggő egyszerű szövegmező",INV-011,TEST-INV-011,Not run
+REQ-INV-012,"Nulla és archivált alapból rejtett, visszaaktiválás",INV-012,TEST-INV-012,Not run
+REQ-INV-013,"Megerősítés, nincs undo/lomtár, aktív kölcsön tilt",INV-013,TEST-INV-013,Not run
+REQ-INV-014,"Adatlapon ki/mikor/típus, létrehozó és utolsó készletmódosító",INV-014,TEST-INV-014,Not run
+REQ-INV-015,"Szerkeszthető másolat, hasonló név figyelmeztetés",INV-015,TEST-INV-015,Not run
+REQ-INV-016,"Polcról előtöltött hely, mentés és következő, Elhelyezésre vár virtuális hely",INV-016,TEST-INV-016,Not run
+REQ-LAY-001,"Egész mm, közös 2D/3D koordináták, validáció",LAY-001,TEST-LAY-001,Not run
+REQ-LAY-002,"4000×2500 mm, bal 3 jobb 4, 35 polc, ajtó B1 fölött bal falon",LAY-002,TEST-LAY-002,Not run
+REQ-LAY-003,"Szerkeszthető téglalap, onboarding választás",LAY-003,TEST-LAY-003,Not run
+REQ-LAY-004,"Kattintható állványok, ajtó, folyosó, kiválasztás",LAY-004,TEST-LAY-004,Not run
+REQ-LAY-005,Külön 2D edit mód élő 3D előnézettel,LAY-005,TEST-LAY-005,Not run
+REQ-LAY-006,"Név, szélesség, mélység, magasság, pozíció, forgatás, polcszám",LAY-006,TEST-LAY-006,Not run
+REQ-LAY-007,"Alulról számozás, egyedi magasság, stabil ID és megjelenítési név",LAY-007,TEST-LAY-007,Not run
+REQ-LAY-008,"5 cm kapcsolható grid, átfedés és szobán kívül tiltás",LAY-008,TEST-LAY-008,Not run
+REQ-LAY-009,"Ajtó, munkapad, szekrény, padlózónák",LAY-009,TEST-LAY-009,Not run
+REQ-LAY-010,"Üres szerkezeti másolat, foglalt hely nem törölhető",LAY-010,TEST-LAY-010,Not run
+REQ-LAY-011,"Szerkesztő draft, külön mentés, verzióütközés",LAY-011,TEST-LAY-011,Not run
+REQ-LAY-012,"Opcionális egyszerű járható út bejárattól, nincs út esetén jelzés",LAY-012,TEST-LAY-012,Not run
+REQ-3D-001,"Three/R3F/Drei, izometrikus prémium stílus, helyi assetek",3D-001,TEST-3D-001,Not run
+REQ-3D-002,"Valós arányú fémváz, polcok, geometria újrafelhasználás",3D-002,TEST-3D-002,Not run
+REQ-3D-003,"Kamera szerint eltűnő falak, választható anyag/szín",3D-003,TEST-3D-003,Not run
+REQ-3D-004,"Izometrikus/felülnézet/perspektíva, reset, felhasználói utolsó kamera",3D-004,TEST-3D-004,Not run
+REQ-3D-005,"Egyujjas forgatás, kétujjas zoom/pan, nincs oldalmozgás",3D-005,TEST-3D-005,Not run
+REQ-3D-006,"Kamera zoom, más állványok halványulnak, számlálók",3D-006,TEST-3D-006,Not run
+REQ-3D-007,"Kamera zoom, bottom sheet, polcazonosító, üres polc add",3D-007,TEST-3D-007,Not run
+REQ-3D-008,"Típus/szín/név/ID, rövid nyitási animáció",3D-008,TEST-3D-008,Not run
+REQ-3D-009,"15–25 low-poly generikus modell, kategória automatikus és override",3D-009,TEST-3D-009,Not run
+REQ-3D-010,"Egy modell ×N, rendezett elhelyezés, +N túlcsordulás, S/M/L illusztratív",3D-010,TEST-3D-010,Not run
+REQ-3D-011,"Összes találati hely jelölése, kiválasztott hely kamera",3D-011,TEST-3D-011,Not run
+REQ-3D-012,"3D/2D/lista, desktop opcionális drag/drop",3D-012,TEST-3D-012,Not run
+REQ-3D-013,"350–600ms kamera, reduced motion, breadcrumb/back",3D-013,TEST-3D-013,Not run
+REQ-3D-014,"Elrejthető UI, nincs idle forgás",3D-014,TEST-3D-014,Not run
+REQ-3D-015,"Instancing, demand render, adaptív DPR, auto/low/medium/high",3D-015,TEST-3D-015,Not run
+REQ-3D-016,"Context loss recovery, 2D fallback, FPS, offline assetek",3D-016,TEST-3D-016,Not run
+REQ-UX-001,"3D alap, kereső, tárgytípus/doboz/polc szám, gyors műveletek",UX-001,TEST-UX-001,Not run
+REQ-UX-002,"Garázs/Keresés/+/QR/Továbbiak, profil jobb fent, desktop sidebar",UX-002,TEST-UX-002,Not run
+REQ-UX-003,"Fuse, ékezetfüggetlen, név/kategória/címke/megjegyzés/mező/doboz/hely",UX-003,TEST-UX-003,Not run
+REQ-UX-004,"Kombinált kategória/hely/állapot/kedvenc/elérhetőség, mentett szűrők",UX-004,TEST-UX-004,Not run
+REQ-UX-005,"Ikon/név/qty/kategória/útvonal, adatlap és Megmutatás a garázsban",UX-005,TEST-UX-005,Not run
+REQ-UX-006,"Felhasználónként törölhető, korábbi és névjavaslatok",UX-006,TEST-UX-006,Not run
+REQ-UX-007,"Sheet/modal, utolsó hely/kategória, helypicker QR/hierarchia/térkép",UX-007,TEST-UX-007,Not run
+REQ-UX-008,"Lista/kártyarács, sűrűség, összecsukható állvány/polc/doboz, üres szűrő",UX-008,TEST-UX-008,Not run
+REQ-UX-009,"Swipe, long press, több kijelölés, törlés megerősítés",UX-009,TEST-UX-009,Not run
+REQ-UX-010,"Nagy gomb, QR, gyors készlet, wake lock/hang/rezgés feature detection",UX-010,TEST-UX-010,Not run
+REQ-UX-011,"Sablon, opcionális demo, átugorható guide, magyar kereshető súgó",UX-011,TEST-UX-011,Not run
+REQ-UX-012,"Dirty form guard, toast, skeleton, billentyűzet, szomszéd polc navigáció",UX-012,TEST-UX-012,Not run
+REQ-QR-001,"UUID deep link állvány/polc/doboz/egyéb hely, átnevezés nem változtatja",QR-001,TEST-QR-001,Not run
+REQ-QR-002,"Helyi, automatikus, rövid emberi ID, törölt objektum hiba",QR-002,TEST-QR-002,Not run
+REQ-QR-003,"Fehér/fekete, név/típus/ID/márka, 50×30 alap, 30×30/40×40/60×40/egyedi",QR-003,TEST-QR-003,Not run
+REQ-QR-004,"Méret, betűméret, látható mezők, előnézet",QR-004,TEST-QR-004,Not run
+REQ-QR-005,"PDF PNG SVG offline, fizikai méret és quiet zone",QR-005,TEST-QR-005,Not run
+REQ-QR-006,"Kijelölés, teljes garázs/állvány, margó, köz, példányszám",QR-006,TEST-QR-006,Not run
+REQ-QR-007,"Teljes képernyő, hátlapi, auto felismerés, kamera váltás, vaku/zoom ha támogatott",QR-007,TEST-QR-007,Not run
+REQ-QR-008,"ZXing, kézi ID, galéria helyi dekódolás, engedély súgó",QR-008,TEST-QR-008,Not run
+REQ-QR-009,"Kamera leáll, hely tartalma, vizuális/hang visszajelzés",QR-009,TEST-QR-009,Not run
+REQ-QR-010,"Forrás, tárgy/qty, cél, egész doboz, validáció",QR-010,TEST-QR-010,Not run
+REQ-QR-011,"Leltár és pakolás, utolsó 10 hely, aktuális hely Garázs módban",QR-011,TEST-QR-011,Not run
+REQ-QR-012,"Jogosultság ellenőrzés, iPhone Kamera link, QR/új/keresés PWA shortcut",QR-012,TEST-QR-012,Not run
+REQ-ADV-001,"Név/dátum, opcionális határidő, részleges, eredeti hely megmarad",ADV-001,TEST-ADV-001,Not run
+REQ-ADV-002,"Eredeti vagy új hely, részleges, elérhető készlet helyreáll",ADV-002,TEST-ADV-002,Not run
+REQ-ADV-003,Új/jó/használt/javítandó/hibás; elérhető/használatban/kölcsön/hiányzik,ADV-003,TEST-ADV-003,Not run
+REQ-ADV-004,"Szűrhető, visszavétel/állapotmódosítás, nincs értesítés",ADV-004,TEST-ADV-004,Not run
+REQ-ADV-005,"Mozgatás/kategória/címke/archiválás/törlés, megerősítés",ADV-005,TEST-ADV-005,Not run
+REQ-ADV-006,"Garázs/állvány/polc/QR, snapshot verzió",ADV-006,TEST-ADV-006,Not run
+REQ-ADV-007,"Tárgyanként tényleges qty, hiány, új tárgy, progress, offline folytatás",ADV-007,TEST-ADV-007,Not run
+REQ-ADV-008,"Előnézet, konfliktus, atomi korrekció, összesítő és előzmény",ADV-008,TEST-ADV-008,Not run
+REQ-ADV-009,"Teljes/szűrt, helyenként sor, opcionális összesítő, sync jelzés",ADV-009,TEST-ADV-009,Not run
+REQ-ADV-010,"Azonos adatok, biztonságos cellatípusok",ADV-010,TEST-ADV-010,Not run
+REQ-ADV-011,"Magyar oszlopok, példák, előnézet, hely hozzárendelés",ADV-011,TEST-ADV-011,Not run
+REQ-ADV-012,"Duplikáció kihagy/növel/új, hibás sor javítás, jóváhagyás, offline outbox",ADV-012,TEST-ADV-012,Not run
+REQ-ADV-013,CSV és XLSX veszélyes szöveg biztonságos exportja,ADV-013,TEST-ADV-013,Not run
+REQ-ADV-014,Opcionális seed és csak demó rekordok biztonságos törlése,ADV-014,TEST-ADV-014,Not run
+REQ-DASH-001,"Tárgytípus, darab, doboz, üres/foglalt polc, kategória",DASH-001,TEST-DASH-001,Not run
+REQ-DASH-002,"Kattintható kategória megoszlás, Recharts, szűrés",DASH-002,TEST-DASH-002,Not run
+REQ-DASH-003,Tárgytípus és foglalt polc száma,DASH-003,TEST-DASH-003,Not run
+REQ-DASH-004,"5–10 új tárgy, készletművelet alapú gyakoriság",DASH-004,TEST-DASH-004,Not run
+REQ-DASH-005,"Személyes kedvencek, virtuális hely gyors elhelyezése",DASH-005,TEST-DASH-005,Not run
+REQ-DASH-006,"Kategória/címke/hely max 3, korábbi választások, nincs AI",DASH-006,TEST-DASH-006,Not run
+REQ-DASH-007,"Gyakori/utolsó művelet, javaslat kikapcsolható, nem automatikus elfogadás",DASH-007,TEST-DASH-007,Not run
+REQ-DASH-008,"Negatív/hibás hely/hierarchia/duplikáció jelzés, nincs automatikus javítás",DASH-008,TEST-DASH-008,Not run
+REQ-PWA-001,"Garage Pro standalone, grafit/narancs garázs logó, favicon, maskable/apple ikon",PWA-001,TEST-PWA-001,Not run
+REQ-PWA-002,"viewport-fit cover, Dynamic Island alatt kezelők, Home Indicator fölött gombok",PWA-002,TEST-PWA-002,Not run
+REQ-PWA-003,"16px input, zoom megmarad, nav rejtés űrlapnál, 3D scroll izoláció",PWA-003,TEST-PWA-003,Not run
+REQ-PWA-004,"Álló/fekvő, tablet, desktop resize panel, sidebar collapse",PWA-004,TEST-PWA-004,Not run
+REQ-PWA-005,"Rendszer/világos/sötét, 150–250ms, reduced motion, normál/nagy betű",PWA-005,TEST-PWA-005,Not run
+REQ-PWA-006,"Verziózott precache, network-first navigáció és konzisztens offline shell",PWA-006,TEST-PWA-006,Not run
+REQ-PWA-007,"Jóváhagyás biztonságos ponton, dirty form/outbox megőrzés, egyszeri 404 recovery",PWA-007,TEST-PWA-007,Not run
+REQ-PWA-008,"Minden szükséges modul/asset előkészítése, újraindítás repülő módban",PWA-008,TEST-PWA-008,Not run
+REQ-PWA-009,"Nem törölhet unsynced adatot, manuális update, build ID, changelog",PWA-009,TEST-PWA-009,Not run
+REQ-PWA-010,"Kapcsolat/tárhely/WebGL/sync, érzékeny adat nélkül",PWA-010,TEST-PWA-010,Not run
+REQ-PWA-011,"Safari és desktop, standalone esetén rejtett",PWA-011,TEST-PWA-011,Not run
+REQ-PWA-012,"WCAG 2.2 AA cél, VoiceOver alternatíva, fókusz, szöveges állapot",PWA-012,TEST-PWA-012,Not run
+REQ-QA-001,"Vitest, kritikus domain/sync 90% branch cél, tényleges mérés",QA-001,TEST-QA-001,Not run
+REQ-QA-002,"RTL, űrlapok, hibák, jogosultság és a11y",QA-002,TEST-QA-002,Not run
+REQ-QA-003,"Playwright, két context, teljes inventory folyamat",QA-003,TEST-QA-003,Not run
+REQ-QA-004,"Valódi IndexedDB, hálózatvesztés, újraindítás, outbox",QA-004,TEST-QA-004,Not run
+REQ-QA-005,"Valódi PostgreSQL párhuzamos delta, negatív tiltás, idempotencia",QA-005,TEST-QA-005,Not run
+REQ-QA-006,"Három szerep, idegen garázs, direkt API, token, RPC grant",QA-006,TEST-QA-006,Not run
+REQ-QA-007,"Ciklus, max mélység, foglalt törlés, párhuzamos mozgatás",QA-007,TEST-QA-007,Not run
+REQ-QA-008,"Szerver és Dexie upgrade, régi kliens, függő művelet",QA-008,TEST-QA-008,Not run
+REQ-QA-009,"Régi cache, hashed asset 404, dirty form, update",QA-009,TEST-QA-009,Not run
+REQ-QA-010,"Decode, törölt ID, PDF méret, CSV/XLSX injektálás",QA-010,TEST-QA-010,Not run
+REQ-QA-011,"Világos/sötét, mobil/desktop, orientáció, axe, 3D tolerancia",QA-011,TEST-QA-011,Not run
+REQ-QA-012,"1000 normál/10000 nagy, 30 állvány/200 hely, keresés/mentés/indulás mérés",QA-012,TEST-QA-012,Not run
+REQ-QA-013,"60 FPS cél, 30 fallback, ismételt nézetváltás, bundle budget",QA-013,TEST-QA-013,Not run
+REQ-QA-014,"iPhone 16 Plus, két valódi fiók, kamera, nyomtatás, fizikai leltár; nem futtatott függő",QA-014,TEST-QA-014,Not run
+REQ-REL-001,"Magyar felhasználói és fejlesztői kézikönyv, ADR és ER",REL-001,TEST-REL-001,Not run
+REQ-REL-002,"Supabase/Resend/GitHub/Vercel manuális, tiszta DB, env",REL-002,TEST-REL-002,Not run
+REQ-REL-003,"CSP, RLS, RPC, titkok, licencek és dependency audit",REL-003,TEST-REL-003,Not run
+REQ-REL-004,Minden követelmény tickethez és tényleges teszteredményhez kötve,REL-004,TEST-REL-004,Not run
+REQ-REL-005,"Kész funkciók, parancsok, eredmények, blokkolók, UAT függő",REL-005,TEST-REL-005,Not run
+REQ-REL-006,"Frontend és kompatibilis DB, szolgáltatói backup feltételek dokumentálása",REL-006,TEST-REL-006,Not run
+REQ-REL-007,"Forrás, lockfile, migráció, teszt, docs; nincs titok/node_modules",REL-007,TEST-REL-007,Not run
+REQ-REL-008,"Auth/RLS/QR/PWA/offline/sync smoke, későbbi ticket és regresszió",REL-008,TEST-REL-008,Not run

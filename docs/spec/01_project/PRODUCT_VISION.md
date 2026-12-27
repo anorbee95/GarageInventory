@@ -1,0 +1,3 @@
+# Termékkoncepció
+Új kódbázis, nincs régi adat migráció. Elsődlegesen iPhone PWA, másodlagosan desktop, magyar UI. Két családi felhasználó, egy garázs UI, több garázsra alkalmas adatmodell. Nincs fotó, AI, külső backup, push vagy automatikus értesítés, nyilvános mód, natív app, kapacitásszámítás, minimumkészlet vagy bevásárlólista. OTP és meghívó tranzakciós e-mail kivétel. Minden elfogadott funkció kötelező, prioritás csak sorrend. Angol kódazonosítók, magyar dokumentáció. React Hook Form + Zod, Zustand csak UI, Dexie live queries az adatokhoz. Kisebb technikai döntés dokumentálható, lényeges eltérés jóváhagyandó.
+A 3D garázs a kezdőlap, a cél gyors keresés, felvétel és pakolás egyenrangúan.
